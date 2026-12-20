@@ -1,0 +1,237 @@
+{
+  "agent_id": "SPEC-C5",
+  "target_id": "NEG-C5",
+  "queries_executed": [
+    {
+      "query": "\"homocysteate\" OR \"homocysteic acid\" OR \"cysteic acid\" protein bacteria protease degradation ClpXP Lon",
+      "rationale": "Test for any direct exclusion studies linking homocysteate/cysteic acid residues in bacterial proteins to absence or failure of ClpXP/Lon degradation.",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "\"ClpXP\" \"ClpAP\" negatively charged OR acidic OR polyglutamate OR anionic residues stall resist degradation translocation",
+      "rationale": "Search for direct stalling, repulsion, or resistance of ClpXP/ClpAP translocation on negatively charged/anionic polypeptide tracts.",
+      "approx_useful_hits": 4
+    },
+    {
+      "query": "\"Lon protease\" acidic OR \"negatively charged\" substrate inhibition resistant degradation \"hydrophobic\" bacteria",
+      "rationale": "Target evidence that bacterial Lon rejects or fails to degrade acidic/negatively charged substrates lacking hydrophobic motifs.",
+      "approx_useful_hits": 4
+    },
+    {
+      "query": "\"sulfonate\" OR \"sulfonic acid\" OR \"cysteic acid\" \"non-canonical\" OR \"unnatural amino acid\" bacterial protein degradation protease misfolded",
+      "rationale": "Probe whether sulfonate-containing non-canonical amino acids confer protease resistance or escape misfolded-protein clearance in bacteria.",
+      "approx_useful_hits": 3
+    },
+    {
+      "query": "\"FtsH\" \"HslUV\" \"weak unfoldase\" OR \"cannot degrade\" OR \"resistant to degradation\" misfolded bacterial protein",
+      "rationale": "Target mechanical unfolding failure or resistance bounds for FtsH and HslUV.",
+      "approx_useful_hits": 4
+    },
+    {
+      "query": "\"homocysteate\" OR \"cysteate\" aminoacyl-tRNA synthetase incorporation bacteria protein translation \"not incorporated\" OR \"rejected\"",
+      "rationale": "Check for upstream translational exclusion or rejection of homocysteate/cysteate preventing incorporation into bacterial polypeptides.",
+      "approx_useful_hits": 2
+    },
+    {
+      "query": "\"Gur\" \"Sauer\" 2008 Lon protease recognition hydrophobic acidic charged \"Genes\" DOI",
+      "rationale": "Retrieve verifiable citation and details for Gur & Sauer (2008) on Lon failure to degrade unfolded proteins lacking aromatic-rich motifs.",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "\"ClpXP\" \"ClpAP\" \"FtsH\" \"acidic\" OR \"glutamate\" OR \"aspartate\" \"slows\" OR \"blocks\" OR \"inhibits\" OR \"fails to degrade\" OR \"resistant\" DOI",
+      "rationale": "Identify peer-reviewed papers with DOIs showing acidic substitutions block or slow bacterial AAA+ proteases.",
+      "approx_useful_hits": 3
+    },
+    {
+      "query": "\"ClpP\" cleavage specificity \"acidic\" OR \"negatively charged\" \"Szyk\" OR \"Maurizi\" OR \"Thompson\" OR \"Sowole\" OR \"Gersch\" DOI",
+      "rationale": "Check peptidase-chamber P1 exclusion of negatively charged or non-canonical residues by bacterial ClpP.",
+      "approx_useful_hits": 2
+    },
+    {
+      "query": "\"ClpXP\" \"ClpAP\" \"Lon\" \"HslUV\" \"FtsH\" \"Koodathingal\" 2009 processivity \"release\" OR \"fail\" DOI",
+      "rationale": "Retrieve comparative quantitative unfolding/processivity limits across all five named bacterial ATP-dependent proteases.",
+      "approx_useful_hits": 2
+    },
+    {
+      "query": "\"Erbse\" 2006 ClpS \"Román-Hernández\" 2009 OR \"Tobias\" 1991 \"N-end rule\" \"Asp\" \"Glu\" \"Cys\" \"oxidized\" stabilizing bacteria \"ClpAP\" DOI",
+      "rationale": "Verify whether negatively charged Asp/Glu and Cys (and oxidized Cys analogs) are excluded from the bacterial ClpAP N-end rule pathway.",
+      "approx_useful_hits": 3
+    },
+    {
+      "query": "\"Maisonneuve\" 2008 \"Escherichia coli\" \"protein aggregates\" carbonylated degradation \"J Bacteriol\" DOI",
+      "rationale": "Retrieve peer-reviewed evidence that irreversibly oxidized/damaged proteins aggregate and escape in vivo proteolysis in E. coli.",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "\"Park\" \"Hohn\" \"Umehara\" \"Söll\" 2011 \"phosphoserine\" \"EF-Tu\" \"negatively charged\" \"Science\" DOI",
+      "rationale": "Verify wild-type bacterial EF-Tu exclusion of negatively charged non-canonical aminoacyl-tRNA.",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "Flynn Levchenko Sauer Baker 2001 PNAS \"ssrA\" \"DD\" ClpXP ClpAP \"Overlapping recognition determinants\" DOI",
+      "rationale": "Verify mutational blockade of ClpXP and ClpAP by replacing C-terminal ssrA alanines with negatively charged aspartates (ssrA-DD).",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "Liu Schultz 2006 \"Adding new chemistries to the genetic code\" \"sulfotyrosine\" \"Nature Biotechnology\" hirudin E. coli DOI",
+      "rationale": "Check whether cotranslational incorporation of a negatively charged anionic sulfur-oxoacid ncAA yields a stably folded protein in E. coli without rapid clearance.",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "\"homocysteate\" OR \"homocysteic acid\" OR \"cysteic acid\" \"incorporation\" \"protein\" \"Escherichia coli\" \"not incorporated\" OR \"unable\" OR \"cannot\"",
+      "rationale": "Search for direct empirical exclusion showing homocysteic acid or cysteic acid fails incorporation into E. coli proteins.",
+      "approx_useful_hits": 2
+    },
+    {
+      "query": "\"Vass\" \"Chien\" 2013 \"Critical clamp loader processing\" ClpXP PNAS DOI",
+      "rationale": "Retrieve in vivo evidence of bacterial ClpXP stalling and releasing a stable truncated fragment instead of completing proteolysis.",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "What are the exact quantitative results in Maisonneuve et al 2008 J Bacteriol 190:6609 for carbonylated protein degradation in lon, clpP, and hslVU mutants or over time after spectinomycin addition?",
+      "rationale": "Extract exact quantitative persistence bounds and protease-mutant outcomes for degradation-resistant carbonylated aggregates in E. coli.",
+      "approx_useful_hits": 3
+    },
+    {
+      "query": "In Koodathingal et al 2009 JBC what were the exact unfolding processivity U numbers for E. coli ClpAP, ClpXP, HslUV, Lon, and FtsH on DHFR or titin substrates?",
+      "rationale": "Verify exact quantitative unfolding processivity ratios (U) across all five bacterial ATP-dependent proteases.",
+      "approx_useful_hits": 3
+    },
+    {
+      "query": "What did Ondrovicova et al 2005 JBC or Maurizi 1987 find about E. coli Lon protease cleavage specificity for acidic Asp and Glu residues?",
+      "rationale": "Check whether E. coli Lon fails to cleave directly at acidic Asp/Glu residues.",
+      "approx_useful_hits": 2
+    }
+  ],
+  "candidates": [
+    {
+      "citation_short": "Maisonneuve et al. (2008)",
+      "title": "Carbonylated proteins are detectable only in a degradation-resistant aggregate state in Escherichia coli",
+      "journal": "Journal of Bacteriology",
+      "year": 2008,
+      "doi": "10.1128/JB.00588-08",
+      "is_peer_reviewed_journal": true,
+      "surfaced_by_query": "\"Maisonneuve\" 2008 \"Escherichia coli\" \"protein aggregates\" carbonylated degradation \"J Bacteriol\" DOI",
+      "negative_evidence_finding": "More than 95% of total cellular protein carbonyl content (irreversibly oxidized proteins, predominantly cytosolic) in E. coli resided in the insoluble aggregate fraction rather than the soluble fraction. After blocking protein synthesis with spectinomycin (100 ug/ml, tracked up to 2 h) or shifting cultures to anaerobic growth (3 h), carbonyl content per unit culture volume showed no reduction across cell extracts (CE) and supernatant fractions (SN4, SN30), demonstrating that detectable aggregated carbonylated proteins resist in vivo proteolytic clearance. Soluble supernatant (SN30) carbonyl levels also showed no significant difference across wild-type, lon, clpP, and hslVU mutant strains.",
+      "tested_scope": "Escherichia coli wild-type and lon, clpP, and hslVU mutant strains in vivo; fractionation of cellular extracts (CE, SN4, SN30, insoluble aggregates); oxidative protein carbonylation monitored after 100 ug/ml spectinomycin arrest (up to 2 h) or shift to anaerobiosis (3 h).",
+      "logical_gap_to_universal_target": "Assayed bulk irreversibly carbonylated (oxidized) proteins in E. coli rather than polypeptides containing transiently incorporated sulfonate amino acid residues (such as homocysteate); moreover, whole-cell extract carbonyl levels were elevated in protease-deficient mutants (lon, clpP, hslVU), and rapid clearance of soluble, non-aggregated aberrant polypeptides prior to or without aggregation is not ruled out. Does not cover other bacterial taxa or establish that sulfonate-containing misfolded chains must universally aggregate rather than remain soluble substrates.",
+      "rubric_label": "SCOPED_NEGATIVE_EVIDENCE"
+    },
+    {
+      "citation_short": "Tobias et al. (1991)",
+      "title": "The N-end rule in bacteria",
+      "journal": "Science",
+      "year": 1991,
+      "doi": "10.1126/science.1962196",
+      "is_peer_reviewed_journal": true,
+      "surfaced_by_query": "\"Erbse\" 2006 ClpS \"Román-Hernández\" 2009 OR \"Tobias\" 1991 \"N-end rule\" \"Asp\" \"Glu\" \"Cys\" \"oxidized\" stabilizing bacteria \"ClpAP\" DOI",
+      "negative_evidence_finding": "Across all 20 canonical N-terminal amino acids tested on X-beta-galactosidase reporters in E. coli, only Arg, Lys, Leu, Phe, Trp, and Tyr triggered rapid ClpA-dependent (ClpAP) degradation (in vivo half-life <= 2 min). By contrast, negatively charged N-terminal Asp and Glu, as well as Cys (and the remaining 11 canonical residues), were strictly stabilizing with in vivo half-lives > 10 h—unlike eukaryotic N-end rule pathways in which Asp, Glu, and oxidized Cys (sulfinate/sulfonate) act as destabilizing residues.",
+      "tested_scope": "Escherichia coli in vivo at 37 C (including clpA mutant background); all 20 canonical amino acids exposed at the N-terminus of engineered X-beta-galactosidase fusion reporters via ubiquitin-fusion cleavage.",
+      "logical_gap_to_universal_target": "Tested only canonical N-terminal amino acids (not homocysteate, cysteic acid, or other non-canonical sulfonate residues directly), placed solely at the N-terminus of a folded beta-galactosidase reporter rather than internally within misfolded polypeptides. Rules out only direct E. coli ClpAP N-end rule targeting of those N-termini; does not exclude non-N-end-rule recognition (e.g., exposed hydrophobic patches or C-terminal degrons), clearance by ClpXP, Lon, HslUV, or FtsH, or bacterial taxa possessing alternative N-end rule transferases that recognize acidic N-termini.",
+      "rubric_label": "SCOPED_NEGATIVE_EVIDENCE"
+    },
+    {
+      "citation_short": "Flynn et al. (2001)",
+      "title": "Overlapping recognition determinants within the ssrA degradation tag allow modulation of proteolysis",
+      "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+      "year": 2001,
+      "doi": "10.1073/pnas.191375298",
+      "is_peer_reviewed_journal": true,
+      "surfaced_by_query": "Flynn Levchenko Sauer Baker 2001 PNAS \"ssrA\" \"DD\" ClpXP ClpAP \"Overlapping recognition determinants\" DOI",
+      "negative_evidence_finding": "Mutational dissection of the 11-residue E. coli ssrA degradation tag (AANDENYALAA) showed that ClpX recognizes C-terminal residues 9-11 while ClpA recognizes residues 8-10 and 1-2 (and SspB recognizes residues 1-4 and 7). Substituting the two C-terminal alanine residues with negatively charged aspartates (ssrA-DD, ending in -ALDD) disrupts binding and abolishes ClpXP-mediated recognition and degradation while also compromising ClpAP degradation, stabilizing the tagged substrate.",
+      "tested_scope": "Escherichia coli ClpX/ClpXP, ClpA/ClpAP, and SspB adaptor; mutational panel of the 11-amino-acid ssrA C-terminal degradation tag fused to model reporter proteins (such as GFP-ssrA) in vitro and in vivo.",
+      "logical_gap_to_universal_target": "Demonstrates negative-charge rejection only for canonical aspartate substitutions at the extreme C-terminal recognition tip (positions 10-11) of one specific degron (ssrA) for ClpXP and ClpAP in E. coli. Does not test sulfonate amino acids (e.g., homocysteate), internal residue positions outside the ssrA recognition contact, alternative degrons/adaptors, or Lon, HslUV, and FtsH, nor does it prove that unfolded sulfonate-containing polypeptides cannot be degraded via other exposed motifs.",
+      "rubric_label": "SCOPED_NEGATIVE_EVIDENCE"
+    },
+    {
+      "citation_short": "Gur & Sauer (2008)",
+      "title": "Recognition of misfolded proteins by Lon, a AAA+ protease",
+      "journal": "Genes & Development",
+      "year": 2008,
+      "doi": "10.1101/gad.1670908",
+      "is_peer_reviewed_journal": true,
+      "surfaced_by_query": "\"Gur\" \"Sauer\" 2008 Lon protease recognition hydrophobic acidic charged \"Genes\" DOI",
+      "negative_evidence_finding": "Unfolding or denaturation alone is insufficient to drive rapid degradation by E. coli Lon protease. Lon specifically recognizes exposed sequences rich in aromatic and hydrophobic residues (such as the 20-residue beta20 degron, QLRSLNGEWRFAWFPAPEAV, residues 49-68 of a beta-galactosidase fragment, normally buried in native structures); denatured polypeptides lacking such exposed aromatic-rich motifs (as well as substrates carrying suboptimal tags such as ssrA) act as poor Lon substrates.",
+      "tested_scope": "Purified Escherichia coli Lon AAA+ protease tested against folded and denatured/unfolded model proteins (including beta-galactosidase-derived beta20 and titin-I27-based constructs, and ssrA-tagged controls) in vitro.",
+      "logical_gap_to_universal_target": "Establishes a sequence-motif recognition constraint for a single protease (E. coli Lon) rather than proving non-degradation of sulfonate-containing misfolded proteins. Any bacterial polypeptide that fails to attain a native fold due to homocysteate incorporation and thereby exposes endogenous buried aromatic/hydrophobic patches would still satisfy Lon's recognition criterion, and ClpXP, ClpAP, HslUV, and FtsH (as well as in vivo chaperones/adaptors and sulfonate ncAAs themselves) were not excluded.",
+      "rubric_label": "INDIRECT_OR_CONSTRAINT_EVIDENCE"
+    },
+    {
+      "citation_short": "Koodathingal et al. (2009)",
+      "title": "ATP-dependent proteases differ substantially in their ability to unfold globular proteins",
+      "journal": "Journal of Biological Chemistry",
+      "year": 2009,
+      "doi": "10.1074/jbc.M900783200",
+      "is_peer_reviewed_journal": true,
+      "surfaced_by_query": "\"ClpXP\" \"ClpAP\" \"Lon\" \"HslUV\" \"FtsH\" \"Koodathingal\" 2009 processivity \"release\" OR \"fail\" DOI",
+      "negative_evidence_finding": "Direct comparison across all five major classes of bacterial ATP-dependent proteases revealed that unfolding capacities span more than 2 orders of magnitude. Quantified as the unfolding processivity ratio U = k_deg / k_rel on E. coli dihydrofolate reductase (DHFR) model fusion domains at 30 C, ClpAP gave U = 1.3 +/- 0.1 and ClpXP gave U = 0.4 +/- 0.1, whereas HslUV dropped to U = 0.1 +/- 0.03, Lon exhibited U approximately 0 (<= 0.1), and FtsH failed to degrade wild-type DHFR (undetectable). Thus, even when engaged via a degradation tag, several bacterial AAA+ proteases stall and release folded domains rather than completing degradation.",
+      "tested_scope": "Purified Escherichia coli ClpAP, ClpXP, HslUV, Lon, and FtsH assayed in vitro at 30 C on tagged multi-domain model substrates containing folded globular DHFR (e.g., E. coli DHFR) domains (with methotrexate stabilization used to calibrate release).",
+      "logical_gap_to_universal_target": "Measures a mechanical unfolding barrier against stably folded globular domains (canonical amino acids only), whereas NEG-C5 specifically concerns polypeptides that fail to attain a stable native fold (where the unfolding barrier may be reduced or absent). Moreover, ClpAP (U = 1.3) and ClpXP (U = 0.4) still retained measurable unfolding/degradation capacity even on stable DHFR, and no sulfonate-containing or in vivo bacterial substrates were assayed.",
+      "rubric_label": "INDIRECT_OR_CONSTRAINT_EVIDENCE"
+    },
+    {
+      "citation_short": "Vass & Chien (2013)",
+      "title": "Critical clamp loader processing by an essential AAA+ protease in Caulobacter crescentus",
+      "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+      "year": 2013,
+      "doi": "10.1073/pnas.1311302110",
+      "is_peer_reviewed_journal": true,
+      "surfaced_by_query": "\"Vass\" \"Chien\" 2013 \"Critical clamp loader processing\" ClpXP PNAS DOI",
+      "negative_evidence_finding": "Demonstrates in vivo in Caulobacter crescentus that the normally processive bacterial ATP-dependent protease ClpXP fails to completely degrade its endogenous substrate DnaX (tau), stalling and releasing a stable truncated isoform (gamma) when encountering a low-complexity glycine-rich tract immediately adjacent to a tightly folded domain. Increasing the sequence complexity of the glycine-rich region abolished stalling and yielded exclusively full-length tau in vivo (causing inviability unless gamma was supplied in trans).",
+      "tested_scope": "Caulobacter crescentus in vivo (and mutational analysis of the DnaX glycine-rich region); endogenous ClpXP protease acting on the DNA polymerase clamp loader subunit DnaX.",
+      "logical_gap_to_universal_target": "Shows incomplete proteolysis caused specifically by a neutral glycine-rich tract paired with a tightly folded domain in a single protein (DnaX) processed by ClpXP in one alphaproteobacterium. Does not involve negatively charged or sulfonate amino acid residues (such as homocysteate), does not test unfolded polypeptides lacking a folded barrier domain, and does not exclude complete degradation by ClpAP, Lon, HslUV, or FtsH or of other substrates.",
+      "rubric_label": "INDIRECT_OR_CONSTRAINT_EVIDENCE"
+    },
+    {
+      "citation_short": "Liu & Schultz (2006)",
+      "title": "Recombinant expression of selectively sulfated proteins in Escherichia coli",
+      "journal": "Nature Biotechnology",
+      "year": 2006,
+      "doi": "10.1038/nbt1254",
+      "is_peer_reviewed_journal": true,
+      "surfaced_by_query": "Liu Schultz 2006 \"Adding new chemistries to the genetic code\" \"sulfotyrosine\" \"Nature Biotechnology\" hirudin E. coli DOI",
+      "negative_evidence_finding": "Site-specific cotranslational incorporation of the negatively charged, non-canonical sulfur-oxoacid amino acid sulfotyrosine (at Tyr63, via amber suppression with an evolved Methanocaldococcus jannaschii TyrRS/tRNA pair and 10 mM sulfotyrosine) in E. coli yielded ~5 mg/L of soluble, natively folded, functional sulfo-hirudin (compared with ~12 mg/L for wild-type tyrosine-encoded control), exhibiting >10-fold higher binding affinity toward human thrombin than desulfo-hirudin. Thus, incorporating an anionic sulfur-oxoacid ncAA in E. coli does not invariably cause unfolding and complete rapid intracellular clearance.",
+      "tested_scope": "Escherichia coli recombinant expression (amber-codon suppression using an engineered orthogonal M. jannaschii TyrRS/tRNA pair, 10 mM exogenous sulfotyrosine); single substitution site (Tyr63) in recombinant leech sulfo-hirudin.",
+      "logical_gap_to_universal_target": "Two major gaps remain: (1) chemically, sulfotyrosine is an aromatic sulfate ester (-O-SO3-) rather than an aliphatic C-sulfonate (-C-SO3-) such as homocysteate, and was incorporated via an engineered orthogonal synthetase at a single tolerated site of a eukaryotic protein rather than transiently/stochastically into buried cores of bacterial proteins; (2) logically, demonstrating that one modified protein folds stably and accumulates to ~5 mg/L (still below the ~12 mg/L wild-type yield, without direct protease-knockout turnover measurements) does not refute the existential claim that other sulfonate-containing bacterial polypeptides can misfold and undergo rapid protease clearance.",
+      "rubric_label": "INDIRECT_OR_CONSTRAINT_EVIDENCE"
+    },
+    {
+      "citation_short": "Park et al. (2011)",
+      "title": "Expanding the genetic code of Escherichia coli with phosphoserine",
+      "journal": "Science",
+      "year": 2011,
+      "doi": "10.1126/science.1207203",
+      "is_peer_reviewed_journal": true,
+      "surfaced_by_query": "\"Park\" \"Hohn\" \"Umehara\" \"Söll\" 2011 \"phosphoserine\" \"EF-Tu\" \"negatively charged\" \"Science\" DOI",
+      "negative_evidence_finding": "Wild-type E. coli elongation factor Tu (EF-Tu) rejects the negatively charged non-canonical aminoacyl-tRNA O-phosphoserine-tRNA^Sep (Sep-tRNA^Sep), resulting in undetectable UAG-directed cotranslational phosphoserine incorporation in E. coli. Overcoming this upstream translational quality-control barrier required both an orthogonal SepRS/tRNA^Sep pair and six amino acid substitutions in the EF-Tu amino acid-binding pocket (H67R, E216N, D217G, F219Y, T229S, N274W, generating EF-Sep) to enable incorporation into human MEK1 (Sep218, Sep222).",
+      "tested_scope": "Escherichia coli in vivo UAG amber-suppression system using SepRS, tRNA^Sep, wild-type EF-Tu versus engineered EF-Sep, tested with O-phosphoserine (Sep) incorporated into MEK1 (positions 218 and 222).",
+      "logical_gap_to_universal_target": "Addresses an upstream translational gate (EF-Tu delivery) rather than intracellular proteolysis of an already-incorporated polypeptide, and tested O-phosphoserine (a phosphate ester, typically dianionic at physiological pH) on tRNA^Sep rather than monoanionic sulfonate amino acids (e.g., homocysteate) on canonical or divergent bacterial tRNA bodies. Does not exclude transient misincorporation below detection limits, engineered/divergent EF-Tu variants in other bacterial clades, or rapid protease clearance once any sulfonate-containing polypeptide is synthesized.",
+      "rubric_label": "INDIRECT_OR_CONSTRAINT_EVIDENCE"
+    }
+  ],
+  "excluded_preprints": [],
+  "dropped_leads_for_recheck": [
+    {
+      "lead": "Direct screening of L-homocysteate and L-cysteic acid against canonical E. coli GluRS, AspRS, CysRS, and MetRS (e.g., supplementary substrate/non-substrate tables of Hartman et al. 2006, PNAS 10.1073/pnas.0509219103, and Hartman et al. 2007, PLoS ONE 10.1371/journal.pone.0000972; plus Sikora & Jakubowski 2009, Microbiology 10.1099/mic.0.026609-0 on homocysteine editing to Hcy-thiolactone with 100-fold ATP dissipation).",
+      "reason_dropped": "Search snippets confirmed the assay framework and homocysteine (precursor) editing, but did not expose verbatim table rows verifying whether L-homocysteic acid or L-cysteic acid specifically yielded zero aminoacylation across GluRS/AspRS/CysRS/MetRS.",
+      "suggested_followup_query": "\"10.1073/pnas.0509219103\" OR \"10.1371/journal.pone.0000972\" \"Supporting Information\" \"homocysteic\" OR \"cysteic\" OR \"sulfonate\" \"GluRS\" \"AspRS\""
+    },
+    {
+      "lead": "Direct ClpXP/ClpAP motor grip and translocation kinetics on negatively charged (poly-Glu, poly-Asp, and phosphoserine/sulfonate) tracts vs. low-complexity slippery sequences (Kraut 2013, JBC 10.1074/jbc.M113.512533; Bell et al. 2019, eLife 10.7554/eLife.46808).",
+      "reason_dropped": "Bell et al. (2019) showed individual Asp/Glu side chains provide weaker ClpX grip than large hydrophobic/aromatic residues, yet low-complexity GEGD repeats still supported robust GFP unfolding/degradation; Kraut (2013) focused primarily on glycine-rich/GAr sequences rather than anionic sulfonates.",
+      "suggested_followup_query": "\"ClpXP\" \"polyglutamate\" OR \"polyaspartate\" OR \"D10\" OR \"E10\" OR \"cysteic acid\" \"Vmax\" \"Km\" translocation stalled"
+    },
+    {
+      "lead": "Peptidase-chamber S1-pocket exclusion of free acidic and sulfonate-bearing residues in bacterial ClpP, Lon, and HslV (Gersch et al. 2016, ACS Chem Biol 10.1021/acschembio.5b00757; Ondrovicova et al. 2005, JBC 280:25103; Maurizi 1987, JBC 262:2696).",
+      "reason_dropped": "While free Asp/Glu are disfavored at P1 compared with hydrophobic residues, Gersch et al. (2016) reported broadly attenuated P1 specificity in bacterial ClpP, and avoiding cleavage directly at an acidic/sulfonate P1 bond does not prevent proteolysis at flanking canonical hydrophobic bonds.",
+      "suggested_followup_query": "\"10.1021/acschembio.5b00757\" \"Asp\" \"Glu\" \"cysteic\" \"S. aureus\" \"E. coli\" \"ClpP\" relative activity \"0%\""
+    },
+    {
+      "lead": "Direct in vitro and in vivo proteolysis resistance of polypeptides containing homocysteate, cysteic acid (Cys-SO3H), or 4-sulfophenylalanine, plus spontaneous aggregate persistence in unstressed E. coli (Lindner et al. 2008, PNAS 10.1073/pnas.0708931105; Winkler et al. 2010, EMBO J 10.1038/emboj.2009.412) and FtsH tail-length/unfoldase exclusion (Herman et al. 2003, Mol Cell 10.1016/s1097-2765(03)00068-6; Chiba et al. 2002, J Bacteriol 10.1128/JB.184.17.4775-4782.2002).",
+      "reason_dropped": "No peer-reviewed study was surfaced that directly measured clearance kinetics of homocysteate- or cysteic-acid-containing misfolded polypeptides by ClpXP, ClpAP, Lon, HslUV, or FtsH; the aggregate-persistence papers track uncharacterized bulk aggregates rather than sulfonate-substituted chains, and FtsH's weak unfoldase activity overlaps with Koodathingal et al. (2009).",
+      "suggested_followup_query": "\"cysteine sulfonic acid\" OR \"cysteic acid\" OR \"homocysteic acid\" \"proteolysis\" \"resistant\" \"ClpXP\" OR \"Lon\" OR \"ClpAP\" OR \"HslUV\" OR \"FtsH\""
+    }
+  ],
+  "summary_verdict": "NO_DIRECT_PROVENANCE_FOUND",
+  "strongest_negative_evidence_gap": "No peer-reviewed publication directly proves that bacterial polypeptides containing transiently incorporated negatively charged sulfonate amino acids (such as homocysteate) cannot misfold and undergo rapid clearance by ClpXP, ClpAP, Lon, HslUV, or FtsH. The strongest scoped negative and constraint evidence shows that: (i) >95% of detectable irreversibly carbonylated proteins in E. coli accumulate in insoluble aggregates with zero measurable degradation over 2-3 h chases (Maisonneuve et al., 2008); (ii) E. coli ClpAP N-end rule proteolysis does not rapidly clear N-terminal Asp, Glu, or Cys (t1/2 > 10 h vs. <= 2 min for primary/secondary destabilizing residues; Tobias et al., 1991), and C-terminal Asp-Asp substitutions (ssrA-DD) abolish ClpXP and disrupt ClpAP degradation (Flynn et al., 2001); (iii) E. coli Lon poorly degrades unfolded chains lacking exposed aromatic-rich motifs (Gur & Sauer, 2008), HslUV/Lon/FtsH have very low or undetectable unfolding processivity on folded DHFR (U <= 0.1 or undetectable vs. ClpAP 1.3 and ClpXP 0.4; Koodathingal et al., 2009), and C. crescentus ClpXP stalls in vivo at a glycine-rich tract abutting a folded domain (Vass & Chien, 2013); (iv) a single anionic sulfur-oxoacid analog (sulfotyrosine, a sulfate ester) can yield stably folded protein (~5 mg/L) in E. coli (Liu & Schultz, 2006); and (v) wild-type E. coli EF-Tu rejects negatively charged O-phosphoserine-tRNA^Sep upstream of translation (Park et al., 2011). The critical missing premise is any direct, exhaustive experiment or physical impossibility proof showing that C-sulfonate residues (e.g., homocysteate) in unfolded bacterial polypeptides universally cannot enter translation and/or resist rapid recognition, translocation, and hydrolysis across all five ATP-dependent proteases (and diverse bacterial taxa) even when soluble and exposing endogenous hydrophobic degrons."
+}

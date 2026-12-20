@@ -1,0 +1,830 @@
+{
+  "agent_id": "GD-01",
+  "queries_executed": [
+    {
+      "query": "Stal et al 2021 G3 10.1029/2020GC009428 geothermal heat flow East Antarctica oases Schirmacher Larsemann Vestfold Bunger Hills Sor Rondane and Samarkin et al 2010 Nature Geoscience 10.1038/ngeo847 Don Juan Pond water activity sterility",
+      "lead_number": 1,
+      "rationale": "Check East Antarctic oasis geothermal heat flow model (Aq1) and Don Juan Pond brine sterility bounds.",
+      "approx_useful_hits": 4
+    },
+    {
+      "query": "What is the exact geothermal heat flow in mW/m2 in Stal et al 2021 10.1029/2020GC009428 for East Antarctica craton, and what is the exact water activity aw of Don Juan Pond in Samarkin et al 2010 10.1038/ngeo847?",
+      "lead_number": 1,
+      "rationale": "Verify exact quantitative GHF (<40 mW/m2 claim) and Don Juan Pond water activity aw.",
+      "approx_useful_hits": 4
+    },
+    {
+      "query": "East Antarctica permafrost borehole temperatures Schirmacher Larsemann Vestfold Bunger Hills Sor Rondane Vieira et al 2010 Permafrost Periglacial Processes Guglielmin 2012 Bockheim talik absence",
+      "lead_number": 1,
+      "rationale": "Search peer-reviewed borehole syntheses for evidence of talik absence in East Antarctic oases.",
+      "approx_useful_hits": 5
+    },
+    {
+      "query": "Marchant et al 2002 GSA Bulletin Beacon Valley and Lacelle et al 2013 GCA 10.1016/j.gca.2013.06.032 University Valley Antarctica permafrost no melting million years exact DOIs and claims",
+      "lead_number": 2,
+      "rationale": "Verify exact DOIs, ages, and absence-of-melting claims for Beacon and University Valleys.",
+      "approx_useful_hits": 4
+    },
+    {
+      "query": "\"Vieira\" 2010 \"Thermal state of permafrost and active-layer monitoring in the Antarctic\" exact DOI, and \"Marchant\" 2002 \"Beacon Valley\" exact title, and \"Lacelle\" 2013 \"University Valley\" core depth meters",
+      "lead_number": 2,
+      "rationale": "Confirm exact DOI/title of Vieira 2010 and Marchant 2002 and check vertical sampling depth of Lacelle 2013.",
+      "approx_useful_hits": 4
+    },
+    {
+      "query": "Davis et al 2023 ISME Communications 10.1038/s43705-023-00216-w Mercer Subglacial Lake sediment bacterial communities Actinobacteriota Thermoleophilia Solirubrobacterales presence or absence",
+      "lead_number": 3,
+      "rationale": "Check whether Davis et al. 2023 explicitly reports zero reads or absence of Solirubrobacterales/Thermoleophilia.",
+      "approx_useful_hits": 2
+    },
+    {
+      "query": "Solirubrobacterales obligate aerobe minimum growth temperature Singleton 2003 10.1099/ijs.0.02438-0 Reddy Garcia-Pichel 2009 10.1099/ijs.0.64185-0 Nouioui 2018 10.3389/fmicb.2018.02007",
+      "lead_number": 3,
+      "rationale": "Verify obligate aerobicity and lower growth-temperature bounds across cultured Solirubrobacterales.",
+      "approx_useful_hits": 5
+    },
+    {
+      "query": "\"Lacelle\" 2013 \"10.1016/j.gca.2013.06.032\" exact title, and \"Reddy\" \"Garcia-Pichel\" 2009 \"10.1099/ijs.0.64185-0\" exact title, and \"Patulibacter americanus\" \"Conexibacter woesei\" \"Monciardini\" minimum temperature",
+      "lead_number": 3,
+      "rationale": "Confirm exact titles and check whether psychrotolerant Solirubrobacterales (Patulibacter, Conexibacter) grow below 10 C.",
+      "approx_useful_hits": 5
+    },
+    {
+      "query": "Willerslev et al 2004 Current Biology 10.1016/j.cub.2003.12.012 long-term persistence bacterial DNA permafrost Beacon Valley limit and Kminek et al 2003 ionizing radiation sterilization Mars permafrost DOI",
+      "lead_number": 4,
+      "rationale": "Verify Willerslev 2004 DNA persistence cutoff and Kminek 2003 radiation sterilization DOI and bounds.",
+      "approx_useful_hits": 2
+    },
+    {
+      "query": "\"Willerslev\" 2004 \"Long-term persistence of bacterial DNA\" \"10.1016/j.cub.2003.12.012\" exact age limit 400,000 600,000 kyr Beacon Valley, and \"Bidle\" 2007 PNAS 10.1073/pnas.0702196104 DNA half-life",
+      "lead_number": 4,
+      "rationale": "Confirm exact permafrost DNA age cutoff and Beacon Valley DNA decay half-life in Bidle et al. 2007.",
+      "approx_useful_hits": 3
+    },
+    {
+      "query": "Did Melnykov 2026 PNAS 10.1073/pnas.2610659123 screen 2.7 million or 3.15 million bacterial and archaeal genomes, and did it or Shulgina Eddy 2021 eLife.71402 find any GAA codon reassignment in Solirubrobacterales?",
+      "lead_number": 5,
+      "rationale": "Check whether either large-scale genetic-code screen reported GAA reassignments in Solirubrobacterales.",
+      "approx_useful_hits": 2
+    },
+    {
+      "query": "\"Alternative genetic codes in bacteria and archaea identified with a fast k-mer\" Melnykov 2026 \"2.7\" OR \"3.15\" OR \"3,1\" OR \"2,7\" OR \"assemblies\"",
+      "lead_number": 5,
+      "rationale": "Domain-targeted (pnas.org) check for exact assembly count in Melnykov 2026 (2.7M vs 3.15M).",
+      "approx_useful_hits": 2
+    },
+    {
+      "query": "In Hasebe et al 2024 AEM 10.1128/aem.01247-24, what is metM, what organisms contain it, and is leuS ever located adjacent to metM in its gene cluster?",
+      "lead_number": 5,
+      "rationale": "Verify MetM function, taxonomic scope, and absence of adjacent leuS in Hasebe et al. 2024.",
+      "approx_useful_hits": 4
+    },
+    {
+      "query": "In Hartman Josephson Szostak 2006 PNAS 10.1073/pnas.0509219103 and Hartman 2007 PLoS ONE 10.1371/journal.pone.0000972, were cysteic acid, homocysteic acid, or sulfonate amino acids tested and found negative for LeuRS GluRS AspRS CysRS MetRS?",
+      "lead_number": 6,
+      "rationale": "Check Hartman 2006/2007 screening sets for explicit negative assays on homocysteate, cysteic acid, or sulfonate analogs.",
+      "approx_useful_hits": 3
+    },
+    {
+      "query": "Did Hartman Josephson Szostak 2006 PNAS 10.1073/pnas.0509219103 or Hartman 2007 PLoS ONE 10.1371/journal.pone.0000972 actually test cysteic acid or homocysteic acid? Quote the exact result for cysteic acid and AspRS GluRS LeuRS.",
+      "lead_number": 6,
+      "rationale": "Cross-check whether verbatim assay scores for cysteic/homocysteic acid appear in Hartman 2006/2007 vs Josephson 2005.",
+      "approx_useful_hits": 2
+    },
+    {
+      "query": "In Graham et al 2009 Biochemical Journal cysteate synthase BJ20090999, which alternative substrates besides O-phospho-L-serine and sulfite were tested (such as O-acetylhomoserine, homoserine, O-phosphohomoserine) and what were the null results?",
+      "lead_number": 7,
+      "rationale": "Check substrate-specificity null assays for the threonine-synthase-derived cysteate synthase MA3297.",
+      "approx_useful_hits": 3
+    },
+    {
+      "query": "In Ferla and Patrick 2014 Microbiology 10.1099/mic.0.077826-0 and Yamagata 1971 1989 and Kerr 1971 and Ozaki Shiio 1982, give exact DOI and activity of O-acetylhomoserine sulfhydrylase with Na2SO3 sulfite.",
+      "lead_number": 7,
+      "rationale": "Retrieve DOIs and sulfite-nucleophile specificity for canonical O-acetylhomoserine sulfhydrylases.",
+      "approx_useful_hits": 6
+    },
+    {
+      "query": "\"Hasebe\" 2024 \"aem.01247-24\" \"Na2S\" \"Na2S2\" \"sulfite\" \"thiosulfate\" exact activity \"MetM\"",
+      "lead_number": 7,
+      "rationale": "Check whether Hasebe et al. 2024 tested MetM against Na2SO3/sulfite or other inorganic sulfur donors.",
+      "approx_useful_hits": 3
+    },
+    {
+      "query": "\"Kerr\" 1971 \"J. Biol. Chem.\" \"246\" \"95\" \"O-acetylhomoserine sulfhydrylase from Neurospora\" exact DOI S0021-9258",
+      "lead_number": 7,
+      "rationale": "Resolve conflicting Elsevier DOI string for Kerr 1971 JBC 246:95-102.",
+      "approx_useful_hits": 2
+    },
+    {
+      "query": "\"O-acetylhomoserine sulfhydrylase\" OR \"O-succinylhomoserine sulfhydrylase\" \"Na2SO3\" OR \"sodium sulfite\" \"no activity\" OR \"inactive\" OR \"0%\" OR \"inhibits\"",
+      "lead_number": 7,
+      "rationale": "Broad search for direct 0%/inactive sulfite assays on bacterial MetY/MetZ sulfhydrylases.",
+      "approx_useful_hits": 2
+    },
+    {
+      "query": "In Mukai et al 2017 NAR 10.1093/nar/gkw898 allo-tRNA, were allo-tRNAs with UUC anticodon found and were allo-tRNAs tested for aminoacylation by LeuRS, SerRS, or GluRS, and what were the exact results?",
+      "lead_number": 8,
+      "rationale": "Check whether Mukai et al. 2017 contains a direct LeuRS rejection assay for UUC allo-tRNA.",
+      "approx_useful_hits": 3
+    },
+    {
+      "query": "In Du and Wang 2003 NAR gkg382, Asahara et al 1993 JMB 10.1006/jmbi.1993.1277, and Palencia et al 2012 NSMB 10.1038/nsmb.2317, what is the exact fold drop in kcat/Km of E. coli LeuRS when nucleotides are inserted into the tRNA D-loop or D-stem?",
+      "lead_number": 8,
+      "rationale": "Search for quantitative kcat/Km loss from D-loop insertions in bacterial LeuRS kinetics and structures.",
+      "approx_useful_hits": 4
+    },
+    {
+      "query": "\"Tocchini-Valentini\" 2000 \"tRNALeu\" \"D-loop\" OR \"Larkin\" 2002 \"LeuRS\" \"D-loop\" insertion exact title DOI",
+      "lead_number": 8,
+      "rationale": "Check additional classic LeuRS D-loop studies for quantitative insertion assays.",
+      "approx_useful_hits": 2
+    },
+    {
+      "query": "Did Richmond 1962 Bacteriol Rev, Hortin Boime 1983, Fowden 1967, or any pre-1990 study test L-homocysteic acid or L-cysteic acid incorporation into bacterial proteins or charging by GluRS AspRS?",
+      "lead_number": 9,
+      "rationale": "Check pre-1990 amino-acid analog reviews/screens for null assays on L-homocysteic or L-cysteic acid.",
+      "approx_useful_hits": 3
+    },
+    {
+      "query": "\"homocysteic acid\" OR \"L-homocysteate\" (\"glutamyl-tRNA synthetase\" OR \"leucyl-tRNA synthetase\" OR \"EF-Tu\" OR \"ribosome\" OR \"aminoacyl-tRNA\" OR \"mRNA translation\" OR \"ClpXP\" OR \"ClpP\")",
+      "lead_number": 9,
+      "rationale": "Broad cross-check for any direct biochemical null assay involving L-homocysteate with translation or protease components.",
+      "approx_useful_hits": 2
+    },
+    {
+      "query": "How conserved are Glu216 and Asp217 in bacterial EF-Tu across all bacteria, and does any natural bacterial EF-Tu or EF-Tu paralog lack Glu216 Asp217? Also check Sanderson Uhlenbeck 2007 and Schrader Chapman Uhlenbeck.",
+      "lead_number": 9,
+      "rationale": "Evaluate bacterial EF-Tu acidic-pocket conservation and whether natural variants/paralogs lack E216/D217.",
+      "approx_useful_hits": 5
+    },
+    {
+      "query": "\"Park\" 2011 \"Expanding the genetic code of Escherichia coli with phosphoserine\" \"10.1126/science.1207203\" \"E216\" \"D217\" OR \"E215\" \"D216\" EF-Tu conservation \"homocysteate\" OR \"cysteate\"",
+      "lead_number": 9,
+      "rationale": "Verify EF-Tu rejection of acidic non-canonical aa-tRNA (Sep) and check whether sulfonates were tested.",
+      "approx_useful_hits": 3
+    },
+    {
+      "query": "\"EF-Sep\" \"H67R\" \"Park\" 2011 \"N274W\" exact six mutations \"E216\" \"D217\" \"D216\" \"E217\"",
+      "lead_number": 9,
+      "rationale": "Domain-targeted (pmc.ncbi.nlm.nih.gov) verification of exact EF-Sep mutations and E216/D217 numbering.",
+      "approx_useful_hits": 2
+    },
+    {
+      "query": "\"10.1093/nar/gkt1373\" OR \"Haruna\" 2014 \"Nucleic Acids Research\" selenocysteine EF-Tu exact title DOI, and \"Monciardini\" 2003 \"Conexibacter woesei\" exact DOI",
+      "lead_number": 9,
+      "rationale": "Verify exact DOIs for Haruna et al. 2014 (EF-Tu pocket engineering) and Monciardini et al. 2003 (Conexibacter woesei).",
+      "approx_useful_hits": 2
+    },
+    {
+      "query": "Grosjean de Crecy-Lagard Marck 2010 FEBS Letters 10.1016/j.febslet.2009.11.052 exact percentage of bacteria lacking tRNA Glu CUC, plus Kurata 2008 JBC M800233200 and Rozov 2016 Nature Communications 10.1038/ncomms10457",
+      "lead_number": 10,
+      "rationale": "Check whether Grosjean et al. 2010 reports an exact percentage of bacterial genomes lacking tRNA^Glu(CUC).",
+      "approx_useful_hits": 3
+    },
+    {
+      "query": "In Bell Baker Sauer 2019 eLife.46808, Kraut 2013 JBC M113.512533, and Gersch 2016 ACS Chem Biol acschembio.5b00757, what are the exact degradation stalling results for poly-Glu, poly-Asp, or acidic residues in ClpXP, ClpAP, and ClpP S1 pocket?",
+      "lead_number": 11,
+      "rationale": "Check ClpXP/ClpAP stalling on acidic tracts and ClpP S1-pocket exclusion of Glu/Asp.",
+      "approx_useful_hits": 4
+    },
+    {
+      "query": "\"e46808\" \"acidic\" \"GEGD\" \"fraction degraded\" OR \"Vmax\" OR \"stalled\" OR \"E12\" OR \"poly-E\"",
+      "lead_number": 11,
+      "rationale": "Domain-targeted (elifesciences.org) verbatim check of ClpXP degradation fraction for the acidic cassette in Bell et al. 2019.",
+      "approx_useful_hits": 2
+    },
+    {
+      "query": "\"Kraut\" 2013 \"M113.512533\" exact title abstract \"slippery\" \"glutamate\" OR \"acidic\" OR \"ClpXP\" OR \"proteasome\"",
+      "lead_number": 11,
+      "rationale": "Verify exact substrates reanalyzed in Kraut 2013 (GAr/GRR vs poly-Glu/acidic).",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "\"10.1016/j.chembiol.2009.05.007\" Barkow 2009 abstract, and \"10.1016/j.cub.2003.12.012\" Willerslev 2004 \"Beacon Valley\" OR \"Antarctica\" OR \"1.5\" OR \"400,000\"",
+      "lead_number": 11,
+      "rationale": "Check ClpXP tolerance of unnatural/non-standard peptide backbones and side chains in Barkow et al. 2009.",
+      "approx_useful_hits": 2
+    },
+    {
+      "query": "\"Price\" \"Sowers\" 2004 \"pnas.0400522101\" \"69\" OR \"110\" \"kJ\" \"activation energy\" exact quote",
+      "lead_number": 12,
+      "rationale": "Verify exact activation energy reported in Price & Sowers 2004 (69 vs 110 kJ/mol).",
+      "approx_useful_hits": 2
+    },
+    {
+      "query": "\"Tijhuis\" 1993 \"69 kJ\" \"Price and Sowers\" 2004 OR \"69.4\" OR \"69 kJ/mol\" maintenance energy",
+      "lead_number": 12,
+      "rationale": "Trace the origin of the 69 kJ/mol maintenance activation energy figure.",
+      "approx_useful_hits": 2
+    },
+    {
+      "query": "\"Peng\" 2016 \"selenocysteine\" \"bacteria\" \"21.5%\" exact DOI title journal, and \"Zhang\" \"Gladyshev\" 2006 \"Genome Biology\" selenocysteine loss DOI",
+      "lead_number": 12,
+      "rationale": "Verify exact DOI and Sec utilization percentage in Zhang et al. 2006.",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "Peng 2016 \"selenocysteine\" OR \"pyrrolysine\" bacteria genomics exact title journal DOI",
+      "lead_number": 12,
+      "rationale": "Retrieve exact title, journal, and DOI for Peng et al. 2016 bacterial selenium/Sec genomics study.",
+      "approx_useful_hits": 2
+    },
+    {
+      "query": "\"Reiter\" 2010 \"Nature\" RNase P tRNA elbow D-loop DOI, and \"Kirsebom\" OR \"Hardt\" 1993 D-loop insertion RNase P cleavage tRNA",
+      "lead_number": 12,
+      "rationale": "Check structural/biochemical studies of bacterial RNase P recognition of the tRNA D-loop/elbow.",
+      "approx_useful_hits": 2
+    },
+    {
+      "query": "\"10.1021/bi00211a014\" Hardt 1993 D arm RNase P cleavage abstract, and \"10.1038/nsmb.2317\" Palencia 2012 D-loop LeuRS abstract",
+      "lead_number": 12,
+      "rationale": "Verify exact D-arm perturbation results in Hardt et al. 1993 and structural scope of Palencia et al. 2012.",
+      "approx_useful_hits": 2
+    }
+  ],
+  "leads_rechecked": [
+    {
+      "lead_number": 1,
+      "target_id": "NEG-C1",
+      "outcome": "RECOVERED_NEW_CONSTRAINT",
+      "summary": "Stal et al. (2021, 10.1029/2020GC009428, Aq1) estimates low baseline geothermal heat flow across the East Antarctic craton of mostly 40-50 mW/m2 (regional average/median ~45-50 mW/m2, not strictly <40 mW/m2 everywhere). Vieira et al. (2010, 10.1002/ppp.685) synthesizes IPY 2007-2009 Antarctic boreholes showing coastal East Antarctic oases (Schirmacher, Larsemann, Vestfold, Bunger Hills) have near-surface mean annual ground temperatures around -7 C to -10 C and thick continuous permafrost, with taliks restricted to localized deep lakes or meltwater pathways rather than shallow dry soil/bedrock boreholes. Samarkin et al. (2010, 10.1038/ngeo847) documents abiotic N2O emission from Don Juan Pond's CaCl2 brine (unfrozen down to -50 C; follow-up literature referencing its chemistry places water activity aw at ~0.30-0.45, often cited <0.45).",
+      "logical_gap_remaining": "Regional craton GHF models, shallow coastal oasis boreholes, and a single hypersaline CaCl2 pond do not exhaustively rule out localized, geothermally warmed, thermally buffered liquid-water pockets anywhere beneath Antarctic permafrost (e.g., West Antarctica, geothermal/volcanic anomalies, sub-lake/open taliks, or deep sub-permafrost strata below borehole depths), nor prove that all sub-permafrost liquid water has aw < 0.45."
+    },
+    {
+      "lead_number": 2,
+      "target_id": "NEG-C1",
+      "outcome": "RECOVERED_NEW_SCOPED_NEGATIVE",
+      "summary": "Marchant et al. (2002, 10.1130/0016-7606(2002)114<0718:FOPGAT>2.0.CO;2) documents continuous preservation of buried middle-Miocene glacier ice (~8 Myr or more) beneath sublimation till in central Beacon Valley under a sublimation-only regime with no melting. Lacelle et al. (2013, 10.1016/j.gca.2013.06.032) uses isotope geochemistry and modeling in University Valley to show excess ground ice formed by vapor condensation-diffusion rather than meltwater infiltration, with OSL-dated sediments up to ~150-170 kyr, mean annual soil temperature near -24 C, and zero degree days above freezing; however, sampling targeted the upper ~50-55 cm (probing/trenching to ~70-98 cm; massive buried ice to 5-6 m).",
+      "logical_gap_remaining": "Strictly scoped to shallow near-surface (upper-meter to ~6 m) permafrost at two hyper-arid upland McMurdo Dry Valleys sites; neither study constrains the deep sub-permafrost base (hundreds of meters down) nor any other Antarctic region."
+    },
+    {
+      "lead_number": 3,
+      "target_id": "NEG-C2",
+      "outcome": "RECOVERED_NEW_CONSTRAINT",
+      "summary": "For Davis et al. (2023, 10.1038/s43705-023-00216-w, Mercer Subglacial Lake), raw supplementary ASV/OTU tables are not verbatim-indexed, so zero reads for Solirubrobacterales/Thermoleophilia cannot be verified; moreover, indexed search summaries associate Actinobacteriota/Thermoleophilia/Solirubrobacterales with presence in the subglacial sediment assemblage rather than explicit absence. For Solirubrobacterales physiology, Singleton et al. (2003, 10.1099/ijs.0.02438-0; Solirubrobacter pauli, 19-38 C), Reddy & Garcia-Pichel (2009, 10.1099/ijs.0.64185-0; Patulibacter americanus, 5-30 C, opt ~25 C), Monciardini et al. (2003, 10.1099/ijs.0.02400-0; Conexibacter woesei, 4-37 C, opt 28-37 C), and Nouioui et al. (2018, 10.3389/fmicb.2018.02007) establish obligate aerobicity across characterized type species—constraining persistence in strictly anoxic niches—while showing the order is NOT restricted to strict mesophiles because cultured Patulibacter and Conexibacter species grow down to 4-5 C.",
+      "logical_gap_remaining": "Does not prove absence of Solirubrobacterales in Mercer Subglacial Lake (supplementary ASV table unresolvable and indexed summaries do not report absence) nor across unsampled Antarctic sub-permafrost/subglacial sediments; obligate aerobicity and >=4 C limits of cultured type strains do not exclude oxic/micro-oxic pockets, warmed pockets, dormancy, or divergent uncultured micro-lineages."
+    },
+    {
+      "lead_number": 4,
+      "target_id": "NEG-C2",
+      "outcome": "RECOVERED_NEW_CONSTRAINT",
+      "summary": "Willerslev et al. (2004, 10.1016/j.cub.2003.12.012) reports bacterial DNA survival in permafrost up to 400,000-600,000 years. Bidle et al. (2007, 10.1073/pnas.0702196104) analyzes five Antarctic ice samples (Beacon Valley) spanning 8 Myr and reports an exponential decline in average community DNA fragment size with a half-life of ~1.1 Myr. Kminek et al. (2003, 10.1667/0033-7587(2003)159[0722:rlftvo]2.0.co;2) calculates radiation-dependent viability limits for dormant bacterial spores lacking active DNA repair (<600 kyr in the top meter of Mars; ~100-160 Myr deeper in the Martian subsurface).",
+      "logical_gap_remaining": "These decay and sterilization bounds apply to dormant/non-repairing cells or dead DNA over 10^5-10^8 yr timescales (and Kminek et al. models Martian/halite radiation environments rather than Antarctic sub-permafrost); they do not rule out metabolically active, DNA-repairing bacteria in thermally buffered pockets, younger/recolonized niches, or Solirubrobacterales specifically."
+    },
+    {
+      "lead_number": 5,
+      "target_id": "NEG-C3",
+      "outcome": "RECOVERED_NEW_SCOPED_NEGATIVE",
+      "summary": "Shulgina & Eddy (2021, 10.7554/eLife.71402; Codetta, >250,000 bacterial/archaeal genomes) reported novel bacterial reassignments only in arginine codons (AGG, CGA, CGG) and no GAA reassignment in Solirubrobacterales. Melnykov (2026, 10.1073/pnas.2610659123; KACI) analyzed ~3,150,000 bacterial and archaeal NCBI genome assemblies (May 2026; NOT 2.7M), highlighted three candidate genetic-code variations (including an Asgard archaeal sense-codon reassignment), and likewise reported no peer-reviewed GAA reassignment in Solirubrobacterales in indexed text. Hasebe et al. (2024, 10.1128/aem.01247-24) characterized metM in Streptomyces albulus (Actinomycetota) clustered with metO (sulfur-carrier protein immediately downstream) with no adjacent leuS; Solirubrobacterales were not examined in that study. However, raw supplementary per-genome tables of Shulgina & Eddy (2021) and Melnykov (2026) were not verbatim-accessible via web search.",
+      "logical_gap_remaining": "Screens cover only sequenced NCBI assemblies available at each cutoff and rely on algorithmic thresholds that can miss unsampled/uncultured lineages, incomplete MAGs, rare/low-abundance taxa, or partial/transient decoding; per-genome supplementary Solirubrobacterales rows could not be inspected verbatim; Hasebe et al. (2024) did not exhaustively audit metM synteny across Solirubrobacterales."
+    },
+    {
+      "lead_number": 6,
+      "target_id": "NEG-C4a",
+      "outcome": "UNRESOLVABLE_FROM_INDEXED_TEXT",
+      "summary": "Hartman, Josephson & Szostak (2006, 10.1073/pnas.0509219103; 59 newly identified AARS substrates) and Hartman et al. (2007, 10.1371/journal.pone.0000972; 90+ analogs analyzed including 71 side-chain analogs, >50 incorporated) do not have their complete negative-hit supporting tables indexed in searchable web text. Indexed summaries list positive substrates for GluRS (4-methyl-Glu, 4-fluoro-Glu, 4,4-difluoro-Glu, quisqualic acid, ibotenic acid), AspRS (L-threo-beta-hydroxyaspartic acid), and LeuRS (aza-leucine), and neither L-homocysteic acid nor L-cysteic acid can be confirmed as explicitly tested and scored negative against LeuRS/GluRS/AspRS/CysRS/MetRS in either paper. One search summary claimed cysteic acid was positive for AspRS in Josephson, Hartman & Szostak (2005, JACS 127:11727-11735), but this could not be verified verbatim from the full text/tables.",
+      "logical_gap_remaining": "Unindexed supporting tables leave unconfirmed whether L-homocysteate, L-cysteic acid, or any sulfonate analog was tested and scored negative; furthermore, wild-type E. coli AARS assays would not rule out an uncharacterized, divergent auxiliary bacterial LeuRS homolog."
+    },
+    {
+      "lead_number": 7,
+      "target_id": "NEG-C4a",
+      "outcome": "RECOVERED_NEW_SCOPED_NEGATIVE",
+      "summary": "Crucially, Hasebe et al. (2024, 10.1128/aem.01247-24) establishes that MetM is a threonine-synthase-like PLP-dependent L-homocysteine synthase acting on O-phospho-L-homoserine (OPHS) using thiocarboxylated MetO as its physiological sulfur donor (with Na2S and Na2S2 tested as inorganic donors; sulfite was not verified as a tested direct donor yielding a published verbatim null). Graham et al. (2009, 10.1042/BJ20090999) characterizes the archaeal threonine-synthase paralog MA3297 (cysteate synthase, Methanosarcina acetivorans), demonstrating strict specificity for O-phospho-L-serine (OPS) + sulfite -> L-cysteate, with null conversion reported for alternative nucleophiles (at 5 mM) and homoserine-based analogs (L-homoserine, O-acetylhomoserine, O-phosphohomoserine). For canonical O-acetylhomoserine sulfhydrylases (MetY/OAHS), Ferla & Patrick (2014, 10.1099/mic.0.077826-0), Yamagata (1971, 10.1093/oxfordjournals.jbchem.a129712), Kerr (1971, 10.1016/S0021-9258(18)62537-2), Ozaki & Shiio (1982, 10.1093/oxfordjournals.jbchem.a133799), and Yamagata (1989, 10.1016/0300-9084(89)90016-3) establish H2S (and methanethiol) as active sulfur donors rather than sulfite; grounded summaries report sulfite as inactive/requiring prior reduction, though verbatim numerical Na2SO3 assay rows in the 1971/1982 tables could not be independently extracted from indexed text.",
+      "logical_gap_remaining": "No verbatim-verified peer-reviewed null assay tests a bacterial MetM-like homolog with OPHS + Na2SO3 for L-homocysteate production. Graham et al. (2009) tests an archaeal enzyme (MA3297) and actually illustrates that a threonine-synthase-like PLP scaffold can utilize sulfite on a phospho-amino-acid (OPS). Canonical MetY/MetZ sulfhydrylases use OAH/OSH rather than OPHS, Yamagata (1971) and Kerr (1971) studied fungi, and primary 1971/1982 Na2SO3 table rows were not verbatim-confirmed."
+    },
+    {
+      "lead_number": 8,
+      "target_id": "NEG-C4a",
+      "outcome": "RECOVERED_NEW_CONSTRAINT",
+      "summary": "Mukai et al. (2017, 10.1093/nar/gkw898) discovered allo-tRNAs (8/4 and 9/3 12-bp acceptor branches, 35 anticodons including a rare UUC anticodon matching the GAA Glu codon), characterized primarily as SerRS substrates via sequence/structural features and in vivo E. coli suppression rather than isolated in vitro LeuRS null assays—so it does not directly prove LeuRS rejects a UUC allo-tRNA. None of Asahara et al. (1993, 10.1006/jmbi.1993.1277), Du & Wang (2003, 10.1093/nar/gkg382), or Palencia et al. (2012, 10.1038/nsmb.2317) measured exact kcat/Km loss for systematic ~+20 nt D-loop insertions: Asahara et al. mapped identity determinants (A73, A14, tertiary core) with relative Vmax/Km up to ~0.1 for transplanted tRNA^Ser/Tyr constructs; Du & Wang (2003) mutated/deleted D-loop/TpsiC-loop tertiary base-pair residues (e.g., G18:U55, G19:C56, delta16/17, delta18/19), severely impairing E. coli LeuRS aminoacylation and editing (exact table values not verbatim-retrieved); Palencia et al. (2012) reported cocrystal structures without D-loop insertion kinetics.",
+      "logical_gap_remaining": "No study quantifies E. coli LeuRS kinetics on a +20 nt enlarged D-loop insertion (as opposed to deletions/point mutations disrupting the D/T elbow) or tests a UUC allo-tRNA in vitro against LeuRS; canonical E. coli LeuRS constraints do not exclude a co-evolved auxiliary bacterial LeuRS homolog."
+    },
+    {
+      "lead_number": 9,
+      "target_id": "NEG-C4b",
+      "outcome": "RECOVERED_NEW_CONSTRAINT",
+      "summary": "The pre-1990 analog-screen sub-lead is a dead end: Richmond (1962, Bacteriol. Rev. 26:398-420), Fowden, Lewis & Tristram (1967, Adv. Enzymol. 29:89-163), Hortin & Boime (1983), and indexed details of Ravel, Wang, Heinemeyer & Shive (1965, JBC 240:432-438) do not contain L-homocysteic or L-cysteic acid bacterial incorporation or GluRS/AspRS null assays, and no pre-steady-state kpep measurement for L-homocysteate on bacterial ribosomes was found. For EF-Tu, Park et al. (2011, 10.1126/science.1207203) and Haruna et al. (2014, 10.1093/nar/gku691) confirm that wild-type E. coli EF-Tu rejects negatively charged O-phosphoserine (Sep)-tRNA via its conserved acidic amino-acid-binding pocket (E216, D217 in Met1-inclusive numbering), requiring six mutations in EF-Sep (H67R, E216N, D217G, F219Y, T229S, N274W) to incorporate Sep. No exact 100% bacterial-wide invariance statistic for E216/D217 was recovered, and related specialized GTPases/divergent lineages (e.g., SelB) vary at the pocket.",
+      "logical_gap_remaining": "No direct EF-Tu Kd or ribosomal kpep null assay exists for L-homocysteate. Park et al. (2011) tested phosphoserine (charge -2 at neutral pH), not a singly charged sulfonate like L-homocysteate (charge -1), whereas wild-type EF-Tu naturally delivers singly negative Glu-tRNA^Glu and Asp-tRNA^Asp via compensatory tight T-stem binding (Sanderson & Uhlenbeck 2007). NEG-C4b also permits a 'variant EF,' which wild-type E. coli EF-Tu assays do not exclude."
+    },
+    {
+      "lead_number": 10,
+      "target_id": "NEG-C4b",
+      "outcome": "CONFIRMED_DEAD_END",
+      "summary": "Grosjean, de Crecy-Lagard & Marck (2010, 10.1016/j.febslet.2009.11.052) is a comparative review and does NOT state a standalone exact percentage of bacterial genomes lacking tRNA^Glu(CUC); it notes that representative bacteria like E. coli lack tRNA^Glu(CUC) and decode both GAA and GAG using mnm5s2U34-modified tRNA^Glu(UUC), with lineage-level variation. Kurata et al. (2008, 10.1074/jbc.M800233200) and Rozov et al. (2016, 10.1038/ncomms10457) establish that C5-modified/hypermodified U34 (e.g., mnm5s2U) stabilizes U-G wobble pairing in bacterial ribosomes.",
+      "logical_gap_remaining": "No exact genome-wide absence fraction is reported, and even widespread absence in model bacteria does not exclude bacterial lineages that encode a dedicated tRNA^Glu(CUC) (decoding GAG as Glu) alongside a distinct GAA-reading tRNA(UUC)."
+    },
+    {
+      "lead_number": 11,
+      "target_id": "NEG-C5",
+      "outcome": "CONFIRMED_DEAD_END",
+      "summary": "All components of this lead fail to support NEG-C5 (and the primary ClpXP papers undermine it). Bell, Baker & Sauer (2019, 10.7554/eLife.46808) tested a 12-residue acidic cassette (GEGD GEGD GEGD) on ClpXP and observed robust degradation (fraction degraded in vivo = 0.96 +/- 0.01), NOT stalling. Kraut (2013, 10.1074/jbc.M113.512533) reanalyzed EBNA1 glycine-alanine repeats (GAr) for ClpXP (alongside p105 GRR), NOT poly-Glu, poly-Asp, or sulfonate residues. Barkow et al. (2009, 10.1016/j.chembiol.2009.05.007) showed ClpXP translocates synthetic peptides despite wide variations in side-chain polarity, size, and chirality. Gersch et al. (2016, 10.1021/acschembio.5b00757) showed ClpP has attenuated/broad cleavage specificity preferring hydrophobic/aliphatic P1 residues (Met, Leu, Ala, Val, Ser) and disfavoring free Glu/Asp (while accommodating benzyl-protected Asp/Glu in extended libraries), which does not prevent degradation of a polypeptide containing scattered acidic residues because ClpP cleaves at other hydrophobic P1 sites. No peer-reviewed assay showing bacterial ClpXP/ClpAP/Lon/HslUV/FtsH resistance of cysteic-acid, homocysteate, or 4-sulfophenylalanine polypeptides was found.",
+      "logical_gap_remaining": "Complete absence of direct negative evidence showing sulfonate-containing bacterial polypeptides cannot misfold and undergo rapid clearance by ClpXP, ClpAP, Lon, HslUV, or FtsH; disfavored P1 cleavage at free Glu/Asp in ClpP does not block proteolytic clearance of full-length proteins."
+    },
+    {
+      "lead_number": 12,
+      "target_id": "NEG-JOINT",
+      "outcome": "RECOVERED_NEW_CONSTRAINT",
+      "summary": "No peer-reviewed paper was found directly testing a ~+20 nt D-loop insertion in a bacterial tRNA against RNase P, EF-Tu, or the 70S ribosome A-site to prove steric impossibility. Reiter et al. (2010, 10.1038/nature09516) solves the bacterial RNase P holoenzyme-tRNA structure showing P RNA contacts with the tRNA elbow (TpsiC/D-loops). Hardt et al. (1993, 10.1021/bi00211a014) tested D-arm deletions (not insertions): E. coli RNase P still processed D-arm-deleted pre-tRNA (with lowered affinity), whereas T. thermophilus and HeLa RNase P were strongly impaired, and Pb2+ hydrolysis of the D arm was unchanged upon enzyme binding. For expanded-code loss, Zhang et al. (2006, 10.1186/gb-2006-7-10-r94) found ~21.5% of sequenced bacteria utilize selenocysteine with frequent lineage-specific loss, and Peng et al. (2016, 10.1038/ismej.2015.246) surveyed 5,207 bacterial genomes confirming restricted phylogenetic/ecological distribution of Sec traits (Pyl is even rarer). Fact-check: Price & Sowers (2004, 10.1073/pnas.0400522101) reports a single activation energy of ~110 kJ/mol (verbatim 'approx. 110 kJ'), NOT 69 kJ/mol (which comes from Tijhuis et al. 1993, 10.1002/bit.260420415).",
+      "logical_gap_remaining": "Structural elbow contacts, D-arm deletion sensitivity, evolutionary rarity/loss of Sec/Pyl, and Arrhenius metabolic-rate scaling (~110 kJ/mol down to -40 C) impose plausibility/ecological constraints rather than proving that no living bacterium can simultaneously satisfy all 9 conditions of NEG-JOINT; no direct +20 nt D-loop steric-clash experiment in bacteria was recovered."
+    }
+  ],
+  "new_candidates": [
+    {
+      "target_id": "NEG-C1",
+      "citation_short": "Stal et al. (2021)",
+      "title": "Antarctic geothermal heat flow model: Aq1",
+      "journal": "Geochemistry, Geophysics, Geosystems",
+      "year": 2021,
+      "doi": "10.1029/2020GC009428",
+      "is_peer_reviewed_journal": true,
+      "surfaced_by_query": "What is the exact geothermal heat flow in mW/m2 in Stal et al 2021 10.1029/2020GC009428 for East Antarctica craton, and what is the exact water activity aw of Don Juan Pond in Samarkin et al 2010 10.1038/ngeo847?",
+      "negative_evidence_finding": "Continental-scale Aq1 GHF model yields low baseline heat flow of mostly 40-50 mW/m2 (average/median ~45-50 mW/m2) across the East Antarctic craton, constraining widespread conductive sub-permafrost warming there.",
+      "tested_scope": "Continental Antarctic GHF model Aq1 integrating seismic, magnetic, and geological observables; East Antarctic craton subset.",
+      "logical_gap_to_universal_target": "Does not prove GHF <40 mW/m2 continent-wide, and continental-scale resolution does not exclude localized geothermal anomalies, West Antarctic heat flow, or sub-lake taliks anywhere beneath Antarctic permafrost.",
+      "rubric_label": "INDIRECT_OR_CONSTRAINT_EVIDENCE"
+    },
+    {
+      "target_id": "NEG-C1",
+      "citation_short": "Vieira et al. (2010)",
+      "title": "Thermal state of permafrost and active-layer monitoring in the Antarctic: advances during the International Polar Year 2007–2009",
+      "journal": "Permafrost and Periglacial Processes",
+      "year": 2010,
+      "doi": "10.1002/ppp.685",
+      "is_peer_reviewed_journal": true,
+      "surfaced_by_query": "East Antarctica permafrost borehole temperatures Schirmacher Larsemann Vestfold Bunger Hills Sor Rondane Vieira et al 2010 Permafrost Periglacial Processes Guglielmin 2012 Bockheim talik absence",
+      "negative_evidence_finding": "IPY 2007-2009 borehole synthesis reports continuous cold permafrost across coastal East Antarctic oases (e.g., Schirmacher, Larsemann, Vestfold Hills) with near-surface MAGT roughly -7 C to -10 C and absence of shallow terrestrial taliks away from localized lakes/hydrological pathways.",
+      "tested_scope": "IPY 2007-2009 Antarctic borehole and active-layer monitoring network (predominantly shallow near-surface boreholes in bedrock/soil).",
+      "logical_gap_to_universal_target": "Does not rule out deep sub-permafrost taliks below monitored depths, sub-lake taliks, or localized geothermally warmed pockets in unmonitored Antarctic sectors.",
+      "rubric_label": "INDIRECT_OR_CONSTRAINT_EVIDENCE"
+    },
+    {
+      "target_id": "NEG-C1",
+      "citation_short": "Samarkin et al. (2010)",
+      "title": "Abiotic nitrous oxide emission from the hypersaline Don Juan Pond in Antarctica",
+      "journal": "Nature Geoscience",
+      "year": 2010,
+      "doi": "10.1038/ngeo847",
+      "is_peer_reviewed_journal": true,
+      "surfaced_by_query": "Stal et al 2021 G3 10.1029/2020GC009428 geothermal heat flow East Antarctica oases Schirmacher Larsemann Vestfold Bunger Hills Sor Rondane and Samarkin et al 2010 Nature Geoscience 10.1038/ngeo847 Don Juan Pond water activity sterility",
+      "negative_evidence_finding": "Demonstrates that N2O production in hypersaline CaCl2-dominated Don Juan Pond (unfrozen down to -50 C) is driven by abiotic chemical reactions rather than typical microbial pathways; follow-up literature referencing its brine chemistry cites aw ~0.30-0.45.",
+      "tested_scope": "Don Juan Pond surface CaCl2 brine, Wright Valley, McMurdo Dry Valleys, Antarctica.",
+      "logical_gap_to_universal_target": "Single extreme hypersaline surface pond; does not generalize to prove all unfrozen sub-permafrost Antarctic water pockets have aw <0.45 or are abiotic/sterile.",
+      "rubric_label": "INDIRECT_OR_CONSTRAINT_EVIDENCE"
+    },
+    {
+      "target_id": "NEG-C1",
+      "citation_short": "Marchant et al. (2002)",
+      "title": "Formation of patterned ground and sublimation till over Miocene glacier ice in Beacon Valley, southern Victoria Land, Antarctica",
+      "journal": "Geological Society of America Bulletin",
+      "year": 2002,
+      "doi": "10.1130/0016-7606(2002)114<0718:FOPGAT>2.0.CO;2",
+      "is_peer_reviewed_journal": true,
+      "surfaced_by_query": "Marchant et al 2002 GSA Bulletin Beacon Valley and Lacelle et al 2013 GCA 10.1016/j.gca.2013.06.032 University Valley Antarctica permafrost no melting million years exact DOIs and claims",
+      "negative_evidence_finding": "Documents continuous frozen preservation of buried middle-Miocene glacier ice (~8 Myr or older) beneath sublimation till in central Beacon Valley, proving absence of melting under a sublimation-only regime at that horizon.",
+      "tested_scope": "Near-surface sublimation till and underlying buried Miocene glacier ice in central Beacon Valley, southern Victoria Land.",
+      "logical_gap_to_universal_target": "Scoped to one upland valley's shallow buried ice and till; does not test the deep sub-permafrost base or other Antarctic regions.",
+      "rubric_label": "SCOPED_NEGATIVE_EVIDENCE"
+    },
+    {
+      "target_id": "NEG-C1",
+      "citation_short": "Lacelle et al. (2013)",
+      "title": "Excess ground ice of condensation–diffusion origin in University Valley, Dry Valleys of Antarctica: evidence from isotope geochemistry and numerical modeling",
+      "journal": "Geochimica et Cosmochimica Acta",
+      "year": 2013,
+      "doi": "10.1016/j.gca.2013.06.032",
+      "is_peer_reviewed_journal": true,
+      "surfaced_by_query": "Marchant et al 2002 GSA Bulletin Beacon Valley and Lacelle et al 2013 GCA 10.1016/j.gca.2013.06.032 University Valley Antarctica permafrost no melting million years exact DOIs and claims",
+      "negative_evidence_finding": "Shows excess ground ice in University Valley formed via vapor condensation-diffusion without liquid meltwater infiltration, with OSL-dated sediments up to ~150-170 kyr, mean annual soil temperature near -24 C, and zero degree days above freezing.",
+      "tested_scope": "Shallow near-surface permafrost cores (typically upper 50-55 cm; probing/trenching to ~70-98 cm; massive ice to 5-6 m) in University Valley, McMurdo Dry Valleys.",
+      "logical_gap_to_universal_target": "Does not sample deep sub-permafrost sediments/bedrock or other Antarctic localities.",
+      "rubric_label": "SCOPED_NEGATIVE_EVIDENCE"
+    },
+    {
+      "target_id": "NEG-C2",
+      "citation_short": "Singleton et al. (2003)",
+      "title": "Solirubrobacter pauli gen. nov., sp. nov., a mesophilic bacterium within the Rubrobacteridae related to common soil clones",
+      "journal": "International Journal of Systematic and Evolutionary Microbiology",
+      "year": 2003,
+      "doi": "10.1099/ijs.0.02438-0",
+      "is_peer_reviewed_journal": true,
+      "surfaced_by_query": "Solirubrobacterales obligate aerobe minimum growth temperature Singleton 2003 10.1099/ijs.0.02438-0 Reddy Garcia-Pichel 2009 10.1099/ijs.0.64185-0 Nouioui 2018 10.3389/fmicb.2018.02007",
+      "negative_evidence_finding": "Establishes the type species Solirubrobacter pauli as an obligate aerobe and mesophile growing at ~19-38 C (optimum ~30 C), unable to grow anaerobically or at cold/psychrophilic temperatures.",
+      "tested_scope": "Single cultured type species (Solirubrobacter pauli) in laboratory culture.",
+      "logical_gap_to_universal_target": "Does not exclude other psychrotolerant Solirubrobacterales (e.g., Patulibacter at 5 C, Conexibacter at 4 C), warmed oxic pockets, or uncultured divergent lineages.",
+      "rubric_label": "INDIRECT_OR_CONSTRAINT_EVIDENCE"
+    },
+    {
+      "target_id": "NEG-C2",
+      "citation_short": "Reddy & Garcia-Pichel (2009)",
+      "title": "Description of Patulibacter americanus sp. nov., isolated from biological soil crusts, emended description of the genus Patulibacter Takahashi et al. 2006 and proposal of Solirubrobacterales ord. nov. and Thermoleophilales ord. nov.",
+      "journal": "International Journal of Systematic and Evolutionary Microbiology",
+      "year": 2009,
+      "doi": "10.1099/ijs.0.64185-0",
+      "is_peer_reviewed_journal": true,
+      "surfaced_by_query": "Solirubrobacterales obligate aerobe minimum growth temperature Singleton 2003 10.1099/ijs.0.02438-0 Reddy Garcia-Pichel 2009 10.1099/ijs.0.64185-0 Nouioui 2018 10.3389/fmicb.2018.02007",
+      "negative_evidence_finding": "Formally establishes order Solirubrobacterales with cultured members characterized as obligate aerobes (Patulibacter americanus: obligate aerobe, growth 5-30 C, optimum ~25 C, no growth below 5 C reported).",
+      "tested_scope": "Cultured Patulibacter americanus and described type taxa used to define Solirubrobacterales ord. nov.",
+      "logical_gap_to_universal_target": "Growth down to 5 C shows psychrotolerance rather than strict mesophily; does not exclude oxic/micro-oxic or warmed Antarctic subsurface pockets or uncultured anaerobic relatives.",
+      "rubric_label": "INDIRECT_OR_CONSTRAINT_EVIDENCE"
+    },
+    {
+      "target_id": "NEG-C2",
+      "citation_short": "Monciardini et al. (2003)",
+      "title": "Conexibacter woesei gen. nov., sp. nov., a novel representative of a deep evolutionary line of descent within the class Actinobacteria",
+      "journal": "International Journal of Systematic and Evolutionary Microbiology",
+      "year": 2003,
+      "doi": "10.1099/ijs.0.02400-0",
+      "is_peer_reviewed_journal": true,
+      "surfaced_by_query": "\"10.1093/nar/gkt1373\" OR \"Haruna\" 2014 \"Nucleic Acids Research\" selenocysteine EF-Tu exact title DOI, and \"Monciardini\" 2003 \"Conexibacter woesei\" exact DOI",
+      "negative_evidence_finding": "Characterizes Conexibacter woesei (Solirubrobacterales) as a strict/obligate aerobe (supporting the anoxic-niche constraint), though it grows down to 4 C (4-37 C).",
+      "tested_scope": "Cultured type strain Conexibacter woesei.",
+      "logical_gap_to_universal_target": "Growth at 4 C weakens any universal >10 C minimum-temperature exclusion for Solirubrobacterales; does not rule out oxic pockets or uncultured micro-lineages.",
+      "rubric_label": "INDIRECT_OR_CONSTRAINT_EVIDENCE"
+    },
+    {
+      "target_id": "NEG-C2",
+      "citation_short": "Willerslev et al. (2004)",
+      "title": "Long-term persistence of bacterial DNA",
+      "journal": "Current Biology",
+      "year": 2004,
+      "doi": "10.1016/j.cub.2003.12.012",
+      "is_peer_reviewed_journal": true,
+      "surfaced_by_query": "Willerslev et al 2004 Current Biology 10.1016/j.cub.2003.12.012 long-term persistence bacterial DNA permafrost Beacon Valley limit and Kminek et al 2003 ionizing radiation sterilization Mars permafrost DOI",
+      "negative_evidence_finding": "Constrains long-term bacterial DNA persistence in permafrost to up to 400,000-600,000 years due to eventual hydrolysis/oxidation/fragmentation over geological timescales.",
+      "tested_scope": "Ancient permafrost and glacial ice samples evaluated for bacterial DNA persistence (Brief Communication, Curr. Biol. 14:R9-R10).",
+      "logical_gap_to_universal_target": "Applies to ancient frozen/non-replicating DNA persistence rather than actively repairing cells in a geothermally warmed pocket or younger/recolonized sediments.",
+      "rubric_label": "INDIRECT_OR_CONSTRAINT_EVIDENCE"
+    },
+    {
+      "target_id": "NEG-C2",
+      "citation_short": "Bidle et al. (2007)",
+      "title": "Fossil genes and microbes in the oldest ice on Earth",
+      "journal": "Proceedings of the National Academy of Sciences",
+      "year": 2007,
+      "doi": "10.1073/pnas.0702196104",
+      "is_peer_reviewed_journal": true,
+      "surfaced_by_query": "\"Willerslev\" 2004 \"Long-term persistence of bacterial DNA\" \"10.1016/j.cub.2003.12.012\" exact age limit 400,000 600,000 kyr Beacon Valley, and \"Bidle\" 2007 PNAS 10.1073/pnas.0702196104 DNA half-life",
+      "negative_evidence_finding": "Across five Antarctic ice samples spanning 8 Myr (including Beacon Valley), demonstrates an exponential decline in average community DNA size with a half-life of approximately 1.1 Myr.",
+      "tested_scope": "Five ancient Antarctic ice samples spanning 100 kyr to 8 Myr (Beacon Valley region).",
+      "logical_gap_to_universal_target": "Does not prove zero viable bacteria across all Antarctic sub-permafrost/subglacial sediments, nor exclude metabolically repairing cells or lineages isolated for <<1 Myr.",
+      "rubric_label": "INDIRECT_OR_CONSTRAINT_EVIDENCE"
+    },
+    {
+      "target_id": "NEG-C2",
+      "citation_short": "Kminek et al. (2003)",
+      "title": "Radiation-dependent limit for the viability of bacterial spores in halite fluid inclusions and on Mars",
+      "journal": "Radiation Research",
+      "year": 2003,
+      "doi": "10.1667/0033-7587(2003)159[0722:rlftvo]2.0.co;2",
+      "is_peer_reviewed_journal": true,
+      "surfaced_by_query": "Willerslev et al 2004 Current Biology 10.1016/j.cub.2003.12.012 long-term persistence bacterial DNA permafrost Beacon Valley limit and Kminek et al 2003 ionizing radiation sterilization Mars permafrost DOI",
+      "negative_evidence_finding": "Calculates ionizing-radiation sterilization bounds for dormant bacterial spores lacking active DNA repair: <600,000 years in the uppermost meter of Mars and ~100-160 Myr deeper in the Martian subsurface.",
+      "tested_scope": "Dormant bacterial spores (e.g., Bacillus subtilis) under modeled cosmic-ray and radionuclide doses in halite fluid inclusions and Mars.",
+      "logical_gap_to_universal_target": "Models dormant spores without active repair in non-Antarctic radiation environments; does not exclude active DNA-repairing bacteria or terrestrial sub-permafrost pockets.",
+      "rubric_label": "INDIRECT_OR_CONSTRAINT_EVIDENCE"
+    },
+    {
+      "target_id": "NEG-C3",
+      "citation_short": "Shulgina & Eddy (2021)",
+      "title": "A computational screen for alternative genetic codes in over 250,000 genomes",
+      "journal": "eLife",
+      "year": 2021,
+      "doi": "10.7554/eLife.71402",
+      "is_peer_reviewed_journal": true,
+      "surfaced_by_query": "Did Melnykov 2026 PNAS 10.1073/pnas.2610659123 screen 2.7 million or 3.15 million bacterial and archaeal genomes, and did it or Shulgina Eddy 2021 eLife.71402 find any GAA codon reassignment in Solirubrobacterales?",
+      "negative_evidence_finding": "Codetta screen of >250,000 bacterial and archaeal genomes identified novel bacterial sense-codon reassignments only in arginine codons (AGG, CGA, CGG) and reported no GAA codon reassignment in Solirubrobacterales.",
+      "tested_scope": "Over 250,000 sequenced bacterial and archaeal genomes available in NCBI at time of study.",
+      "logical_gap_to_universal_target": "Does not cover genomes sequenced after 2021 or unsampled/uncultured bacteria; supplementary per-genome Solirubrobacterales tables could not be inspected verbatim; Codetta requires sufficient codon/profile signal for reassignment calls.",
+      "rubric_label": "SCOPED_NEGATIVE_EVIDENCE"
+    },
+    {
+      "target_id": "NEG-C3",
+      "citation_short": "Melnykov (2026)",
+      "title": "Alternative genetic codes in bacteria and archaea identified with a fast k-mer–based algorithm",
+      "journal": "Proceedings of the National Academy of Sciences",
+      "year": 2026,
+      "doi": "10.1073/pnas.2610659123",
+      "is_peer_reviewed_journal": true,
+      "surfaced_by_query": "\"Alternative genetic codes in bacteria and archaea identified with a fast k-mer\" Melnykov 2026 \"2.7\" OR \"3.15\" OR \"3,1\" OR \"2,7\" OR \"assemblies\"",
+      "negative_evidence_finding": "Screened ~3,150,000 bacterial and archaeal NCBI genome assemblies (May 2026) with a fast k-mer-based algorithm (KACI), highlighting three candidate genetic-code variations (including an Asgard archaeal sense-codon reassignment) and reporting no GAA reassignment in Solirubrobacterales in indexed text.",
+      "tested_scope": "Approximately 3,150,000 bacterial and archaeal genome assemblies available at NCBI as of May 2026.",
+      "logical_gap_to_universal_target": "Excludes unsampled/uncultured organisms and assemblies absent from NCBI; supplementary per-genome calls are not verbatim-indexed; partial/transient decoding or incomplete MAGs may escape k-mer reassignment thresholds.",
+      "rubric_label": "SCOPED_NEGATIVE_EVIDENCE"
+    },
+    {
+      "target_id": "NEG-C3",
+      "citation_short": "Hasebe et al. (2024)",
+      "title": "Discovery of a novel methionine biosynthetic route via O-phospho-L-homoserine",
+      "journal": "Applied and Environmental Microbiology",
+      "year": 2024,
+      "doi": "10.1128/aem.01247-24",
+      "is_peer_reviewed_journal": true,
+      "surfaced_by_query": "In Hasebe et al 2024 AEM 10.1128/aem.01247-24, what is metM, what organisms contain it, and is leuS ever located adjacent to metM in its gene cluster?",
+      "negative_evidence_finding": "Identifies metM (OPHS-dependent, MetO-thiocarboxylate-dependent L-homocysteine synthase) in Streptomyces albulus clustered with metO (sulfur-carrier protein) with no adjacent leuS in the characterized metM gene clusters.",
+      "tested_scope": "Streptomyces albulus and surveyed Actinomycetota/bacterial/archaeal metM-metO homologs (Solirubrobacterales not specifically examined).",
+      "logical_gap_to_universal_target": "Does not exhaustively survey metM-homolog synteny across Solirubrobacterales or unsequenced bacteria, so it cannot rule out an auxiliary leuS adjacent to a metM paralog in Solirubrobacterales.",
+      "rubric_label": "SCOPED_NEGATIVE_EVIDENCE"
+    },
+    {
+      "target_id": "NEG-C4a",
+      "citation_short": "Graham et al. (2009)",
+      "title": "Convergent evolution of coenzyme M biosynthesis in the Methanosarcinales: cysteate synthase evolved from an ancestral threonine synthase",
+      "journal": "Biochemical Journal",
+      "year": 2009,
+      "doi": "10.1042/BJ20090999",
+      "is_peer_reviewed_journal": true,
+      "surfaced_by_query": "In Graham et al 2009 Biochemical Journal cysteate synthase BJ20090999, which alternative substrates besides O-phospho-L-serine and sulfite were tested (such as O-acetylhomoserine, homoserine, O-phosphohomoserine) and what were the null results?",
+      "negative_evidence_finding": "Characterizes cysteate synthase MA3297 (a threonine-synthase paralog) as strictly specific for O-phospho-L-serine + sulfite -> L-cysteate, with null catalytic turnover reported for L-homoserine, O-acetylhomoserine, and O-phosphohomoserine (no threonine synthase or homocysteate-forming activity) and for alternative nucleophiles tested at 5 mM.",
+      "tested_scope": "Purified Methanosarcina acetivorans MA3297 enzyme in vitro.",
+      "logical_gap_to_universal_target": "Archaeal enzyme rather than a bacterial MetM-like homolog; moreover, demonstrates that a threonine-synthase-derived PLP fold can accept sulfite as a nucleophile on a phospho-amino-acid (OPS), so it does not prove chemical impossibility for OPHS.",
+      "rubric_label": "SCOPED_NEGATIVE_EVIDENCE"
+    },
+    {
+      "target_id": "NEG-C4a",
+      "citation_short": "Kerr (1971)",
+      "title": "O-Acetylhomoserine sulfhydrylase from Neurospora. Purification and consideration of its function in homocysteine and methionine synthesis",
+      "journal": "Journal of Biological Chemistry",
+      "year": 1971,
+      "doi": "10.1016/S0021-9258(18)62537-2",
+      "is_peer_reviewed_journal": true,
+      "surfaced_by_query": "\"Kerr\" 1971 \"J. Biol. Chem.\" \"246\" \"95\" \"O-acetylhomoserine sulfhydrylase from Neurospora\" exact DOI S0021-9258",
+      "negative_evidence_finding": "Establishes purified O-acetylhomoserine sulfhydrylase specificity for sulfide (H2S) and methanethiol; search summaries state sulfite and thiosulfate were inactive, though verbatim numeric table rows for Na2SO3 could not be independently confirmed from indexed text.",
+      "tested_scope": "Purified Neurospora crassa (fungal) O-acetylhomoserine sulfhydrylase.",
+      "logical_gap_to_universal_target": "Eukaryotic (fungal) enzyme acting on O-acetylhomoserine, not a bacterial MetM-like OPHS enzyme; primary Na2SO3 table row unverified verbatim.",
+      "rubric_label": "INDIRECT_OR_CONSTRAINT_EVIDENCE"
+    },
+    {
+      "target_id": "NEG-C4a",
+      "citation_short": "Ozaki & Shiio (1982)",
+      "title": "Methionine Biosynthesis in Brevibacterium flavum: Properties and Essential Role of O-Acetylhomoserine Sulfhydrylase",
+      "journal": "Journal of Biochemistry",
+      "year": 1982,
+      "doi": "10.1093/oxfordjournals.jbchem.a133799",
+      "is_peer_reviewed_journal": true,
+      "surfaced_by_query": "In Ferla and Patrick 2014 Microbiology 10.1099/mic.0.077826-0 and Yamagata 1971 1989 and Kerr 1971 and Ozaki Shiio 1982, give exact DOI and activity of O-acetylhomoserine sulfhydrylase with Na2SO3 sulfite.",
+      "negative_evidence_finding": "Purified actinobacterial (Brevibacterium flavum) O-acetylhomoserine sulfhydrylase is PLP-dependent and specific for O-acetyl-L-homoserine (Km 2.0 mM) and H2S (Km 0.08 mM); grounded summaries report no direct activity with Na2SO3, though verbatim primary table values for Na2SO3 were not extracted.",
+      "tested_scope": "Purified Brevibacterium flavum O-acetylhomoserine sulfhydrylase (MetY-type).",
+      "logical_gap_to_universal_target": "Tests a MetY-type OAH sulfhydrylase rather than a MetM-like OPHS enzyme; verbatim Na2SO3 assay entry not verified from indexed text.",
+      "rubric_label": "INDIRECT_OR_CONSTRAINT_EVIDENCE"
+    },
+    {
+      "target_id": "NEG-C4a",
+      "citation_short": "Yamagata (1971)",
+      "title": "Homocysteine Synthesis in Yeast: Partial Purification and Properties of O-Acetylhomoserine Sulfhydrylase",
+      "journal": "Journal of Biochemistry",
+      "year": 1971,
+      "doi": "10.1093/oxfordjournals.jbchem.a129712",
+      "is_peer_reviewed_journal": true,
+      "surfaced_by_query": "In Ferla and Patrick 2014 Microbiology 10.1099/mic.0.077826-0 and Yamagata 1971 1989 and Kerr 1971 and Ozaki Shiio 1982, give exact DOI and activity of O-acetylhomoserine sulfhydrylase with Na2SO3 sulfite.",
+      "negative_evidence_finding": "Characterizes yeast O-acetylhomoserine sulfhydrylase as using H2S and methyl mercaptan rather than sulfite (grounded summary reports negligible/no turnover with Na2SO3; primary table row not verbatim-verified).",
+      "tested_scope": "Partially purified Saccharomyces cerevisiae O-acetylhomoserine sulfhydrylase.",
+      "logical_gap_to_universal_target": "Yeast (eukaryotic) OAH sulfhydrylase, not a bacterial MetM-like OPHS enzyme; primary Na2SO3 row unverified verbatim.",
+      "rubric_label": "INDIRECT_OR_CONSTRAINT_EVIDENCE"
+    },
+    {
+      "target_id": "NEG-C4a",
+      "citation_short": "Yamagata (1989)",
+      "title": "Roles of O-acetyl-L-homoserine sulfhydrylases in micro-organisms",
+      "journal": "Biochimie",
+      "year": 1989,
+      "doi": "10.1016/0300-9084(89)90016-3",
+      "is_peer_reviewed_journal": true,
+      "surfaced_by_query": "In Ferla and Patrick 2014 Microbiology 10.1099/mic.0.077826-0 and Yamagata 1971 1989 and Kerr 1971 and Ozaki Shiio 1982, give exact DOI and activity of O-acetylhomoserine sulfhydrylase with Na2SO3 sulfite.",
+      "negative_evidence_finding": "Reviews microbial OAH-SHLases as utilizing H2S for homocysteine synthesis, noting inorganic sulfate/sulfite requires prior reduction (e.g., via sulfite reductase) rather than direct OAH-SHLase usage.",
+      "tested_scope": "Pre-1989 characterized microbial OAH/OAS sulfhydrylases.",
+      "logical_gap_to_universal_target": "Review predates discovery of MetM (OPHS-dependent) and does not exclude an uncharacterized bacterial MetM homolog or direct sulfite assays across all PLP enzymes.",
+      "rubric_label": "INDIRECT_OR_CONSTRAINT_EVIDENCE"
+    },
+    {
+      "target_id": "NEG-C4a",
+      "citation_short": "Asahara et al. (1993)",
+      "title": "Recognition Nucleotides of Escherichia coli tRNA(Leu) and its Elements Facilitating Discrimination from tRNA(Ser) and tRNA(Tyr)",
+      "journal": "Journal of Molecular Biology",
+      "year": 1993,
+      "doi": "10.1006/jmbi.1993.1277",
+      "is_peer_reviewed_journal": true,
+      "surfaced_by_query": "In Du and Wang 2003 NAR gkg382, Asahara et al 1993 JMB 10.1006/jmbi.1993.1277, and Palencia et al 2012 NSMB 10.1038/nsmb.2317, what is the exact fold drop in kcat/Km of E. coli LeuRS when nucleotides are inserted into the tRNA D-loop or D-stem?",
+      "negative_evidence_finding": "Shows E. coli LeuRS relies on specific tertiary/core identity determinants (including A73 and invariant D-loop/arm elements like A14) rather than the anticodon; transplanted tRNA^Ser/Tyr mutants achieved only up to ~0.1 relative Vmax/Km of wild-type tRNA^Leu.",
+      "tested_scope": "In vitro E. coli LeuRS aminoacylation of tRNA^Leu, tRNA^Ser, and tRNA^Tyr transcript variants.",
+      "logical_gap_to_universal_target": "Did not systematically assay large (~+20 nt) D-loop insertions with exact kcat/Km drops, and covers only canonical E. coli LeuRS (not a divergent auxiliary LeuRS homolog).",
+      "rubric_label": "INDIRECT_OR_CONSTRAINT_EVIDENCE"
+    },
+    {
+      "target_id": "NEG-C4a",
+      "citation_short": "Du & Wang (2003)",
+      "title": "Tertiary structure base pairs between D- and TpsiC-loops of Escherichia coli tRNA(Leu) play important roles in both aminoacylation and editing",
+      "journal": "Nucleic Acids Research",
+      "year": 2003,
+      "doi": "10.1093/nar/gkg382",
+      "is_peer_reviewed_journal": true,
+      "surfaced_by_query": "In Du and Wang 2003 NAR gkg382, Asahara et al 1993 JMB 10.1006/jmbi.1993.1277, and Palencia et al 2012 NSMB 10.1038/nsmb.2317, what is the exact fold drop in kcat/Km of E. coli LeuRS when nucleotides are inserted into the tRNA D-loop or D-stem?",
+      "negative_evidence_finding": "Demonstrates that mutating or deleting conserved D-loop/TpsiC-loop tertiary base pairs (e.g., G18:U55, G19:C56, delta16/17, delta18/19) in E. coli tRNA^Leu substantially impairs both aminoacylation (predominantly kcat) and editing by LeuRS.",
+      "tested_scope": "In vitro E. coli LeuRS assays on mutant/deletion transcripts of E. coli tRNA^Leu.",
+      "logical_gap_to_universal_target": "Tested point mutations/deletions disrupting D/T tertiary pairs rather than ~+20 nt D-loop insertions preserving G18/G19; exact table kcat/Km values were not verbatim-extracted; limited to canonical E. coli LeuRS.",
+      "rubric_label": "INDIRECT_OR_CONSTRAINT_EVIDENCE"
+    },
+    {
+      "target_id": "NEG-C4a",
+      "citation_short": "Palencia et al. (2012)",
+      "title": "Structural dynamics of the aminoacylation and proofreading functional cycle of bacterial leucyl-tRNA synthetase",
+      "journal": "Nature Structural & Molecular Biology",
+      "year": 2012,
+      "doi": "10.1038/nsmb.2317",
+      "is_peer_reviewed_journal": true,
+      "surfaced_by_query": "\"10.1021/bi00211a014\" Hardt 1993 D arm RNase P cleavage abstract, and \"10.1038/nsmb.2317\" Palencia 2012 D-loop LeuRS abstract",
+      "negative_evidence_finding": "Cocrystal structures of E. coli LeuRS-tRNA^Leu in aminoacylation and editing states show tight, coordinated four-domain engagement and pivoting of the canonical tRNA during the catalytic/editing cycle.",
+      "tested_scope": "E. coli LeuRS-tRNA^Leu cocrystal structures (aminoacylation and editing conformations).",
+      "logical_gap_to_universal_target": "Structural study with no D-loop insertion kinetics; does not prove a divergent auxiliary bacterial LeuRS cannot accommodate an enlarged D-loop.",
+      "rubric_label": "INDIRECT_OR_CONSTRAINT_EVIDENCE"
+    },
+    {
+      "target_id": "NEG-C4b",
+      "citation_short": "Park et al. (2011)",
+      "title": "Expanding the genetic code of Escherichia coli with phosphoserine",
+      "journal": "Science",
+      "year": 2011,
+      "doi": "10.1126/science.1207203",
+      "is_peer_reviewed_journal": true,
+      "surfaced_by_query": "\"Park\" 2011 \"Expanding the genetic code of Escherichia coli with phosphoserine\" \"10.1126/science.1207203\" \"E216\" \"D217\" OR \"E215\" \"D216\" EF-Tu conservation \"homocysteate\" OR \"cysteate\"",
+      "negative_evidence_finding": "Demonstrates that wild-type E. coli EF-Tu stringently rejects O-phosphoserine (Sep)-tRNA due to electrostatic repulsion in its acidic binding pocket (E216, D217 in Met1-inclusive numbering), requiring six mutations (EF-Sep: H67R, E216N, D217G, F219Y, T229S, N274W) for cotranslational Sep incorporation.",
+      "tested_scope": "E. coli EF-Tu and engineered EF-Sep with O-phosphoserine-tRNA at UAG codons.",
+      "logical_gap_to_universal_target": "Tested O-phosphoserine (dianionic at neutral pH), not L-homocysteate (monoanionic sulfonate); wild-type EF-Tu accepts monoanionic Glu/Asp with tight-binding T-stems; does not exclude a natural bacterial variant EF or EF-Tu paralog.",
+      "rubric_label": "INDIRECT_OR_CONSTRAINT_EVIDENCE"
+    },
+    {
+      "target_id": "NEG-C4b",
+      "citation_short": "Haruna et al. (2014)",
+      "title": "Engineering the elongation factor Tu for efficient selenoprotein synthesis",
+      "journal": "Nucleic Acids Research",
+      "year": 2014,
+      "doi": "10.1093/nar/gku691",
+      "is_peer_reviewed_journal": true,
+      "surfaced_by_query": "\"10.1093/nar/gkt1373\" OR \"Haruna\" 2014 \"Nucleic Acids Research\" selenocysteine EF-Tu exact title DOI, and \"Monciardini\" 2003 \"Conexibacter woesei\" exact DOI",
+      "negative_evidence_finding": "Confirms that wild-type E. coli EF-Tu requires amino-acid-binding-pocket mutations (including positions E216/D217) to efficiently accept negatively charged/non-canonical Sec-tRNA for SECIS-free selenoprotein synthesis.",
+      "tested_scope": "E. coli EF-Tu and pocket-engineered variants with Sec-tRNA.",
+      "logical_gap_to_universal_target": "Does not test L-homocysteate or acidic sulfonate amino acids, and does not rule out natural variant EF paralogs or compensatory T-stem affinity.",
+      "rubric_label": "INDIRECT_OR_CONSTRAINT_EVIDENCE"
+    },
+    {
+      "target_id": "NEG-C4b",
+      "citation_short": "Grosjean et al. (2010)",
+      "title": "Deciphering synonymous codons in the three domains of life: co-evolution with specific tRNA modification enzymes",
+      "journal": "FEBS Letters",
+      "year": 2010,
+      "doi": "10.1016/j.febslet.2009.11.052",
+      "is_peer_reviewed_journal": true,
+      "surfaced_by_query": "Grosjean de Crecy-Lagard Marck 2010 FEBS Letters 10.1016/j.febslet.2009.11.052 exact percentage of bacteria lacking tRNA Glu CUC, plus Kurata 2008 JBC M800233200 and Rozov 2016 Nature Communications 10.1038/ncomms10457",
+      "negative_evidence_finding": "Reviews anticodon-sparing strategies showing that standard bacteria like E. coli lack a dedicated tRNA^Glu(CUC) isoacceptor and rely on mnm5s2U34-modified tRNA^Glu(UUC) to read both GAA and GAG codons; however, gives NO standalone exact percentage of bacterial genomes lacking tRNA^Glu(CUC).",
+      "tested_scope": "Comparative review across Bacteria, Archaea, and Eukarya (representative genomes).",
+      "logical_gap_to_universal_target": "Does not tabulate an exact bacterial-wide absence fraction and does not rule out bacterial lineages carrying tRNA^Glu(CUC) alongside a distinct GAA-reading tRNA(UUC).",
+      "rubric_label": "INDIRECT_OR_CONSTRAINT_EVIDENCE"
+    },
+    {
+      "target_id": "NEG-C5",
+      "citation_short": "Gersch et al. (2016)",
+      "title": "Barrel-shaped ClpP Proteases Display Attenuated Cleavage Specificities",
+      "journal": "ACS Chemical Biology",
+      "year": 2016,
+      "doi": "10.1021/acschembio.5b00757",
+      "is_peer_reviewed_journal": true,
+      "surfaced_by_query": "In Bell Baker Sauer 2019 eLife.46808, Kraut 2013 JBC M113.512533, and Gersch 2016 ACS Chem Biol acschembio.5b00757, what are the exact degradation stalling results for poly-Glu, poly-Asp, or acidic residues in ClpXP, ClpAP, and ClpP S1 pocket?",
+      "negative_evidence_finding": "Fluorogenic substrate profiling shows ClpP S1 pockets favor hydrophobic/aliphatic P1 residues (Met, Leu, Ala, Val, Ser) and strongly disfavor free acidic residues (Glu, Asp) at P1 (while still showing attenuated/broad overall specificity and accommodating benzyl-protected Asp/Glu in extended libraries).",
+      "tested_scope": "E. coli, S. aureus, and human mitochondrial ClpP proteases profiled with fluorogenic peptide libraries.",
+      "logical_gap_to_universal_target": "Disfavored cleavage immediately adjacent to free Glu/Asp does not test sulfonate residues (homocysteate) and does not prevent ClpXP/ClpAP from rapidly clearing a full-length polypeptide by cleaving at abundant hydrophobic P1 sites, nor does it constrain Lon, HslUV, or FtsH.",
+      "rubric_label": "INSUFFICIENT"
+    },
+    {
+      "target_id": "NEG-JOINT",
+      "citation_short": "Reiter et al. (2010)",
+      "title": "Structure of a bacterial ribonuclease P holoenzyme in complex with tRNA",
+      "journal": "Nature",
+      "year": 2010,
+      "doi": "10.1038/nature09516",
+      "is_peer_reviewed_journal": true,
+      "surfaced_by_query": "\"Reiter\" 2010 \"Nature\" RNase P tRNA elbow D-loop DOI, and \"Kirsebom\" OR \"Hardt\" 1993 D-loop insertion RNase P cleavage tRNA",
+      "negative_evidence_finding": "Crystal structure reveals how bacterial RNase P RNA directly contacts the conserved tRNA elbow (TpsiC and D-loops), constraining elbow geometry during 5' maturation.",
+      "tested_scope": "Bacterial RNase P holoenzyme bound to canonical tRNA.",
+      "logical_gap_to_universal_target": "Does not test an enlarged (~+20 nt) D-loop pre-tRNA or prove steric impossibility of processing/translation.",
+      "rubric_label": "INDIRECT_OR_CONSTRAINT_EVIDENCE"
+    },
+    {
+      "target_id": "NEG-JOINT",
+      "citation_short": "Hardt et al. (1993)",
+      "title": "Role of the D arm and the anticodon arm in tRNA recognition by eubacterial and eukaryotic RNase P enzymes",
+      "journal": "Biochemistry",
+      "year": 1993,
+      "doi": "10.1021/bi00211a014",
+      "is_peer_reviewed_journal": true,
+      "surfaced_by_query": "\"10.1021/bi00211a014\" Hardt 1993 D arm RNase P cleavage abstract, and \"10.1038/nsmb.2317\" Palencia 2012 D-loop LeuRS abstract",
+      "negative_evidence_finding": "Shows deletion of the D arm lowers binding affinity to E. coli RNase P RNA and strongly impairs 5'-processing by Thermus thermophilus and HeLa RNase P (though E. coli RNase P still processed the D-arm-deleted substrate).",
+      "tested_scope": "In vitro RNase P processing of truncated (D-arm-deleted) pre-tRNAs using E. coli, T. thermophilus, and HeLa enzymes.",
+      "logical_gap_to_universal_target": "Tested D-arm deletions rather than +20 nt D-loop insertions; E. coli RNase P remained tolerant of D-arm removal.",
+      "rubric_label": "INDIRECT_OR_CONSTRAINT_EVIDENCE"
+    },
+    {
+      "target_id": "NEG-JOINT",
+      "citation_short": "Zhang et al. (2006)",
+      "title": "Dynamic evolution of selenocysteine utilization in bacteria: a balance between selenoprotein loss and evolution of selenocysteine from redox active cysteine residues",
+      "journal": "Genome Biology",
+      "year": 2006,
+      "doi": "10.1186/gb-2006-7-10-r94",
+      "is_peer_reviewed_journal": true,
+      "surfaced_by_query": "\"Peng\" 2016 \"selenocysteine\" \"bacteria\" \"21.5%\" exact DOI title journal, and \"Zhang\" \"Gladyshev\" 2006 \"Genome Biology\" selenocysteine loss DOI",
+      "negative_evidence_finding": "Shows selenocysteine utilization is present in only ~21.5% of sequenced bacteria and undergoes dynamic lineage-specific loss (Sec-to-Cys replacement and pruning of selA/selB machinery).",
+      "tested_scope": "Comparative genomics of sequenced bacterial genomes available in 2006.",
+      "logical_gap_to_universal_target": "Shows expanded-code traits are rare and prone to evolutionary loss, not that a 23rd-amino-acid system is impossible or nonexistent.",
+      "rubric_label": "INDIRECT_OR_CONSTRAINT_EVIDENCE"
+    },
+    {
+      "target_id": "NEG-JOINT",
+      "citation_short": "Peng et al. (2016)",
+      "title": "Comparative genomics reveals new evolutionary and ecological patterns of selenium utilization in bacteria",
+      "journal": "The ISME Journal",
+      "year": 2016,
+      "doi": "10.1038/ismej.2015.246",
+      "is_peer_reviewed_journal": true,
+      "surfaced_by_query": "Peng 2016 \"selenocysteine\" OR \"pyrrolysine\" bacteria genomics exact title journal DOI",
+      "negative_evidence_finding": "Analyzes 5,207 sequenced bacterial genomes, confirming restricted phylogenetic and ecological distribution (and frequent loss) of selenium/selenocysteine utilization traits.",
+      "tested_scope": "5,207 sequenced bacterial genomes.",
+      "logical_gap_to_universal_target": "Indirect evolutionary-rarity constraint; does not prove non-existence of a novel bacterial genetic-code expansion.",
+      "rubric_label": "INDIRECT_OR_CONSTRAINT_EVIDENCE"
+    }
+  ],
+  "excluded_preprints": [
+    {
+      "citation_or_description": "bioRxiv preprint version(s) of Davis et al. (2023) and Hasebe et al. (2024)",
+      "server": "bioRxiv",
+      "doi": null,
+      "reason": "Un-peer-reviewed preprint redirects surfaced alongside peer-reviewed journal versions; only the published refereed versions (10.1038/s43705-023-00216-w and 10.1128/aem.01247-24) are admissible."
+    },
+    {
+      "citation_or_description": "EarthArXiv preprint referenced in search results on Don Juan Pond brine water activity",
+      "server": "EarthArXiv",
+      "doi": null,
+      "reason": "Un-peer-reviewed preprint; no standalone DOI returned in indexed summary; excluded per admissibility rule."
+    },
+    {
+      "citation_or_description": "Late-2026 bioRxiv/non-refereed web postings discussing an AI-generated conjecture on Solirubrobacterales GAA/MetM/homocysteate",
+      "server": "bioRxiv",
+      "doi": null,
+      "reason": "Un-peer-reviewed preprint and non-refereed web pages; no standalone DOI retrieved; excluded both for lack of peer review and because this audit collects strictly negative/exclusion evidence."
+    }
+  ],
+  "fact_check_notes": [
+    {
+      "item": "Melnykov (2026, 10.1073/pnas.2610659123) assembly count (2.7M vs 3.15M)",
+      "finding": "Confirmed ~3,150,000 (3.15M), not 2.7M. Verbatim PNAS text: 'To search for new genetic codes, I analyzed approximately 3,150,000 bacterial and archaeal genome assemblies available at NCBI in May of 2026.' The abstract describes this qualitatively as 'thousands of previously uncharacterized assemblies from archaea and bacteria' and highlights three candidate genetic-code variations."
+    },
+    {
+      "item": "Price & Sowers (2004, 10.1073/pnas.0400522101) activation energy (69 vs 110 kJ/mol)",
+      "finding": "Confirmed ~110 kJ/mol (verbatim PNAS text: 'The three groups have metabolic rates consistent with a single activation energy of ≈110 kJ and that scale as μg(T):μm(T):μs(T) ≈ 106:103:1' [10^6:10^3:1]). 69 kJ/mol does NOT appear as a finding in Price & Sowers (2004), which mentions only prior single-species growth Ea of ~40-75 kJ/mol. The 69 kJ/mol value originates from Tijhuis, Van Loosdrecht & Heijnen (1993, Biotechnol. Bioeng. 42:509-519, DOI 10.1002/bit.260420415) for maintenance Gibbs energy."
+    },
+    {
+      "item": "MetM substrate and enzyme-family mismatch with MetY/MetZ (Hasebe et al. 2024, 10.1128/aem.01247-24)",
+      "finding": "MetM is a threonine-synthase-like PLP-dependent L-homocysteine synthase that converts O-phospho-L-homoserine (OPHS) using thiocarboxylated MetO (a sulfur-carrier protein), NOT an O-acetyl- or O-succinyl-L-homoserine sulfhydrylase (MetY/MetZ). Hence MetY/MetZ Na2SO3 null assays do not directly test the MetM family."
+    },
+    {
+      "item": "Stal et al. (2021, 10.1029/2020GC009428) East Antarctic GHF (<40 mW/m2 check)",
+      "finding": "Aq1 baseline GHF across the East Antarctic craton is mostly 40-50 mW/m2 (regional average/median ~45-50 mW/m2), rather than universally <40 mW/m2."
+    },
+    {
+      "item": "Solirubrobacterales minimum growth temperature",
+      "finding": "While Solirubrobacter pauli grows at 19-38 C (Singleton et al. 2003), other obligate-aerobic cultured Solirubrobacterales are psychrotolerant: Patulibacter americanus grows at 5-30 C (Reddy & Garcia-Pichel 2009) and Conexibacter woesei grows at 4-37 C (Monciardini et al. 2003). Strict mesophily does not hold order-wide."
+    },
+    {
+      "item": "Bell, Baker & Sauer (2019, 10.7554/eLife.46808) ClpXP acidic cassette",
+      "finding": "The 12-residue acidic tail cassette (GEGD GEGD GEGD) was robustly degraded by ClpXP (fraction degraded in vivo = 0.96 +/- 0.01), refuting its use as evidence of ClpXP stalling on acidic tracts for NEG-C5."
+    },
+    {
+      "item": "Kraut (2013, 10.1074/jbc.M113.512533) tested substrates",
+      "finding": "Reanalyzed glycine-alanine repeats (GAr) from EBNA1 for ClpXP (reconciling Too et al. 2013 with prior p105 GRR proteasome data), NOT poly-Glu, poly-Asp, or sulfonate amino acids."
+    },
+    {
+      "item": "Barkow et al. (2009, 10.1016/j.chembiol.2009.05.007) ClpXP translocation tolerance",
+      "finding": "Demonstrated ClpXP degrades synthetic peptides with diverse side-chain polarity, size, and chirality, even lacking peptide -NH groups or containing methylene stretches; not supportive of NEG-C5."
+    },
+    {
+      "item": "Park et al. (2011, 10.1126/science.1207203) EF-Tu numbering and EF-Sep mutations",
+      "finding": "In E. coli EF-Tu (Met1-inclusive UniProt P0CE47 numbering), the acidic pocket residues are E216 and D217 (E215/D216 in initiator-Met-cleaved numbering). The six exact EF-Sep mutations are H67R, E216N, D217G, F219Y, T229S, and N274W."
+    },
+    {
+      "item": "Grosjean et al. (2010, 10.1016/j.febslet.2009.11.052) exact percentage lacking tRNA^Glu(CUC)",
+      "finding": "Does not report a standalone exact numerical percentage of bacterial genomes lacking tRNA^Glu(CUC); it is a conceptual/comparative review illustrating representative genomes."
+    },
+    {
+      "item": "Mukai et al. (2017, 10.1093/nar/gkw898) UUC anticodon disambiguation",
+      "finding": "Some search summaries erroneously wrote that the UUC anticodon encodes phenylalanine. Biochemically, a 5'-UUC-3' anticodon pairs with the 5'-GAA-3' glutamate codon (5'-UUC-3' is a codon for Phe, not the Phe anticodon)."
+    },
+    {
+      "item": "DOI disambiguations verified and erroneous search DOIs discarded",
+      "finding": "1) Kerr (1971) J. Biol. Chem. 246:95-102 is 10.1016/S0021-9258(18)62537-2 (distinct from Kerr 1971 Methods Enzymol. 17B:446-450, 10.1016/0076-6879(71)17079-6; errant strings 10.1016/S0021-9258(18)62463-2 and 10.1016/S0021-9258(19)77067-2 were discarded). 2) 10.1038/nsmb.2939 belongs to Lafontaine (2015, noncoding RNAs in ribosome biogenesis), NOT Fishbain et al. (2015), so it was discarded. 3) 10.1093/nar/gkt1373 is Bisulfighter, NOT Haruna et al. (2014), whose verified DOI is 10.1093/nar/gku691. 4) The 21.5% bacterial Sec utilization figure comes from Zhang et al. (2006, 10.1186/gb-2006-7-10-r94); Peng et al. (2016, 10.1038/ismej.2015.246) analyzed 5,207 genomes."
+    },
+    {
+      "item": "Hartman (2006/2007) vs Josephson (2005) cysteic acid discrepancy",
+      "finding": "Search summaries conflicted on whether cysteic acid was tested and positive for AspRS in Josephson, Hartman & Szostak (2005, JACS 127:11727-11735) versus absent from main-text highlights of Hartman et al. (2006/2007). Supporting tables are not verbatim-indexed, so cysteic/homocysteic acid test outcomes remain unverified."
+    }
+  ],
+  "any_direct_proof_found": false,
+  "overall_summary": "Across 101 total search_web calls (99 returned grounded summaries; 2 returned transient tool errors; the 40 primary distinct recovery/verification queries are itemized in queries_executed), ALL 12 prioritized dropped leads were re-investigated. ZERO leads could be upgraded to DIRECT_PROOF_OF_NONEXISTENCE for any of the seven universal negative claims (NEG-C1, NEG-C2, NEG-C3, NEG-C4a, NEG-C4b, NEG-C5, NEG-JOINT). Outcomes across leads 1-12: 3 RECOVERED_NEW_SCOPED_NEGATIVE (leads 2, 5, 7), 6 RECOVERED_NEW_CONSTRAINT (leads 1, 3, 4, 8, 9, 12), 2 CONFIRMED_DEAD_END (leads 10, 11), and 1 UNRESOLVABLE_FROM_INDEXED_TEXT (lead 6). The strongest new scoped negatives are: (i) Melnykov (2026, ~3.15M NCBI assemblies) and Shulgina & Eddy (2021, >250k genomes) reporting no GAA reassignment in Solirubrobacterales, though unsequenced taxa and unindexed supplementary rows remain open; (ii) Marchant et al. (2002) and Lacelle et al. (2013) ruling out melting only in shallow near-surface Beacon/University Valley permafrost; and (iii) Graham et al. (2009) showing archaeal cysteate synthase MA3297 rejects homoserine/OPHS substrates, paired with Hasebe et al. (2024) showing MetM is an OPHS/MetO-dependent enzyme (meaning canonical MetY/MetZ sulfhydrylase sulfite nulls do not directly cover MetM). Lead 11 (NEG-C5) collapsed completely: Bell et al. (2019) showed ClpXP robustly degrades the acidic cassette GEGDx3 (0.96 +/- 0.01), Kraut (2013) studied GAr/GRR rather than acidic/sulfonate tracts, and no peer-reviewed assay demonstrated bacterial ATP-dependent protease resistance of homocysteate/cysteate polypeptides. Key fact-checks resolved Melnykov (2026) to ~3.15M assemblies (not 2.7M) and Price & Sowers (2004) to ~110 kJ/mol (not 69 kJ/mol, which traces to Tijhuis et al. 1993).",
+  "_reassembly_note": "Original reply truncated at 49 KB inside new_candidates; tail resent verbatim via send_message with zero new searches."
+}

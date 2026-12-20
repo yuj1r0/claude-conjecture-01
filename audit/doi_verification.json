@@ -1,0 +1,659 @@
+{
+  "verification_method": "web-indexed publisher, doi.org, and PubMed/PMC lookups via 3 parallel search_web auditor shards (AUD-01a, AUD-01b, AUD-01c); not automated direct CrossRef REST API queries",
+  "total_unique_dois": 72,
+  "total_reported_auditor_queries": 125,
+  "status_counts": {
+    "VERIFIED_PEER_REVIEWED": 71,
+    "EXCLUDED_DOI_MISMATCH": 1
+  },
+  "results": [
+    {
+      "idx": 1,
+      "doi": "10.1016/S0021-9258(18)62537-2",
+      "status": "VERIFIED_PEER_REVIEWED",
+      "verified_year": 1971,
+      "verified_journal": "Journal of Biological Chemistry",
+      "note": "D. S. Kerr, 246(1):95-102; exact DOI and metadata match, not retracted.",
+      "shard": "AUD-01a"
+    },
+    {
+      "idx": 2,
+      "doi": "10.1093/oxfordjournals.jbchem.a129712",
+      "status": "VERIFIED_PEER_REVIEWED",
+      "verified_year": 1971,
+      "verified_journal": "Journal of Biochemistry",
+      "note": "S. Yamagata, The Journal of Biochemistry 70(6):1035-1045; matches, not retracted.",
+      "shard": "AUD-01a"
+    },
+    {
+      "idx": 3,
+      "doi": "10.1093/oxfordjournals.jbchem.a133799",
+      "status": "VERIFIED_PEER_REVIEWED",
+      "verified_year": 1982,
+      "verified_journal": "Journal of Biochemistry",
+      "note": "H. Ozaki & I. Shiio, The Journal of Biochemistry 91(4):1163-1171; matches, not retracted.",
+      "shard": "AUD-01a"
+    },
+    {
+      "idx": 4,
+      "doi": "10.1016/0300-9084(89)90016-3",
+      "status": "VERIFIED_PEER_REVIEWED",
+      "verified_year": 1989,
+      "verified_journal": "Biochimie",
+      "note": "S. Yamagata; peer-reviewed review article, exact match, not retracted.",
+      "shard": "AUD-01a"
+    },
+    {
+      "idx": 5,
+      "doi": "10.1126/science.1962196",
+      "status": "VERIFIED_PEER_REVIEWED",
+      "verified_year": 1991,
+      "verified_journal": "Science",
+      "note": "J. W. Tobias et al.; exact DOI and metadata match, not retracted.",
+      "shard": "AUD-01a"
+    },
+    {
+      "idx": 6,
+      "doi": "10.1006/jmbi.1993.1277",
+      "status": "VERIFIED_PEER_REVIEWED",
+      "verified_year": 1993,
+      "verified_journal": "Journal of Molecular Biology",
+      "note": "H. Asahara et al.; exact match (minor title casing), not retracted.",
+      "shard": "AUD-01a"
+    },
+    {
+      "idx": 7,
+      "doi": "10.1021/bi00211a014",
+      "status": "VERIFIED_PEER_REVIEWED",
+      "verified_year": 1993,
+      "verified_journal": "Biochemistry",
+      "note": "W.-D. Hardt et al., 32(48):13046-13053; exact match, not retracted.",
+      "shard": "AUD-01a"
+    },
+    {
+      "idx": 8,
+      "doi": "10.1074/jbc.270.30.17672",
+      "status": "VERIFIED_PEER_REVIEWED",
+      "verified_year": 1995,
+      "verified_journal": "Journal of Biological Chemistry",
+      "note": "H. Jakubowski, 270(30):17672-17673 (short communication); exact match, not retracted.",
+      "shard": "AUD-01a"
+    },
+    {
+      "idx": 9,
+      "doi": "10.1006/jmbi.1998.2111",
+      "status": "VERIFIED_PEER_REVIEWED",
+      "verified_year": 1998,
+      "verified_journal": "Journal of Molecular Biology",
+      "note": "H. Asahara et al., 283(3):605-618; exact match, not retracted.",
+      "shard": "AUD-01a"
+    },
+    {
+      "idx": 10,
+      "doi": "10.1006/jmbi.1998.2196",
+      "status": "VERIFIED_PEER_REVIEWED",
+      "verified_year": 1998,
+      "verified_journal": "Journal of Molecular Biology",
+      "note": "M. K. Krüger et al.; exact match, not retracted.",
+      "shard": "AUD-01a"
+    },
+    {
+      "idx": 11,
+      "doi": "10.1093/emboj/19.10.2351",
+      "status": "VERIFIED_PEER_REVIEWED",
+      "verified_year": 2000,
+      "verified_journal": "The EMBO Journal",
+      "note": "S. Cusack et al.; exact match, not retracted.",
+      "shard": "AUD-01a"
+    },
+    {
+      "idx": 12,
+      "doi": "10.1006/jmbi.2000.3694",
+      "status": "VERIFIED_PEER_REVIEWED",
+      "verified_year": 2000,
+      "verified_journal": "Journal of Molecular Biology",
+      "note": "G. Tocchini-Valentini et al.; exact match, not retracted.",
+      "shard": "AUD-01a"
+    },
+    {
+      "idx": 13,
+      "doi": "10.1073/pnas.191375298",
+      "status": "VERIFIED_PEER_REVIEWED",
+      "verified_year": 2001,
+      "verified_journal": "Proceedings of the National Academy of Sciences of the United States of America",
+      "note": "J. M. Flynn et al.; exact match on PNAS/PubMed, not retracted.",
+      "shard": "AUD-01a"
+    },
+    {
+      "idx": 14,
+      "doi": "10.1073/pnas.052028599",
+      "status": "VERIFIED_PEER_REVIEWED",
+      "verified_year": 2002,
+      "verified_journal": "Proceedings of the National Academy of Sciences of the United States of America",
+      "note": "H. Asahara & O. C. Uhlenbeck; exact match on PNAS/PubMed, not retracted.",
+      "shard": "AUD-01a"
+    },
+    {
+      "idx": 15,
+      "doi": "10.1130/0016-7606(2002)114<0718:FOPGAT>2.0.CO;2",
+      "status": "EXCLUDED_DOI_MISMATCH",
+      "verified_year": 2002,
+      "verified_journal": "Geological Society of America Bulletin",
+      "note": "Malformed DOI (FOPGAT typo); correct DOI is 10.1130/0016-7606(2002)114<0718:FOPGAS>2.0.CO;2 for this peer-reviewed article (114(6):718-730).",
+      "shard": "AUD-01a"
+    },
+    {
+      "idx": 16,
+      "doi": "10.1021/bi026130x",
+      "status": "VERIFIED_PEER_REVIEWED",
+      "verified_year": 2002,
+      "verified_journal": "Biochemistry",
+      "note": "Y. Tang & D. A. Tirrell (PMID 12186549); exact match, not retracted.",
+      "shard": "AUD-01a"
+    },
+    {
+      "idx": 17,
+      "doi": "10.1093/nar/gkg382",
+      "status": "VERIFIED_PEER_REVIEWED",
+      "verified_year": 2003,
+      "verified_journal": "Nucleic Acids Research",
+      "note": "X. Du & E.-D. Wang (PMID 12771213); exact match, not retracted.",
+      "shard": "AUD-01a"
+    },
+    {
+      "idx": 18,
+      "doi": "10.1016/S0092-8674(03)00612-3",
+      "status": "VERIFIED_PEER_REVIEWED",
+      "verified_year": 2003,
+      "verified_journal": "Cell",
+      "note": "J. A. Kenniston et al. (PMID 12941278); exact match, not retracted.",
+      "shard": "AUD-01a"
+    },
+    {
+      "idx": 19,
+      "doi": "10.1667/0033-7587(2003)159[0722:rlftvo]2.0.co;2",
+      "status": "VERIFIED_PEER_REVIEWED",
+      "verified_year": 2003,
+      "verified_journal": "Radiation Research",
+      "note": "G. Kminek et al., 159(6):722-729; case-insensitive DOI (BioOne uses uppercase RLFTVO/CO), not retracted.",
+      "shard": "AUD-01a"
+    },
+    {
+      "idx": 20,
+      "doi": "10.1099/ijs.0.02400-0",
+      "status": "VERIFIED_PEER_REVIEWED",
+      "verified_year": 2003,
+      "verified_journal": "International Journal of Systematic and Evolutionary Microbiology",
+      "note": "P. Monciardini et al.; exact match, not retracted.",
+      "shard": "AUD-01a"
+    },
+    {
+      "idx": 21,
+      "doi": "10.1099/ijs.0.02438-0",
+      "status": "VERIFIED_PEER_REVIEWED",
+      "verified_year": 2003,
+      "verified_journal": "International Journal of Systematic and Evolutionary Microbiology",
+      "note": "D. R. Singleton et al. (PMID 12710617); exact match, not retracted.",
+      "shard": "AUD-01a"
+    },
+    {
+      "idx": 22,
+      "doi": "10.1021/bi036290o",
+      "status": "VERIFIED_PEER_REVIEWED",
+      "verified_year": 2004,
+      "verified_journal": "Biochemistry",
+      "note": "T. Dale et al., 43(20):6159-6166; exact match, not retracted.",
+      "shard": "AUD-01a"
+    },
+    {
+      "idx": 23,
+      "doi": "10.1073/pnas.0400522101",
+      "status": "VERIFIED_PEER_REVIEWED",
+      "verified_year": 2004,
+      "verified_journal": "Proceedings of the National Academy of Sciences of the United States of America",
+      "note": "P. B. Price & T. Sowers; exact match, not retracted.",
+      "shard": "AUD-01a"
+    },
+    {
+      "idx": 24,
+      "doi": "10.1016/j.cub.2003.12.012",
+      "status": "VERIFIED_PEER_REVIEWED",
+      "verified_year": 2004,
+      "verified_journal": "Current Biology",
+      "note": "E. Willerslev et al., 14(1):R9-R10; peer-reviewed Correspondence (accepted Dec 2003) reporting original data.",
+      "shard": "AUD-01a"
+    },
+    {
+      "idx": 25,
+      "doi": "10.1073/pnas.0409064102",
+      "status": "VERIFIED_PEER_REVIEWED",
+      "verified_year": 2005,
+      "verified_journal": "Proceedings of the National Academy of Sciences of the United States of America",
+      "note": "Matches Bacher et al., PNAS 102(5):1697-1701 (2005); peer-reviewed, not retracted.",
+      "shard": "AUD-01b"
+    },
+    {
+      "idx": 26,
+      "doi": "10.1038/nbt1254",
+      "status": "VERIFIED_PEER_REVIEWED",
+      "verified_year": 2006,
+      "verified_journal": "Nature Biotechnology",
+      "note": "Matches Liu & Schultz, Nat Biotechnol (Nov 2006); peer-reviewed letter/article, not retracted.",
+      "shard": "AUD-01b"
+    },
+    {
+      "idx": 27,
+      "doi": "10.1016/j.tig.2006.05.002",
+      "status": "VERIFIED_PEER_REVIEWED",
+      "verified_year": 2006,
+      "verified_journal": "Trends in Genetics",
+      "note": "Matches Lobanov et al., Trends Genet 22(7):357-360 (Jul 2006); peer-reviewed journal/review article, not retracted.",
+      "shard": "AUD-01b"
+    },
+    {
+      "idx": 28,
+      "doi": "10.1186/gb-2006-7-10-r94",
+      "status": "VERIFIED_PEER_REVIEWED",
+      "verified_year": 2006,
+      "verified_journal": "Genome Biology",
+      "note": "Matches Zhang et al., Genome Biol 7(10):R94 (Oct 2006); peer-reviewed, not retracted.",
+      "shard": "AUD-01b"
+    },
+    {
+      "idx": 29,
+      "doi": "10.1073/pnas.0702196104",
+      "status": "VERIFIED_PEER_REVIEWED",
+      "verified_year": 2007,
+      "verified_journal": "Proceedings of the National Academy of Sciences of the United States of America",
+      "note": "Matches Bidle et al., PNAS (2007); peer-reviewed, not retracted.",
+      "shard": "AUD-01b"
+    },
+    {
+      "idx": 30,
+      "doi": "10.1002/ppp.588",
+      "status": "VERIFIED_PEER_REVIEWED",
+      "verified_year": 2007,
+      "verified_journal": "Permafrost and Periglacial Processes",
+      "note": "Matches Bockheim et al., Permafr Periglac Process 18(3):217-227 (2007); peer-reviewed, not retracted.",
+      "shard": "AUD-01b"
+    },
+    {
+      "idx": 31,
+      "doi": "10.1186/1471-2105-8-225",
+      "status": "VERIFIED_PEER_REVIEWED",
+      "verified_year": 2007,
+      "verified_journal": "BMC Bioinformatics",
+      "note": "Matches Fujita et al., BMC Bioinformatics 8:225 (Jun 2007); peer-reviewed, not retracted.",
+      "shard": "AUD-01b"
+    },
+    {
+      "idx": 32,
+      "doi": "10.1093/nar/gkm211",
+      "status": "VERIFIED_PEER_REVIEWED",
+      "verified_year": 2007,
+      "verified_journal": "Nucleic Acids Research",
+      "note": "Matches Roy et al., Nucleic Acids Res 35(10):3420-3430 (2007); peer-reviewed, not retracted.",
+      "shard": "AUD-01b"
+    },
+    {
+      "idx": 33,
+      "doi": "10.1101/gad.1670908",
+      "status": "VERIFIED_PEER_REVIEWED",
+      "verified_year": 2008,
+      "verified_journal": "Genes & Development",
+      "note": "Matches Gur & Sauer, Genes Dev 22(16):2267-2277 (2008); minor AAA+ vs AAA(+) formatting; peer-reviewed, not retracted.",
+      "shard": "AUD-01b"
+    },
+    {
+      "idx": 34,
+      "doi": "10.1016/j.chembiol.2007.12.008",
+      "status": "VERIFIED_PEER_REVIEWED",
+      "verified_year": 2008,
+      "verified_journal": "Chemistry & Biology",
+      "note": "Matches Kawakami et al., Chem Biol 15(1):32-42 (Jan 2008); journal later Cell Chem Biol; peer-reviewed, not retracted.",
+      "shard": "AUD-01b"
+    },
+    {
+      "idx": 35,
+      "doi": "10.1128/JB.00588-08",
+      "status": "VERIFIED_PEER_REVIEWED",
+      "verified_year": 2008,
+      "verified_journal": "Journal of Bacteriology",
+      "note": "Matches Maisonneuve et al., J Bacteriol (2008); peer-reviewed, not retracted.",
+      "shard": "AUD-01b"
+    },
+    {
+      "idx": 36,
+      "doi": "10.1042/BJ20090999",
+      "status": "VERIFIED_PEER_REVIEWED",
+      "verified_year": 2009,
+      "verified_journal": "Biochemical Journal",
+      "note": "Matches Graham et al., Biochem J 424(3):467-478 (Dec 2009, online Sep 2009); peer-reviewed, not retracted.",
+      "shard": "AUD-01b"
+    },
+    {
+      "idx": 37,
+      "doi": "10.1074/jbc.M900783200",
+      "status": "VERIFIED_PEER_REVIEWED",
+      "verified_year": 2009,
+      "verified_journal": "Journal of Biological Chemistry",
+      "note": "Matches Koodathingal et al., J Biol Chem (2009); minor title casing; peer-reviewed, not retracted.",
+      "shard": "AUD-01b"
+    },
+    {
+      "idx": 38,
+      "doi": "10.1099/ijs.0.64185-0",
+      "status": "VERIFIED_PEER_REVIEWED",
+      "verified_year": 2009,
+      "verified_journal": "International Journal of Systematic and Evolutionary Microbiology",
+      "note": "Matches Reddy & Garcia-Pichel, Int J Syst Evol Microbiol (2009); exact title match; peer-reviewed, not retracted.",
+      "shard": "AUD-01b"
+    },
+    {
+      "idx": 39,
+      "doi": "10.1016/j.febslet.2009.11.052",
+      "status": "VERIFIED_PEER_REVIEWED",
+      "verified_year": 2010,
+      "verified_journal": "FEBS Letters",
+      "note": "Matches Grosjean et al., FEBS Lett 584(2):252-264 (Jan 2010, epub 2009); minor casing; peer-reviewed review, not retracted.",
+      "shard": "AUD-01b"
+    },
+    {
+      "idx": 40,
+      "doi": "10.1038/nature09516",
+      "status": "VERIFIED_PEER_REVIEWED",
+      "verified_year": 2010,
+      "verified_journal": "Nature",
+      "note": "Matches Reiter et al., Nature (2010); peer-reviewed, not retracted.",
+      "shard": "AUD-01b"
+    },
+    {
+      "idx": 41,
+      "doi": "10.1038/ngeo847",
+      "status": "VERIFIED_PEER_REVIEWED",
+      "verified_year": 2010,
+      "verified_journal": "Nature Geoscience",
+      "note": "Matches Samarkin et al., Nat Geosci (May 2010, online Apr 2010); peer-reviewed letter, not retracted.",
+      "shard": "AUD-01b"
+    },
+    {
+      "idx": 42,
+      "doi": "10.1002/ppp.685",
+      "status": "VERIFIED_PEER_REVIEWED",
+      "verified_year": 2010,
+      "verified_journal": "Permafrost and Periglacial Processes",
+      "note": "Matches Vieira et al., Permafr Periglac Process 21(2):182-197 (2010); minor casing (advances); peer-reviewed, not retracted.",
+      "shard": "AUD-01b"
+    },
+    {
+      "idx": 43,
+      "doi": "10.1126/science.1207203",
+      "status": "VERIFIED_PEER_REVIEWED",
+      "verified_year": 2011,
+      "verified_journal": "Science",
+      "note": "Matches Park et al., Science 333(6046):1151-1154 (Aug 2011); minor title casing; peer-reviewed, not retracted.",
+      "shard": "AUD-01b"
+    },
+    {
+      "idx": 44,
+      "doi": "10.1038/nsmb.2317",
+      "status": "VERIFIED_PEER_REVIEWED",
+      "verified_year": 2012,
+      "verified_journal": "Nature Structural & Molecular Biology",
+      "note": "Matches Palencia et al., Nat Struct Mol Biol 19:677-684 (Jul 2012); peer-reviewed, not retracted.",
+      "shard": "AUD-01b"
+    },
+    {
+      "idx": 45,
+      "doi": "10.1371/journal.pone.0066207",
+      "status": "VERIFIED_PEER_REVIEWED",
+      "verified_year": 2013,
+      "verified_journal": "PLOS ONE",
+      "note": "Matches Clarke et al., PLOS ONE (2013); peer-reviewed, not retracted.",
+      "shard": "AUD-01b"
+    },
+    {
+      "idx": 46,
+      "doi": "10.1021/ja309570x",
+      "status": "VERIFIED_PEER_REVIEWED",
+      "verified_year": 2013,
+      "verified_journal": "Journal of the American Chemical Society",
+      "note": "Matches Fujino et al., J Am Chem Soc (2013); minor title casing; peer-reviewed, not retracted.",
+      "shard": "AUD-01b"
+    },
+    {
+      "idx": 47,
+      "doi": "10.1016/j.gca.2013.06.032",
+      "status": "VERIFIED_PEER_REVIEWED",
+      "verified_year": 2013,
+      "verified_journal": "Geochimica et Cosmochimica Acta",
+      "note": "Matches Lacelle et al., Geochim Cosmochim Acta 120:280-297 (2013); minor casing (Evidence); peer-reviewed, not retracted.",
+      "shard": "AUD-01b"
+    },
+    {
+      "idx": 48,
+      "doi": "10.1073/pnas.1311302110",
+      "status": "VERIFIED_PEER_REVIEWED",
+      "verified_year": 2013,
+      "verified_journal": "Proceedings of the National Academy of Sciences of the United States of America",
+      "note": "Matches Vass & Chien, PNAS 110(45):18138-18143 (2013); peer-reviewed, not retracted.",
+      "shard": "AUD-01b"
+    },
+    {
+      "idx": 49,
+      "doi": "10.15252/embj.201488199",
+      "status": "VERIFIED_PEER_REVIEWED",
+      "verified_year": 2014,
+      "verified_journal": "The EMBO Journal",
+      "note": "",
+      "shard": "AUD-01c"
+    },
+    {
+      "idx": 50,
+      "doi": "10.1093/nar/gku691",
+      "status": "VERIFIED_PEER_REVIEWED",
+      "verified_year": 2014,
+      "verified_journal": "Nucleic Acids Research",
+      "note": "",
+      "shard": "AUD-01c"
+    },
+    {
+      "idx": 51,
+      "doi": "10.1089/ast.2014.1227",
+      "status": "VERIFIED_PEER_REVIEWED",
+      "verified_year": 2014,
+      "verified_journal": "Astrobiology",
+      "note": "Peer-reviewed (14(11):887-968, PMID 25401393); minor quote-style difference around Special Regions.",
+      "shard": "AUD-01c"
+    },
+    {
+      "idx": 52,
+      "doi": "10.1073/pnas.1514974112",
+      "status": "VERIFIED_PEER_REVIEWED",
+      "verified_year": 2015,
+      "verified_journal": "Proceedings of the National Academy of Sciences of the United States of America",
+      "note": "",
+      "shard": "AUD-01c"
+    },
+    {
+      "idx": 53,
+      "doi": "10.1038/ismej.2014.219",
+      "status": "VERIFIED_PEER_REVIEWED",
+      "verified_year": 2015,
+      "verified_journal": "The ISME Journal",
+      "note": "Print/issue year 2015 (9(6):1333-1351, PMID 25500507); advance online Dec 2014.",
+      "shard": "AUD-01c"
+    },
+    {
+      "idx": 54,
+      "doi": "10.1098/rsta.2014.0292",
+      "status": "VERIFIED_PEER_REVIEWED",
+      "verified_year": 2016,
+      "verified_journal": "Philosophical Transactions of the Royal Society A: Mathematical, Physical and Engineering Sciences",
+      "note": "Full journal subtitle omitted (374(2059):20140292, PMID 26667905).",
+      "shard": "AUD-01c"
+    },
+    {
+      "idx": 55,
+      "doi": "10.1099/ijsem.0.000770",
+      "status": "VERIFIED_PEER_REVIEWED",
+      "verified_year": 2016,
+      "verified_journal": "International Journal of Systematic and Evolutionary Microbiology",
+      "note": "",
+      "shard": "AUD-01c"
+    },
+    {
+      "idx": 56,
+      "doi": "10.1021/acschembio.5b00757",
+      "status": "VERIFIED_PEER_REVIEWED",
+      "verified_year": 2016,
+      "verified_journal": "ACS Chemical Biology",
+      "note": "Print/issue year 2016 (11(2):389-399, PMID 26606371); epub ahead of print 2015.",
+      "shard": "AUD-01c"
+    },
+    {
+      "idx": 57,
+      "doi": "10.1038/ismej.2015.239",
+      "status": "VERIFIED_PEER_REVIEWED",
+      "verified_year": 2016,
+      "verified_journal": "The ISME Journal",
+      "note": "10(7):1613-1624 (PMID 27323892); DOI has 2015 suffix, published online Jan 2016.",
+      "shard": "AUD-01c"
+    },
+    {
+      "idx": 58,
+      "doi": "10.1038/ismej.2015.246",
+      "status": "VERIFIED_PEER_REVIEWED",
+      "verified_year": 2016,
+      "verified_journal": "The ISME Journal",
+      "note": "Print/issue year 2016; advance online publication 2015.",
+      "shard": "AUD-01c"
+    },
+    {
+      "idx": 59,
+      "doi": "10.1073/pnas.1614083113",
+      "status": "VERIFIED_PEER_REVIEWED",
+      "verified_year": 2016,
+      "verified_journal": "Proceedings of the National Academy of Sciences of the United States of America",
+      "note": "",
+      "shard": "AUD-01c"
+    },
+    {
+      "idx": 60,
+      "doi": "10.1093/nar/gkw1182",
+      "status": "VERIFIED_PEER_REVIEWED",
+      "verified_year": 2017,
+      "verified_journal": "Nucleic Acids Research",
+      "note": "Print/issue year 2017; published online late 2016.",
+      "shard": "AUD-01c"
+    },
+    {
+      "idx": 61,
+      "doi": "10.5194/tc-12-491-2018",
+      "status": "VERIFIED_PEER_REVIEWED",
+      "verified_year": 2018,
+      "verified_journal": "The Cryosphere",
+      "note": "",
+      "shard": "AUD-01c"
+    },
+    {
+      "idx": 62,
+      "doi": "10.1126/sciadv.aba0697",
+      "status": "VERIFIED_PEER_REVIEWED",
+      "verified_year": 2020,
+      "verified_journal": "Science Advances",
+      "note": "6(32):eaba0697.",
+      "shard": "AUD-01c"
+    },
+    {
+      "idx": 63,
+      "doi": "10.3389/fmicb.2020.596914",
+      "status": "VERIFIED_PEER_REVIEWED",
+      "verified_year": 2020,
+      "verified_journal": "Frontiers in Microbiology",
+      "note": "Peer-reviewed review article (Oct 2020).",
+      "shard": "AUD-01c"
+    },
+    {
+      "idx": 64,
+      "doi": "10.5194/tc-14-497-2020",
+      "status": "VERIFIED_PEER_REVIEWED",
+      "verified_year": 2020,
+      "verified_journal": "The Cryosphere",
+      "note": "",
+      "shard": "AUD-01c"
+    },
+    {
+      "idx": 65,
+      "doi": "10.1029/2020GL086955",
+      "status": "VERIFIED_PEER_REVIEWED",
+      "verified_year": 2020,
+      "verified_journal": "Geophysical Research Letters",
+      "note": "47(14):e2020GL086955; Shen et al. 2020 confirmed via citing and DOI records.",
+      "shard": "AUD-01c"
+    },
+    {
+      "idx": 66,
+      "doi": "10.1093/nar/gkab688",
+      "status": "VERIFIED_PEER_REVIEWED",
+      "verified_year": 2021,
+      "verified_journal": "Nucleic Acids Research",
+      "note": "",
+      "shard": "AUD-01c"
+    },
+    {
+      "idx": 67,
+      "doi": "10.1029/2020JG006052",
+      "status": "VERIFIED_PEER_REVIEWED",
+      "verified_year": 2021,
+      "verified_journal": "Journal of Geophysical Research: Biogeosciences",
+      "note": "126(6).",
+      "shard": "AUD-01c"
+    },
+    {
+      "idx": 68,
+      "doi": "10.7554/eLife.71402",
+      "status": "VERIFIED_PEER_REVIEWED",
+      "verified_year": 2021,
+      "verified_journal": "eLife",
+      "note": "Vol. 10 (2021); published under pre-2023 peer-reviewed eLife model.",
+      "shard": "AUD-01c"
+    },
+    {
+      "idx": 69,
+      "doi": "10.1029/2020GC009428",
+      "status": "VERIFIED_PEER_REVIEWED",
+      "verified_year": 2021,
+      "verified_journal": "Geochemistry, Geophysics, Geosystems",
+      "note": "Minor diacritic: first author is Stål (not Stal); 22(2):e2020GC009428.",
+      "shard": "AUD-01c"
+    },
+    {
+      "idx": 70,
+      "doi": "10.1016/j.earscirev.2023.104458",
+      "status": "VERIFIED_PEER_REVIEWED",
+      "verified_year": 2023,
+      "verified_journal": "Earth-Science Reviews",
+      "note": "242:104458; minor Fig. 4 corrigendum in 2024 (10.1016/j.earscirev.2024.104705), not retracted.",
+      "shard": "AUD-01c"
+    },
+    {
+      "idx": 71,
+      "doi": "10.1128/aem.01247-24",
+      "status": "VERIFIED_PEER_REVIEWED",
+      "verified_year": 2024,
+      "verified_journal": "Applied and Environmental Microbiology",
+      "note": "90(10).",
+      "shard": "AUD-01c"
+    },
+    {
+      "idx": 72,
+      "doi": "10.1073/pnas.2610659123",
+      "status": "VERIFIED_PEER_REVIEWED",
+      "verified_year": 2026,
+      "verified_journal": "Proceedings of the National Academy of Sciences of the United States of America",
+      "note": "Full journal subtitle omitted; 123(37):e2610659123, Sep 2026, PMID 42709807.",
+      "shard": "AUD-01c"
+    }
+  ]
+}

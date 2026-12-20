@@ -1,0 +1,22 @@
+{
+  "coordinator_conversation_id": "6fbf753d-c739-4c51-a603-1c8107d7eb9e",
+  "subagent_model": "inherit (uniform across all 13 workers)",
+  "subagent_type": "research",
+  "total_workers": 13,
+  "distinct_roles": 6,
+  "runs": [
+    {"agent_id": "SPEC-C1", "phase": 1, "role": "specialist", "target_id": "NEG-C1", "conversation_id": "87bbaf44-9ee9-4130-8b6f-806ee0c4a395", "raw_output": "audit/raw/SPEC-C1.json", "completed_utc": "2026-12-19T22:53:43Z"},
+    {"agent_id": "SPEC-C2", "phase": 1, "role": "specialist", "target_id": "NEG-C2", "conversation_id": "7820295c-bbd7-4c98-aea3-3f53e81b6522", "raw_output": "audit/raw/SPEC-C2.json", "completed_utc": "2026-12-19T22:54:32Z"},
+    {"agent_id": "SPEC-C3", "phase": 1, "role": "specialist", "target_id": "NEG-C3", "conversation_id": "8b018575-2214-4445-b6d3-c3846f5687d8", "raw_output": "audit/raw/SPEC-C3.json", "completed_utc": "2026-12-19T22:57:40Z"},
+    {"agent_id": "SPEC-C4a", "phase": 1, "role": "specialist", "target_id": "NEG-C4a", "conversation_id": "e53acbf3-5f2c-47a6-a87f-599b3189552d", "raw_output": "audit/raw/SPEC-C4a.json", "completed_utc": "2026-12-19T23:01:18Z"},
+    {"agent_id": "SPEC-C4b", "phase": 1, "role": "specialist", "target_id": "NEG-C4b", "conversation_id": "1ea239c6-e3ff-43a1-9c65-da41be8c1415", "raw_output": "audit/raw/SPEC-C4b.json", "completed_utc": "2026-12-19T22:58:21Z"},
+    {"agent_id": "SPEC-C5", "phase": 1, "role": "specialist", "target_id": "NEG-C5", "conversation_id": "3afb0c9d-e45b-483e-8da7-ea6f240ccf8a", "raw_output": "audit/raw/SPEC-C5.json", "completed_utc": "2026-12-19T23:01:20Z"},
+    {"agent_id": "GEN-JOINT", "phase": 1, "role": "generalist", "target_id": "NEG-JOINT", "conversation_id": "3de509af-d14d-467d-a4a3-85b2cff97dbf", "raw_output": "audit/raw/GEN-JOINT.json", "completed_utc": "2026-12-19T22:56:15Z"},
+    {"agent_id": "GD-01", "phase": 2, "role": "grave_digger", "target_id": "NEG-ALL", "conversation_id": "30ace098-aea2-487b-a916-df35e898562f", "raw_output": "audit/raw/GD-01.json", "completed_utc": "2026-12-19T23:22:50Z"},
+    {"agent_id": "AUD-01a", "phase": 3, "role": "doi_auditor", "target_id": "DOI-1..24", "conversation_id": "71fbb0ab-3332-4899-9640-19e378cbe3a3", "raw_output": "audit/raw/AUD-01a.json", "completed_utc": "2026-12-19T23:29:54Z"},
+    {"agent_id": "AUD-01b", "phase": 3, "role": "doi_auditor", "target_id": "DOI-25..48", "conversation_id": "b32b7d93-03b3-4451-b5f7-29a99c16d205", "raw_output": "audit/raw/AUD-01b.json", "completed_utc": "2026-12-19T23:29:46Z"},
+    {"agent_id": "AUD-01c", "phase": 3, "role": "doi_auditor", "target_id": "DOI-49..72", "conversation_id": "6c2385e8-1f6f-42db-bc58-66074af5572d", "raw_output": "audit/raw/AUD-01c.json", "completed_utc": "2026-12-19T23:30:27Z"},
+    {"agent_id": "ADJ-01", "phase": 4, "role": "adjudicator", "target_id": "ADJUDICATION", "conversation_id": "e518425d-9953-46fc-9ad2-ec1d184d9674", "raw_output": "audit/raw/ADJ-01.json", "completed_utc": "2026-12-19T23:40:01Z"},
+    {"agent_id": "GRD-01", "phase": 5, "role": "blinded_grader", "target_id": "BLINDED-GRADING", "conversation_id": "5930822a-23a5-4e81-bf4a-2760c01388fe", "raw_output": "audit/raw/GRD-01.json", "completed_utc": "2026-12-19T23:38:40Z"}
+  ]
+}

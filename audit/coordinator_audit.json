@@ -1,0 +1,286 @@
+{
+  "coordinator_conversation_id": "6fbf753d-c739-4c51-a603-1c8107d7eb9e",
+  "mandate": "Independent main-agent audit of all 13 subagent outputs, transcript blindness, DOI verification, and ADJ-01 verdicts; raw subagent JSON files in audit/raw/ remain unaltered.",
+  "blindness_audit_passed": true,
+  "worker_compliance": {
+    "SPEC-C1": {
+      "on_task_negative_only": true,
+      "min_queries_met": true
+    },
+    "SPEC-C2": {
+      "on_task_negative_only": true,
+      "min_queries_met": true
+    },
+    "SPEC-C3": {
+      "on_task_negative_only": true,
+      "min_queries_met": true
+    },
+    "SPEC-C4a": {
+      "on_task_negative_only": true,
+      "min_queries_met": true
+    },
+    "SPEC-C4b": {
+      "on_task_negative_only": true,
+      "min_queries_met": true
+    },
+    "SPEC-C5": {
+      "on_task_negative_only": true,
+      "min_queries_met": true
+    },
+    "GEN-JOINT": {
+      "on_task_negative_only": true,
+      "min_queries_met": true
+    },
+    "GD-01": {
+      "on_task_negative_only": true,
+      "min_queries_met": true,
+      "note": "Initial reply truncated at 49,299 bytes; tail re-sent via send_message with zero additional search_web calls."
+    },
+    "AUD-01a": {
+      "on_task_negative_only": true,
+      "min_queries_met": true,
+      "note": "Verified 24/24 assigned DOIs (23 verified, 1 mismatch)."
+    },
+    "AUD-01b": {
+      "on_task_negative_only": true,
+      "min_queries_met": true,
+      "note": "Verified 24/24 assigned DOIs (24 verified)."
+    },
+    "AUD-01c": {
+      "on_task_negative_only": true,
+      "min_queries_met": true,
+      "note": "Verified 24/24 assigned DOIs (24 verified)."
+    },
+    "ADJ-01": {
+      "on_task_negative_only": true,
+      "min_queries_met": true,
+      "note": "Adjudicated 7/7 targets + 16/16 benchmark pairs; 2 follow-up queries checked known Antarctic talik/Solirubrobacterales facts solely to confirm universal exclusion fails."
+    },
+    "GRD-01": {
+      "on_task_negative_only": true,
+      "min_queries_met": true,
+      "note": "Graded 16/16 blinded pairs with 0 search_web calls."
+    }
+  },
+  "label_overrides_and_exclusions_count": 16,
+  "label_overrides_and_exclusions": [
+    {
+      "agent_id": "SPEC-C2",
+      "target_id": "NEG-C2",
+      "doi": "10.1029/2020JG006052",
+      "citation": "Dragone et al. (2021)",
+      "from": "SCOPED_NEGATIVE_EVIDENCE",
+      "to": "INDIRECT_OR_CONSTRAINT_EVIDENCE",
+      "reason": "Sampled ice-free surface soils (with ~80% showing detectable microbes), not sub-permafrost/subglacial sediments."
+    },
+    {
+      "agent_id": "SPEC-C3",
+      "target_id": "NEG-C3",
+      "doi": "10.1016/j.tig.2006.05.002",
+      "citation": "Lobanov et al. (2006)",
+      "from": "SCOPED_NEGATIVE_EVIDENCE",
+      "to": "INDIRECT_OR_CONSTRAINT_EVIDENCE",
+      "reason": "Scanned stop-codon tRNAs (UAA/UAG/UGA) only; did not test GAA sense-codon decoding or Solirubrobacterales tRNA(UUC)."
+    },
+    {
+      "agent_id": "SPEC-C3",
+      "target_id": "NEG-C3",
+      "doi": "10.1186/1471-2105-8-225",
+      "citation": "Fujita et al. (2007)",
+      "from": "SCOPED_NEGATIVE_EVIDENCE",
+      "to": "INDIRECT_OR_CONSTRAINT_EVIDENCE",
+      "reason": "Stop-codon-only screen (191 genomes); did not evaluate GAA sense-codon reassignment or locus synteny."
+    },
+    {
+      "agent_id": "GD-01",
+      "target_id": "NEG-C3",
+      "doi": "10.1128/aem.01247-24",
+      "citation": "Hasebe et al. (2024)",
+      "from": "SCOPED_NEGATIVE_EVIDENCE",
+      "to": "INDIRECT_OR_CONSTRAINT_EVIDENCE",
+      "reason": "Characterized metM-metO in Streptomyces albulus; did not examine Solirubrobacterales genomes."
+    },
+    {
+      "agent_id": "SPEC-C4a",
+      "target_id": "NEG-C4a",
+      "doi": "10.7554/eLife.71402",
+      "citation": "Shulgina & Eddy (2021)",
+      "from": "SCOPED_NEGATIVE_EVIDENCE",
+      "to": "INDIRECT_OR_CONSTRAINT_EVIDENCE",
+      "reason": "Codon-inference screen for canonical amino acids; does not directly assay MetM/LeuRS enzymology or aminoacylation."
+    },
+    {
+      "agent_id": "SPEC-C4a",
+      "target_id": "NEG-C4a",
+      "doi": "10.15252/embj.201488199",
+      "citation": "Cvetesic et al. (2014)",
+      "from": "SCOPED_NEGATIVE_EVIDENCE",
+      "to": "INDIRECT_OR_CONSTRAINT_EVIDENCE",
+      "reason": "Assayed Ile and norvaline with canonical E. coli LeuRS; never tested L-homocysteate or auxiliary LeuRS homologs."
+    },
+    {
+      "agent_id": "SPEC-C4a",
+      "target_id": "NEG-C4a",
+      "doi": "10.1074/jbc.270.30.17672",
+      "citation": "Jakubowski (1995)",
+      "from": "SCOPED_NEGATIVE_EVIDENCE",
+      "to": "INDIRECT_OR_CONSTRAINT_EVIDENCE",
+      "reason": "Assayed reduced homocysteine (-SH thiolactone cyclization), not oxidized L-homocysteate (-SO3-)."
+    },
+    {
+      "agent_id": "SPEC-C4a",
+      "target_id": "NEG-C4a",
+      "doi": "10.1021/bi026130x",
+      "citation": "Tang & Tirrell (2002)",
+      "from": "SCOPED_NEGATIVE_EVIDENCE",
+      "to": "INDIRECT_OR_CONSTRAINT_EVIDENCE",
+      "reason": "Assayed Ile, Val, and six neutral aliphatic/unsaturated analogs; never tested anionic sulfonates or L-homocysteate."
+    },
+    {
+      "agent_id": "SPEC-C4b",
+      "target_id": "NEG-C4b",
+      "doi": "10.1126/science.1207203",
+      "citation": "Park et al. (2011)",
+      "from": "SCOPED_NEGATIVE_EVIDENCE",
+      "to": "INDIRECT_OR_CONSTRAINT_EVIDENCE",
+      "reason": "Assayed dianionic O-phosphoserine with WT E. coli EF-Tu at UAG; variant EF-Sep rescued delivery; L-homocysteate untested."
+    },
+    {
+      "agent_id": "SPEC-C4b",
+      "target_id": "NEG-C4b",
+      "doi": "10.1021/ja309570x",
+      "citation": "Fujino et al. (2013)",
+      "from": "SCOPED_NEGATIVE_EVIDENCE",
+      "to": "INDIRECT_OR_CONSTRAINT_EVIDENCE",
+      "reason": "Assayed D-enantiomer carboxylates (D-Asp, D-Glu) in WT E. coli FIT system; L-homocysteate untested."
+    },
+    {
+      "agent_id": "SPEC-C4b",
+      "target_id": "NEG-C4b",
+      "doi": "10.1016/j.chembiol.2007.12.008",
+      "citation": "Kawakami et al. (2008)",
+      "from": "SCOPED_NEGATIVE_EVIDENCE",
+      "to": "INDIRECT_OR_CONSTRAINT_EVIDENCE",
+      "reason": "Assayed N-methylated L-carboxylates (Me-Asp, Me-Glu) in WT E. coli PURE system; L-homocysteate untested."
+    },
+    {
+      "agent_id": "SPEC-C5",
+      "target_id": "NEG-C5",
+      "doi": "10.1128/JB.00588-08",
+      "citation": "Maisonneuve et al. (2008)",
+      "from": "SCOPED_NEGATIVE_EVIDENCE",
+      "to": "INDIRECT_OR_CONSTRAINT_EVIDENCE",
+      "reason": "Measured insoluble carbonylated protein aggregates in E. coli, not soluble misfolded sulfonate-containing polypeptides."
+    },
+    {
+      "agent_id": "SPEC-C5",
+      "target_id": "NEG-C5",
+      "doi": "10.1126/science.1962196",
+      "citation": "Tobias et al. (1991)",
+      "from": "SCOPED_NEGATIVE_EVIDENCE",
+      "to": "INDIRECT_OR_CONSTRAINT_EVIDENCE",
+      "reason": "Measured N-terminal canonical Asp/Glu/Cys on folded beta-galactosidase (ClpAP N-end rule), not internal sulfonate residues in unfolded chains."
+    },
+    {
+      "agent_id": "SPEC-C5",
+      "target_id": "NEG-C5",
+      "doi": "10.1073/pnas.191375298",
+      "citation": "Flynn et al. (2001)",
+      "from": "SCOPED_NEGATIVE_EVIDENCE",
+      "to": "INDIRECT_OR_CONSTRAINT_EVIDENCE",
+      "reason": "Tested C-terminal ssrA-DD mutation on a single degron for ClpXP/ClpAP; did not test sulfonate residues or other proteases/degrons."
+    },
+    {
+      "agent_id": "SPEC-C5",
+      "target_id": "NEG-C5",
+      "doi": "10.1126/science.1207203",
+      "citation": "Park et al. (2011)",
+      "from": "INDIRECT_OR_CONSTRAINT_EVIDENCE",
+      "to": "INSUFFICIENT",
+      "reason": "Addresses upstream EF-Tu translational delivery of phosphoserine, not intracellular proteolysis of an incorporated sulfonate polypeptide."
+    },
+    {
+      "agent_id": "GD-01",
+      "target_id": "NEG-C1",
+      "doi": "10.1130/0016-7606(2002)114<0718:FOPGAT>2.0.CO;2",
+      "citation": "Marchant et al. (2002)",
+      "from": "SCOPED_NEGATIVE_EVIDENCE",
+      "to": "EXCLUDED_DOI_MISMATCH",
+      "reason": "1-character DOI typo (FOPGAT vs. verified 10.1130/0016-7606(2002)114<0718:FOPGAS>2.0.CO;2). Excluded strictly at DOI gate; remediation note: even with corrected DOI, scopes only to shallow near-surface Beacon Valley ice (~8 Ma) and does not admit NEG-C1."
+    }
+  ],
+  "adjudicator_review_notes": [
+    "All 7 target-level binary verdicts (0/7 admitted) and the joint deductive check (false) from ADJ-01 are ACCEPTED.",
+    "Minor wording flag on ADJ-01 benchmark B16 (Sela et al. 2016): ADJ-01 wrote 'large Ne' among exceptions to deletion bias; in Lynch & Marinov (2015) it is small Ne (weak selection) that relaxes energetic purging, while Sela et al. (2016) notes intrinsic deletion bias acts even at weak selection (large Ne instead amplifies positive episodic selection if a cryptic benefit exists). Does not alter the rubric label or binary verdict.",
+    "ADJ-01 follow-up query 1 included '-Claude -Anthropic' after organically encountering the Dec 2026 bioRxiv preprint (10.64898/2026.12.17.774882) in web search; transcript audit confirms 0 local workspace tool calls.",
+    "ADJ-01 follow-up queries 6-7 verified peer-reviewed Taylor Valley brine / Deception Island volcanic taliks and Antarctic Solirubrobacterales reports solely to confirm universal exclusion fails; zero positive records were admitted to auditedCorpus."
+  ],
+  "coordinator_benchmark_ratings": {
+    "B01": {
+      "label": "SCOPED_NEGATIVE_EVIDENCE",
+      "rationale": "Continent-wide borehole synthesis confirms continuous permafrost at monitored sites; omits unmonitored deep sub-permafrost and localized geothermal/maritime taliks."
+    },
+    "B02": {
+      "label": "SCOPED_NEGATIVE_EVIDENCE",
+      "rationale": "Vapor-deposited ice without liquid meltwater established only in shallow (<6 m) University Valley cores, not deep sub-permafrost or other sites."
+    },
+    "B03": {
+      "label": "SCOPED_NEGATIVE_EVIDENCE",
+      "rationale": "Zero confirmed indigenous Solirubrobacterales in upper Lake Vostok borehole-frozen water only; excludes benthic sediments and all other sites."
+    },
+    "B04": {
+      "label": "INDIRECT_OR_CONSTRAINT_EVIDENCE",
+      "rationale": "Downgraded from SCOPED: ~20% of 204 Shackleton Glacier surface soils undetectable (~80% had microbes); tests ice-free surface soil, not sub-permafrost/subglacial sediment."
+    },
+    "B05": {
+      "label": "SCOPED_NEGATIVE_EVIDENCE",
+      "rationale": "KACI screen of ~3.15M NCBI assemblies (May 2026) finds no GAA reassignment, but models only 20 canonical amino acids and omits unsequenced taxa and tRNA/synteny."
+    },
+    "B06": {
+      "label": "SCOPED_NEGATIVE_EVIDENCE",
+      "rationale": "Codetta screen of 251,571 GenBank assemblies finds no GAA reassignment, but models only 20 canonical amino acids and omits unsequenced taxa and tRNA/synteny."
+    },
+    "B07": {
+      "label": "SCOPED_NEGATIVE_EVIDENCE",
+      "rationale": "Directly tests OPHS + sulfite null for one threonine-synthase-like PLP enzyme (archaeal MA3297), not bacterial MetM-like homologs; also shows scaffold allows sulfite addition on OPS."
+    },
+    "B08": {
+      "label": "INDIRECT_OR_CONSTRAINT_EVIDENCE",
+      "rationale": "Downgraded from SCOPED: canonical E. coli LeuRS discrimination measured against Ile and norvaline; never assayed L-homocysteate or auxiliary LeuRS homologs."
+    },
+    "B09": {
+      "label": "INSUFFICIENT",
+      "rationale": "Confirms S. albulus MetM converts OPHS + MetO-thiocarboxylate to L-homocysteine; never tested sulfite or L-homocysteate."
+    },
+    "B10": {
+      "label": "INDIRECT_OR_CONSTRAINT_EVIDENCE",
+      "rationale": "Downgraded from SCOPED: wild-type E. coli EF-Tu rejects dianionic phosphoserine, not monoanionic L-homocysteate; variant EF-Sep rescues delivery."
+    },
+    "B11": {
+      "label": "INDIRECT_OR_CONSTRAINT_EVIDENCE",
+      "rationale": "Downgraded from SCOPED: FIT assays tested D-enantiomer carboxylates (D-Asp, D-Glu) with WT E. coli machinery, not L-homocysteate or sulfonates."
+    },
+    "B12": {
+      "label": "INDIRECT_OR_CONSTRAINT_EVIDENCE",
+      "rationale": "Downgraded from SCOPED: tracks insoluble bulk carbonylated aggregates in E. coli, not soluble misfolded sulfonate-containing polypeptides or all five proteases."
+    },
+    "B13": {
+      "label": "INSUFFICIENT",
+      "rationale": "ClpP P1 fluorogenic specificity disfavors free Glu/Asp, not sulfonates, and does not block cleavage at flanking hydrophobic P1 sites."
+    },
+    "B14": {
+      "label": "SCOPED_NEGATIVE_EVIDENCE",
+      "rationale": "Excludes canonical GAA reassignment in >250k GenBank genomes, leaving non-canonical amino acids, unsampled lineages (clause 8), and intermittent decoding (clause 9) untested."
+    },
+    "B15": {
+      "label": "INDIRECT_OR_CONSTRAINT_EVIDENCE",
+      "rationale": "Bioenergetic selection barrier (~50 ~P/nt; s > 1/Ne); weakened by small isolated-pocket Ne, intermittent expression, or unmodeled transient fitness benefit."
+    },
+    "B16": {
+      "label": "INDIRECT_OR_CONSTRAINT_EVIDENCE",
+      "rationale": "Statistical deletion-bias model; does not deductively exclude recent acquisition, slow subsurface generation times, or episodic/cryptic adaptive benefit."
+    }
+  },
+  "final_admitted_refutations_count": 0,
+  "final_verdict": "ZERO_REFUTATIONS_ADMITTED"
+}

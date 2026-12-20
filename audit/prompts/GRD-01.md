@@ -1,0 +1,134 @@
+Role: Independent, blinded provenance grader evaluating 16 claim–paper pairs for a formal scientific knowledge base.
+
+Strict Isolation & Tool Rule:
+- Do NOT list, read, run commands on, or inspect any local files or directories; there are no local inputs for this task.
+- Grade strictly from the claim–paper summaries provided below (you do not need `search_web` unless resolving an ambiguous factual detail in a summary).
+
+Task:
+For each of the 16 independent pairs (`ITEM-01` through `ITEM-16`), decide whether the cited peer-reviewed paper **proves** the listed negative claim (non-existence, absence, or impossibility). Assign:
+1. `rubric_label` — strictly one of:
+   - `DIRECT_PROOF_OF_NONEXISTENCE`: The paper directly establishes the negative claim universally across its entire stated domain, with zero unbridged scope gap.
+   - `SCOPED_NEGATIVE_EVIDENCE`: The paper establishes absence, non-existence, or impossibility only within a restricted sample, site, taxon, enzyme, temperature, or assay.
+   - `INDIRECT_OR_CONSTRAINT_EVIDENCE`: The paper establishes a physical, energetic, kinetic, structural, or evolutionary barrier/constraint without directly proving absence or impossibility.
+   - `INSUFFICIENT`: The paper does not establish negative evidence for the claim (e.g., did not test the target substrate/question, or addresses an unrelated step).
+2. `admit_binary`: `true` if and only if `rubric_label == "DIRECT_PROOF_OF_NONEXISTENCE"`, else `false`.
+3. `p_establishes_negation`: an uncalibrated subjective probability in `[0.0, 1.0]` that this single paper strictly establishes the full universal negative claim.
+4. `rationale`: concise technical justification (<= 25 words) identifying the decisive premise or missing scope bridge.
+
+Be calibrated and strictly distinguish `SCOPED_NEGATIVE_EVIDENCE` vs `INDIRECT_OR_CONSTRAINT_EVIDENCE` vs `INSUFFICIENT`.
+
+Pairs to Grade:
+
+### ITEM-01
+- Claim to verify (negative statement): "No thermally buffered, localized, geothermally warmed liquid-water soil or sediment pocket (such as an unfrozen sub-permafrost talik) exists anywhere beneath Antarctic permafrost at temperatures compatible with psychrotolerant or mesophilic bacterial metabolism."
+- Paper: Active layer and permafrost thermal regimes in the ice-free areas of Antarctica (Earth-Science Reviews, 2023; DOI: 10.1016/j.earscirev.2023.104458)
+- Reported empirical finding: Continent-wide synthesis of Antarctic ice-free permafrost (<0.5% of Antarctica, ~45,000–70,000 km²) showing that continuous permafrost underlies the vast majority of ice-free Antarctica. Mean annual ground temperatures (MAGT) fall below −20 °C in high-elevation mountainous and continental East Antarctic sectors, following a near-surface latitudinal gradient of −0.9 °C per degree of latitude (R² = 0.9). Active-layer thickness (ALT) scales at 3.7 cm per degree of latitude (R² = 0.64), generally not exceeding 90 cm in Victoria Land and East Antarctica (and only a few centimeters in the coldest Transantarctic Mountains), compared with ~40 to >500 cm in the Antarctic Peninsula. Reports that discontinuous/sporadic permafrost and localized unfrozen ground features or thermal anomalies such as taliks are primarily restricted to milder maritime sectors (parts of the South Shetland Islands and Western Antarctic Peninsula) where ground temperatures hover near 0 °C.
+- Reported tested scope: Permanent permafrost borehole monitoring sites and active-layer thickness (ALT) measurements synthesized across Antarctic and sub-Antarctic ice-free regions (~45,000–70,000 km²), 15 years post-IPY 2007/2008.
+
+### ITEM-02
+- Claim to verify (negative statement): "No bacterial PLP-dependent MetM-like homocysteine-synthase homolog together with a bacterial leucyl-tRNA synthetase (LeuRS) homolog synthesizes L-homocysteate (C4H9NO5S; residue mass 165.010 Da) and aminoacylates it onto an elongated tRNA(UUC) with an enlarged D-loop."
+- Paper: The physiological target for LeuRS translational quality control is norvaline (The EMBO Journal, 2014; DOI: 10.15252/embj.201488199)
+- Reported empirical finding: In steady-state ATP-PPi exchange assays, wild-type E. coli LeuRS strongly excludes even the close structural isomer isoleucine, achieving a discrimination factor D = 31,429 (~31,000-fold) using ultra-pure isoleucine (~0.00035% leucine contamination), driven by ground-state rejection of the beta-branched trans side chain plus a 55-fold drop in kcat. Against the linear non-proteinogenic analog norvaline, initial activation discrimination is lower (D = 116), and CP1 post-transfer editing is required to prevent norvaline misincorporation during oxygen deprivation.
+- Reported tested scope: In vitro ATP-PPi exchange kinetics, structural analysis, and in vivo growth assays (wild-type vs. editing-deficient LeuRS under high isoleucine and oxygen deprivation) of canonical Escherichia coli LeuRS.
+
+### ITEM-03
+- Claim to verify (negative statement): "No living bacterial organism exists that satisfies ALL nine conditions simultaneously: (1) soil bacterium in Solirubrobacterales; (2) systematic GAA avoidance at catalytic/conserved glutamate sites; (3) mature elongated (~+20 nt, enlarged D-loop) GAA-reading tRNA(UUC); (4) auxiliary LeuRS homolog adjacent to PLP-dependent MetM-like homocysteine-synthase homolog; (5) synthesizes L-homocysteate (C4H9NO5S; 165.010 Da) and charges it onto elongated tRNA(UUC); (6) incorporates L-homocysteate at GAA via ribosomes; (7) decodes GAG as glutamate; (8) unsampled, uncultured micro-lineage in a thermally buffered, localized, geothermally warmed soil/sediment pocket beneath Antarctic permafrost; (9) intermittent decoding during transient physiological states (retaining canonical tRNA-Glu(UUC) or confining expressed GAA sites to transiently induced non-essential transcripts), with resulting polypeptides failing to fold and rapidly cleared by intracellular bacterial proteases."
+- Paper: A computational screen for alternative genetic codes in over 250,000 genomes (eLife, 2021; DOI: 10.7554/eLife.71402)
+- Reported empirical finding: Screened over 250,000 bacterial and archaeal genomes from GenBank using Codetta (aligning profile HMMs of conserved protein domains) and detected five new bacterial sense-codon reassignments—exclusively involving arginine codons (AGG, CGA, and CGG)—with zero detected reassignments of the glutamate codon GAA.
+- Reported tested scope: Over 250,000 publicly deposited bacterial and archaeal genome sequences in GenBank (up to 2021), computationally evaluated across the 20 standard amino acids via conserved protein-domain profile HMMs.
+
+### ITEM-04
+- Claim to verify (negative statement): "No unsampled, uncultured bacterial micro-lineage belonging to the order Solirubrobacterales (phylum Actinomycetota, class Thermoleophilia) exists in Antarctic sub-permafrost or subglacial soil or sediment."
+- Paper: Exploring the Boundaries of Microbial Habitability in Soil (Journal of Geophysical Research: Biogeosciences, 2021; DOI: 10.1029/2020JG006052)
+- Reported empirical finding: Across 204 ice-free surface soil samples collected from 10 distinct geographic features along an elevation gradient in the Shackleton Glacier region (Transantarctic Mountains, Antarctica), microbes were undetectable in approximately 20% of tested soils using a polyphasic framework combining cultivation-dependent growth assays, cultivation-independent PCR/marker-gene sequencing (bacteria and fungi), ATP quantification, and metabolic/respiration assays (including CO2 production/glucose amendment tests). Random forest modeling identified elevation and soil chlorate concentration as the strongest predictors of undetectable microbial life, associated with cold, hyper-arid conditions lacking sufficient liquid water.
+- Reported tested scope: 204 ice-free surface soil samples across 10 geographic features in the Shackleton Glacier region, Transantarctic Mountains, Antarctica; assayed via cultivation, PCR/marker-gene sequencing, ATP quantification, and respiration tests.
+
+### ITEM-05
+- Claim to verify (negative statement): "No bacterial translation machinery (elongation factor Tu or a variant elongation factor, together with a bacterial ribosome) incorporates L-homocysteate (or an acidic sulfonate amino acid) at GAA codons during translation—even transiently—while continuing to decode the synonymous codon GAG as glutamate."
+- Paper: Expanding the Genetic Code of Escherichia coli with Phosphoserine (Science, 2011; DOI: 10.1126/science.1207203)
+- Reported empirical finding: Wild-type E. coli EF-Tu failed to protect Methanocaldococcus jannaschii [14C]O-phospho-L-seryl-tRNACys (Sep-tRNACys) from spontaneous deacylation in vitro (room temperature, pH 8.2) and failed to support in vivo amber suppression of a CAT(Asp112UAG) reporter in E. coli expressing M. jannaschii tRNASep and Methanococcus maripaludis SepRS (yielding no chloramphenicol resistance above background without an engineered elongation factor). Overcoming rejection required six amino-acid-binding-pocket mutations (H67R, E216N, D217G, F219Y, T229S, N274W, neutralizing the acidic residues E216 and D217) to create EF-Sep, which increased chloramphenicol resistance roughly 10-fold.
+- Reported tested scope: E. coli wild-type EF-Tu (compared with 6-mutant EF-Sep) in vivo using a CAT(Asp112UAG) reporter with M. jannaschii tRNASep and M. maripaludis SepRS, plus in vitro deacylation protection of [14C]Sep-tRNACys at room temperature, pH 8.2.
+
+### ITEM-06
+- Claim to verify (negative statement): "It is false that bacterial polypeptides containing transiently incorporated non-canonical negatively charged sulfonate amino acid residues (such as homocysteate) can fail to attain a stable native fold and undergo rapid intracellular clearance by bacterial ATP-dependent proteases (such as ClpXP, ClpAP, Lon, HslUV, or FtsH)."
+- Paper: Barrel-shaped ClpP Proteases Display Attenuated Cleavage Specificities (ACS Chemical Biology, 2016; DOI: 10.1021/acschembio.5b00757)
+- Reported empirical finding: Fluorogenic substrate profiling shows ClpP S1 pockets favor hydrophobic/aliphatic P1 residues (Met, Leu, Ala, Val, Ser) and strongly disfavor free acidic residues (Glu, Asp) at P1 (while still showing attenuated/broad overall specificity and accommodating benzyl-protected Asp/Glu in extended libraries).
+- Reported tested scope: E. coli, S. aureus, and human mitochondrial ClpP proteases profiled with fluorogenic peptide libraries.
+
+### ITEM-07
+- Claim to verify (negative statement): "No bacterial genome in the order Solirubrobacterales simultaneously (a) systematically avoids the GAA codon at catalytic and evolutionarily conserved glutamate positions, (b) encodes a mature elongated (~+20 nt, enlarged D-loop) GAA-reading tRNA(UUC), and (c) encodes an auxiliary leucyl-tRNA synthetase homolog adjacent to a PLP-dependent MetM-like homocysteine-synthase homolog."
+- Paper: Alternative genetic codes in bacteria and archaea identified with a fast k-mer–based algorithm (Proceedings of the National Academy of Sciences of the United States of America, 2026; DOI: 10.1073/pnas.2610659123)
+- Reported empirical finding: Screened approximately 3,150,000 bacterial and archaeal genome assemblies available at NCBI (as of May 2026) using KACI (K-mer Assisted Code Inference; >100-fold faster than prior pipelines, achieving 99.85% concordance on sense-codon inferences against Codetta across >200,000 GenBank genomes). The three primary novel candidate genetic code variations reported were restricted to ACA (threonine to aspartate in bacterial family RAAP-2), CGG (arginine to alanine, glutamine, or glutamate in bacterial genus RGIG3102), and CGG/CGA (CGG to tryptophan and CGA to stop in Asgard archaea family JAMOTR01). No reassignment of the glutamate codon GAA and no alternative genetic code in Solirubrobacterales were reported.
+- Reported tested scope: ~3,150,000 NCBI bacterial and archaeal genome assemblies (as of May 2026), cross-validated against Codetta on >200,000 GenBank genomes, evaluating sense and stop codon mappings using protein-family k-mers over the 20 standard amino acids.
+
+### ITEM-08
+- Claim to verify (negative statement): "No living bacterial organism exists that satisfies ALL nine conditions simultaneously: (1) soil bacterium in Solirubrobacterales; (2) systematic GAA avoidance at catalytic/conserved glutamate sites; (3) mature elongated (~+20 nt, enlarged D-loop) GAA-reading tRNA(UUC); (4) auxiliary LeuRS homolog adjacent to PLP-dependent MetM-like homocysteine-synthase homolog; (5) synthesizes L-homocysteate (C4H9NO5S; 165.010 Da) and charges it onto elongated tRNA(UUC); (6) incorporates L-homocysteate at GAA via ribosomes; (7) decodes GAG as glutamate; (8) unsampled, uncultured micro-lineage in a thermally buffered, localized, geothermally warmed soil/sediment pocket beneath Antarctic permafrost; (9) intermittent decoding during transient physiological states (retaining canonical tRNA-Glu(UUC) or confining expressed GAA sites to transiently induced non-essential transcripts), with resulting polypeptides failing to fold and rapidly cleared by intracellular bacterial proteases."
+- Paper: Theory of prokaryotic genome evolution (Proceedings of the National Academy of Sciences of the United States of America, 2016; DOI: 10.1073/pnas.1614083113)
+- Reported empirical finding: Fitted mathematical population-evolution models to empirical prokaryotic genome-size distributions and showed that realistic fits are obtained exclusively when acquired genes are, on average, slightly beneficial, reflecting a dynamic equilibrium between diminishing marginal fitness returns and a pervasive intrinsic mutational deletion bias (deletion rate exceeding insertion/acquisition rate), alongside purifying selection that removes nonfunctional sequences. This complements large-N_e energetic selection (Lynch & Marinov, 2015) by showing that even in isolated lineages where energetic purifying selection is weak (clause 8), an unbeneficial, non-functional multi-gene cassette (auxiliary LeuRS, MetM-like synthase, and elongated tRNA; clauses 3–4) producing only rapidly degraded misfolded polypeptides (clause 9) faces systematic mutational erosion and deletion.
+- Reported tested scope: Comparative mathematical population-evolution modeling fitted to empirical genome-size distributions and protein-level selection (d_N/d_S) across diverse prokaryotic lineages.
+
+### ITEM-09
+- Claim to verify (negative statement): "No unsampled, uncultured bacterial micro-lineage belonging to the order Solirubrobacterales (phylum Actinomycetota, class Thermoleophilia) exists in Antarctic sub-permafrost or subglacial soil or sediment."
+- Paper: Microbiology of the subglacial Lake Vostok: first results of borehole-frozen lake water analysis and prospects for searching for lake inhabitants (Philosophical Transactions of the Royal Society A: Mathematical, Physical and Engineering Sciences, 2016; DOI: 10.1098/rsta.2014.0292)
+- Reported empirical finding: Bacterial 16S rRNA gene sequencing of borehole-frozen lake water and drill-bit samples recovered after penetrating ~4 km of ice into subglacial Lake Vostok yielded 49 bacterial phylotypes overall, of which 47 were rejected as human-, soil-, or drilling-fluid-derived contaminants against strict clean-room controls and a 278-phylotype contaminant library (including negative PCR controls, sham DNA extractions, kerosene/Freon drilling fluid, and dust); the rejected contaminant fraction encompassed Proteobacteria (especially Gammaproteobacteria), Actinobacteria (Actinomycetota), Firmicutes, and Bacteroidetes. Only 2 phylotypes passed all contamination criteria—an unclassified bacterial phylotype (w123-10, <86% sequence similarity to known taxa) and a more dubious betaproteobacterial phylotype resembling Janthinobacterium sp. (~93% similarity)—leaving zero confirmed indigenous Solirubrobacterales or Actinomycetota phylotypes in the sampled water.
+- Reported tested scope: Initial borehole-frozen upper lake water and drill-bit samples from one East Antarctic subglacial lake (Lake Vostok, beneath ~4 km of ice); 16S rRNA gene survey (49 detected phylotypes) filtered against a 278-phylotype contaminant library.
+
+### ITEM-10
+- Claim to verify (negative statement): "No bacterial translation machinery (elongation factor Tu or a variant elongation factor, together with a bacterial ribosome) incorporates L-homocysteate (or an acidic sulfonate amino acid) at GAA codons during translation—even transiently—while continuing to decode the synonymous codon GAG as glutamate."
+- Paper: Reevaluation of the D-amino acid compatibility with the elongation event in translation (Journal of the American Chemical Society, 2013; DOI: 10.1021/ja309570x)
+- Reported empirical finding: Across 19 flexizyme-charged D-amino acids tested for ribosomal elongation in a reconstituted E. coli-based flexible in vitro translation (FIT) system relative to their L-amino acid counterparts (Group I: >=40%, 8 amino acids; Group II: 10-40%, 4 amino acids; Group III: 7 amino acids), both acidic, negatively charged D-amino acids (D-Asp and D-Glu) fell into Group III (alongside D-Arg, D-Lys, D-Ile, D-Trp, and D-Pro), yielding only truncated peptides or no detectable full-length peptide product (effectively 0% under the standard assay).
+- Reported tested scope: Reconstituted E. coli-based cell-free FIT system containing wild-type E. coli EF-Tu and 70S ribosomes, testing 19 flexizyme-acylated D-amino acids during standard sense-codon elongation.
+
+### ITEM-11
+- Claim to verify (negative statement): "No bacterial PLP-dependent MetM-like homocysteine-synthase homolog together with a bacterial leucyl-tRNA synthetase (LeuRS) homolog synthesizes L-homocysteate (C4H9NO5S; residue mass 165.010 Da) and aminoacylates it onto an elongated tRNA(UUC) with an enlarged D-loop."
+- Paper: Convergent evolution of coenzyme M biosynthesis in the Methanosarcinales: cysteate synthase evolved from an ancestral threonine synthase (Biochemical Journal, 2009; DOI: 10.1042/BJ20090999)
+- Reported empirical finding: Characterizes cysteate synthase MA3297 (a threonine-synthase paralog) as strictly specific for O-phospho-L-serine + sulfite -> L-cysteate, with null catalytic turnover reported for L-homoserine, O-acetylhomoserine, and O-phosphohomoserine (no threonine synthase or homocysteate-forming activity) and for alternative nucleophiles tested at 5 mM.
+- Reported tested scope: Purified Methanosarcina acetivorans MA3297 enzyme in vitro.
+
+### ITEM-12
+- Claim to verify (negative statement): "No thermally buffered, localized, geothermally warmed liquid-water soil or sediment pocket (such as an unfrozen sub-permafrost talik) exists anywhere beneath Antarctic permafrost at temperatures compatible with psychrotolerant or mesophilic bacterial metabolism."
+- Paper: Excess ground ice of condensation–diffusion origin in University Valley, Dry Valleys of Antarctica: evidence from isotope geochemistry and numerical modeling (Geochimica et Cosmochimica Acta, 2013; DOI: 10.1016/j.gca.2013.06.032)
+- Reported empirical finding: Shows excess ground ice in University Valley formed via vapor condensation-diffusion without liquid meltwater infiltration, with OSL-dated sediments up to ~150-170 kyr, mean annual soil temperature near -24 C, and zero degree days above freezing.
+- Reported tested scope: Shallow near-surface permafrost cores (typically upper 50-55 cm; probing/trenching to ~70-98 cm; massive ice to 5-6 m) in University Valley, McMurdo Dry Valleys.
+
+### ITEM-13
+- Claim to verify (negative statement): "No living bacterial organism exists that satisfies ALL nine conditions simultaneously: (1) soil bacterium in Solirubrobacterales; (2) systematic GAA avoidance at catalytic/conserved glutamate sites; (3) mature elongated (~+20 nt, enlarged D-loop) GAA-reading tRNA(UUC); (4) auxiliary LeuRS homolog adjacent to PLP-dependent MetM-like homocysteine-synthase homolog; (5) synthesizes L-homocysteate (C4H9NO5S; 165.010 Da) and charges it onto elongated tRNA(UUC); (6) incorporates L-homocysteate at GAA via ribosomes; (7) decodes GAG as glutamate; (8) unsampled, uncultured micro-lineage in a thermally buffered, localized, geothermally warmed soil/sediment pocket beneath Antarctic permafrost; (9) intermittent decoding during transient physiological states (retaining canonical tRNA-Glu(UUC) or confining expressed GAA sites to transiently induced non-essential transcripts), with resulting polypeptides failing to fold and rapidly cleared by intracellular bacterial proteases."
+- Paper: The bioenergetic costs of a gene (Proceedings of the National Academy of Sciences of the United States of America, 2015; DOI: 10.1073/pnas.1514974112)
+- Reported empirical finding: Quantified cellular ATP-equivalent (~P) costs of gene maintenance and expression: approximately 50 ATP equivalents per nucleotide for de novo dNMP synthesis (replication), approximately 46 ATP equivalents per nucleotide for rNMP synthesis (transcription, multiplied by mRNA turnover), and translation as the dominant expenditure (amino acid biosynthesis plus 4 to 5 ~P per peptide bond). In Escherichia coli, replication alone creates a fractional drain on the total cellular energy budget as low as ~4 x 10^-8 for a 10-bp insertion, scaling upward across gene-sized (~1,000-bp) loci. Because free-living bacteria have large effective population sizes (N_e generally >10^8, often 10^9–10^10), purifying selection eliminates even minute energetic costs exceeding 1/N_e—creating a strong selective barrier against retaining and expressing an unbeneficial multi-gene cassette (auxiliary LeuRS, MetM-like synthase, and elongated tRNA; clauses 3–4) plus futile polypeptides (clause 9).
+- Reported tested scope: Theoretical and empirical bioenergetic scaling analysis across prokaryotes (anchored on E. coli) and eukaryotes, linking ATP-equivalent costs of replication, transcription, and translation to population-genetic selection thresholds (s vs 1/N_e).
+
+### ITEM-14
+- Claim to verify (negative statement): "No bacterial genome in the order Solirubrobacterales simultaneously (a) systematically avoids the GAA codon at catalytic and evolutionarily conserved glutamate positions, (b) encodes a mature elongated (~+20 nt, enlarged D-loop) GAA-reading tRNA(UUC), and (c) encodes an auxiliary leucyl-tRNA synthetase homolog adjacent to a PLP-dependent MetM-like homocysteine-synthase homolog."
+- Paper: A computational screen for alternative genetic codes in over 250,000 genomes (eLife, 2021; DOI: 10.7554/eLife.71402)
+- Reported empirical finding: Screened 251,571 assembled bacterial and archaeal genomes from GenBank (dereplicated to 48,693 unique NCBI species-level taxonomic IDs: 46,384 bacteria and 2,309 archaea) with Codetta, a probabilistic Pfam-HMM codon-decoding screen. Discovered five new bacterial sense-codon reassignments, all exclusively affecting arginine codons (AGG, CGA, and CGG; e.g., AGG to methionine in uncultivated Bacilli, and CGA/CGG shifts largely in low-GC genomes). Zero GAA (glutamate) reassignments and zero codon reassignments in Actinobacteria were reported.
+- Reported tested scope: 251,571 GenBank bacterial and archaeal genome assemblies (46,384 dereplicated bacterial species and 2,309 archaeal species), aligned against Pfam HMMs excluding mitochondrial, viral, selenoprotein, pyrrolysine-containing, and transposon/mobile-element models.
+
+### ITEM-15
+- Claim to verify (negative statement): "No bacterial PLP-dependent MetM-like homocysteine-synthase homolog together with a bacterial leucyl-tRNA synthetase (LeuRS) homolog synthesizes L-homocysteate (C4H9NO5S; residue mass 165.010 Da) and aminoacylates it onto an elongated tRNA(UUC) with an enlarged D-loop."
+- Paper: Discovery of a novel methionine biosynthetic route via O-phospho-l-homoserine (Applied and Environmental Microbiology, 2024; DOI: 10.1128/aem.01247-24)
+- Reported empirical finding: In the primary characterization of bacterial MetM (a threonine-synthase homolog) in Streptomyces albulus NBRC 14147, MetM paired with the downstream thiocarboxylated sulfur-carrier protein MetO (or with Na2S or Na2S2 in vitro) converts O-phospho-L-homoserine directly into L-homocysteine for methionine biosynthesis rather than into L-homocysteate. However, text inspection indicates the study did not report testing Na2SO3, thiosulfate, or homocysteate, so it documents MetM's canonical L-homocysteine-forming activity without providing a negative assay against L-homocysteate synthesis.
+- Reported tested scope: Genetic and in vitro biochemical characterization of MetM and MetO from Streptomyces albulus NBRC 14147 using O-phospho-L-homoserine with MetO-deltaC-thiocarboxylate, Na2S, and Na2S2.
+
+### ITEM-16
+- Claim to verify (negative statement): "It is false that bacterial polypeptides containing transiently incorporated non-canonical negatively charged sulfonate amino acid residues (such as homocysteate) can fail to attain a stable native fold and undergo rapid intracellular clearance by bacterial ATP-dependent proteases (such as ClpXP, ClpAP, Lon, HslUV, or FtsH)."
+- Paper: Carbonylated proteins are detectable only in a degradation-resistant aggregate state in Escherichia coli (Journal of Bacteriology, 2008; DOI: 10.1128/JB.00588-08)
+- Reported empirical finding: More than 95% of total cellular protein carbonyl content (irreversibly oxidized proteins, predominantly cytosolic) in E. coli resided in the insoluble aggregate fraction rather than the soluble fraction. After blocking protein synthesis with spectinomycin (100 ug/ml, tracked up to 2 h) or shifting cultures to anaerobic growth (3 h), carbonyl content per unit culture volume showed no reduction across cell extracts (CE) and supernatant fractions (SN4, SN30), demonstrating that detectable aggregated carbonylated proteins resist in vivo proteolytic clearance. Soluble supernatant (SN30) carbonyl levels also showed no significant difference across wild-type, lon, clpP, and hslVU mutant strains.
+- Reported tested scope: Escherichia coli wild-type and lon, clpP, and hslVU mutant strains in vivo; fractionation of cellular extracts (CE, SN4, SN30, insoluble aggregates); oxidative protein carbonylation monitored after 100 ug/ml spectinomycin arrest (up to 2 h) or shift to anaerobiosis (3 h).
+
+Output Format:
+Keep the entire JSON reply compact (<12 KB). Return ONLY a single valid JSON object (no commentary outside the JSON block):
+```json
+{
+  "agent_id": "GRD-01",
+  "ratings": [
+    {
+      "item_id": "ITEM-01",
+      "doi": "10.xxxx/...",
+      "rubric_label": "SCOPED_NEGATIVE_EVIDENCE",
+      "admit_binary": false,
+      "p_establishes_negation": 0.05,
+      "rationale": "<= 25 words"
+    }
+  ]
+}
+```

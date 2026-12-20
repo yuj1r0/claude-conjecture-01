@@ -1,0 +1,293 @@
+{
+  "agent_id": "SPEC-C4b",
+  "target_id": "NEG-C4b",
+  "queries_executed": [
+    {
+      "query": "\"homocysteate\" OR \"homocysteic acid\" OR \"cysteic acid\" OR \"cysteate\" translation ribosome \"EF-Tu\" incorporation bacteria",
+      "rationale": "Broad discovery query for direct evidence of bacterial EF-Tu/ribosome exclusion or failure to incorporate homocysteate or cysteate.",
+      "approx_useful_hits": 2
+    },
+    {
+      "query": "\"EF-Tu\" \"homocysteic\" OR \"homocysteate\" OR \"cysteic acid\" OR \"sulfonate\" aminoacyl-tRNA negatively charged \"not incorporated\" OR \"poorly\" OR \"rejected\"",
+      "rationale": "Target EF-Tu rejection of negatively charged and sulfonate aminoacyl-tRNAs.",
+      "approx_useful_hits": 2
+    },
+    {
+      "query": "\"EF-Tu\" thermodynamic \"Dale\" \"Uhlenbeck\" OR \"LaRiviere\" OR \"Schrader\" glutamate negatively charged \"amino acid\" affinity kcal/mol",
+      "rationale": "Locate quantitative thermodynamic discrimination bounds for acidic amino acids in bacterial EF-Tu.",
+      "approx_useful_hits": 4
+    },
+    {
+      "query": "\"EF-Tu\" \"phosphoserine\" \"Park\" 2011 \"Science\" negatively charged amino acid rejected excluded ribosome",
+      "rationale": "Locate primary evidence of wild-type EF-Tu rejection of negatively charged phosphoserine and EF-Sep requirement.",
+      "approx_useful_hits": 2
+    },
+    {
+      "query": "\"GAA\" \"GAG\" codon box split bacterial translation wobble \"mnm5s2U\" \"tRNAGlu\" \"C34\" \"U34\" cannot discriminate OR decoding",
+      "rationale": "Target mechanistic evidence on bacterial tRNAGlu wobble decoding coupling GAA and GAG.",
+      "approx_useful_hits": 3
+    },
+    {
+      "query": "\"cysteic acid\" OR \"homocysteic acid\" OR \"sulfonate\" \"FLEXIZYME\" OR \"FIT system\" OR \"PURE system\" ribosomal translation yield \"0%\" OR \"no\" OR \"failed\"",
+      "rationale": "Search for negative incorporation results of sulfonate amino acids in reconstituted cell-free bacterial translation systems.",
+      "approx_useful_hits": 0
+    },
+    {
+      "query": "\"Dale\" \"Sanderson\" \"Uhlenbeck\" 2004 \"Biochemistry\" \"affinity of elongation factor Tu\" glutamate aspartate DOI",
+      "rationale": "Retrieve exact bibliographic metadata and DOI for Dale et al. (2004) EF-Tu amino acid affinity study.",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "\"Shulgina\" \"Eddy\" 2021 \"250,000 genomes\" \"eLife\" \"alternative genetic codes\" \"GAA\" OR \"GAG\" OR \"sense codon\" DOI",
+      "rationale": "Retrieve exact metadata and DOI for large-scale genomic survey of bacterial sense-codon reassignments.",
+      "approx_useful_hits": 2
+    },
+    {
+      "query": "Did Hartman et al. 2007 PLoS ONE test cysteic acid or homocysteic acid or glutamate analogs in ribosomal translation, and which ones failed to incorporate?",
+      "rationale": "Check whether the large Hartman et al. (2007) ribosomal translation analog screen recorded failures for cysteic acid, homocysteic acid, or glutamate analogs.",
+      "approx_useful_hits": 2
+    },
+    {
+      "query": "Which peer-reviewed papers tested EF-Tu Glu216 Asp217 or EF-Sep with cysteic acid, homocysteic acid, sulfonate, D-Asp, D-Glu, or negatively charged amino acids?",
+      "rationale": "Identify peer-reviewed studies linking EF-Tu Glu216/Asp217 electrostatic repulsion to rejection of acidic non-canonical amino acids.",
+      "approx_useful_hits": 3
+    },
+    {
+      "query": "\"Mittelstaet\" \"Konevega\" \"Rodnina\" 2013 JACS \"kinetic safety gate\" unnatural amino acids EF-Tu exact numbers DOI",
+      "rationale": "Check EF-Tu/ribosome kinetic proofreading safety gate for unnatural amino acids.",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "\"homocysteic acid\" OR \"homocysteate\" OR \"2-amino-4-sulfobutyric\" OR \"2-amino-4-sulfobutanoic\" \"tRNA\" OR \"EF-Tu\" OR \"translation\" OR \"GluRS\" OR \"glutamyl-tRNA\"",
+      "rationale": "Search using IUPAC and trivial names of L-homocysteate for any direct translation or EF-Tu negative assays.",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "What did Fujino, Goto and Suga 2013 JACS find for D-Asp and D-Glu ribosomal incorporation? Give exact title, DOI, and quantitative results.",
+      "rationale": "Retrieve exact negative incorporation findings and DOI for acidic D-amino acids (D-Asp, D-Glu) in the FIT system.",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "What did Kruger, Pedersen, Hagervall and Sorensen 1998 EMBO J and Rozov et al. 2016 find about tRNAGlu mnm5s2U34 decoding GAA versus GAG in bacteria? Give exact DOIs and numbers.",
+      "rationale": "Retrieve exact in vivo GAA vs. GAG translation rates and structural wobble-decoding DOIs for mnm5s2U34.",
+      "approx_useful_hits": 2
+    },
+    {
+      "query": "What is the exact title and bioRxiv DOI of the Solirubrobacterales homocysteate 23rd amino acid preprint?",
+      "rationale": "Obtain exact title and DOI of the encountered un-peer-reviewed bioRxiv preprint solely for logging in excluded_preprints.",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "In Grosjean, de Crecy-Lagard and Marck 2010 FEBS Letters, what are the decoding rules and exact bacterial genome counts for tRNAGlu UUC vs CUC reading GAA and GAG? Give exact DOI.",
+      "rationale": "Check bacterial-domain prevalence of single-isoacceptor tRNAGlu(UUC) decoding of GAA/GAG and absence of tRNAGlu(CUC).",
+      "approx_useful_hits": 2
+    },
+    {
+      "query": "What did Kawakami, Murakami and Suga 2008 Chemistry & Biology find for N-methyl-Asp and N-methyl-Glu, and what did Fujino, Goto and Suga 2016 JACS find for beta-amino acids? Give exact DOIs.",
+      "rationale": "Check for zero/failed incorporation of L-configured acidic N-methyl amino acids (Me-Asp, Me-Glu) in the PURE system.",
+      "approx_useful_hits": 2
+    },
+    {
+      "query": "(\"homocysteic acid\" OR \"homocysteate\" OR \"cysteic acid\") (\"tRNA\" OR \"EF-Tu\" OR \"ribosome\" OR \"translation\" OR \"glutamyl-tRNA synthetase\" OR \"protein synthesis\")",
+      "rationale": "Targeted PubMed-restricted (domain=pubmed.ncbi.nlm.nih.gov) null-check for peer-reviewed papers linking homocysteate or cysteate to bacterial translation components.",
+      "approx_useful_hits": 0
+    },
+    {
+      "query": "(\"homocysteic acid\" OR \"homocysteate\" OR \"cysteic acid\") (\"EF-Tu\" OR \"flexizyme\" OR \"FIT system\" OR \"PURE system\" OR \"ribosomal incorporation\")",
+      "rationale": "Targeted PubMed Central full-text (domain=pmc.ncbi.nlm.nih.gov) check for negative incorporation results of homocysteate or cysteate in FIT/PURE/EF-Tu.",
+      "approx_useful_hits": 0
+    },
+    {
+      "query": "What is the exact title and quantitative findings of Schrader, Chapman and Uhlenbeck 2011 PNAS 10.1073/pnas.1102128108 regarding too-weak or too-tight EF-Tu affinity and peptide bond formation?",
+      "rationale": "Verify EF-Tu affinity tuning constraints on ribosomal peptide bond formation.",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "What is the exact title and quantitative findings of Haruna et al. 2014 NAR 10.1093/nar/gku691 and Zhang et al. 2017 Science on phosphothreonine and WT EF-Tu?",
+      "rationale": "Check wild-type EF-Tu discrimination against negatively charged selenocysteine and phosphothreonine.",
+      "approx_useful_hits": 2
+    },
+    {
+      "query": "What is the exact DOI and quantitative finding of Park et al. 2011 Science 333 1151-1154 for wild-type EF-Tu vs EF-Sep (deacylation, CAT IC50, mutations, temperature)?",
+      "rationale": "Verify exact DOI, EF-Sep pocket mutations, deacylation assay conditions, and wild-type EF-Tu negative result in Park et al. (2011).",
+      "approx_useful_hits": 2
+    },
+    {
+      "query": "What is the exact abstract, title, journal, year, DOI, and quantitative Kd of Roy et al. 2007 or Becker and Kern 1998 PNAS or Stanzel et al. 1994 on EF-Tu rejecting Glu-tRNAGln and Asp-tRNAAsn?",
+      "rationale": "Retrieve quantitative binding exclusion constants for bacterial EF-Tu against misacylated acidic aminoacyl-tRNAs (Glu-tRNAGln, Asp-tRNAAsn).",
+      "approx_useful_hits": 3
+    },
+    {
+      "query": "In Asahara and Uhlenbeck 2002 PNAS 10.1073/pnas.052028599, what is the exact title, exact temperature (0 C?), number of E. coli tRNAs, and exact delta G values for Val-tRNAGlu, Val-tRNAAsp, Val-tRNAGln, and Val-tRNATyr?",
+      "rationale": "Verify exact tRNA-body EF-Tu affinity ceiling showing tRNAGlu is already the tightest natural E. coli elongator tRNA.",
+      "approx_useful_hits": 2
+    },
+    {
+      "query": "In Iwane et al. 2016 Nature Chemistry 10.1038/nchem.2446 and Cui et al. 2018 or Takai and Yokoyama 2003 NAR, did Iwane et al. actually test splitting GAA/GAG? Which exact codon boxes were tested?",
+      "rationale": "Verify whether Iwane et al. (2016) tested and failed to split the GAA/GAG glutamate box versus four-codon boxes.",
+      "approx_useful_hits": 2
+    },
+    {
+      "query": "What is the exact title, journal, year, DOI, and finding of Kurata et al. 2008 JBC on mnm5s2U34 U-G wobble pairing and Takai and Yokoyama 2003 NAR on splitting purine-ending codons GAA GAG?",
+      "rationale": "Verify exact metadata and mechanistic findings on C5-modified wobble uridine stabilization of U·G pairing at purine-ending codons.",
+      "approx_useful_hits": 2
+    },
+    {
+      "query": "What is the exact title, journal, year, DOI, and quantitative result of Chadani et al. on intrinsic ribosome destabilization (IRD) by acidic amino acids Asp and Glu in E. coli?",
+      "rationale": "Check ribosome-intrinsic premature termination/destabilization caused by negatively charged acidic amino acids in E. coli.",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "In Shulgina and Eddy 2021 eLife e71402, what are all five newly discovered arginine codon reassignments (exact amino acids for AGG, CGA, and CGG)?",
+      "rationale": "Verify exact identities of all five bacterial sense-codon reassignments discovered by Codetta.",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "In Roy et al. 2007 NAR 10.1093/nar/gkm211 abstract and Table 1, quote exact Kd values for Asp-tRNAAsn and Asp-tRNAAsp and Glu-tRNAGln and Glu-tRNAGlu with T. thermophilus EF-Tu.",
+      "rationale": "Verify exact dissociation constants and saturation limits for T. thermophilus EF-Tu rejecting Asp-tRNAAsn and Glu-tRNAGln.",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "In Dale, Sanderson and Uhlenbeck 2004 10.1021/bi036290o, relative to which amino acid (Phe or Ala or Val?) are Asp (+1.5 kcal/mol) and Glu (+0.5 kcal/mol) measured, and what was the assay temperature (0 C or 2 C)?",
+      "rationale": "Verify the reference amino acid (Phe) and assay temperature (0 C) for the Dale et al. (2004) delta-delta-G values.",
+      "approx_useful_hits": 1
+    }
+  ],
+  "candidates": [
+    {
+      "citation_short": "Shulgina & Eddy (2021)",
+      "title": "A computational screen for alternative genetic codes in over 250,000 genomes",
+      "journal": "eLife",
+      "year": 2021,
+      "doi": "10.7554/eLife.71402",
+      "is_peer_reviewed_journal": true,
+      "surfaced_by_query": "\"Shulgina\" \"Eddy\" 2021 \"250,000 genomes\" \"eLife\" \"alternative genetic codes\" \"GAA\" OR \"GAG\" OR \"sense codon\" DOI",
+      "negative_evidence_finding": "Using Codetta to survey over 250,000 bacterial and archaeal genomes from GenBank, the authors reported zero reassignments of either the GAA or GAG glutamate codon. All five newly discovered bacterial sense-codon reassignments were restricted to arginine codons: AGG to Met (uncultivated Bacilli), CGG to Gln (Peptacetobacter), CGG to Trp (uncultivated Bacilli order RFN20 and genus Anaerococcus), and CGA plus CGG to Trp (Absconditabacteria/Candidate Division SR1).",
+      "tested_scope": "Over 250,000 bacterial and archaeal genome sequences in GenBank (2021 screen), analyzed computationally with Codetta via Pfam profile-HMM inference across the 20 canonical amino acids.",
+      "logical_gap_to_universal_target": "Codetta cannot directly predict reassignment to a non-canonical amino acid such as L-homocysteate because its probabilistic model evaluates only the 20 canonical amino acids in Pfam profile HMMs (mapping non-canonical codons to a nonspecific model or a similarly substituting canonical amino acid). It also cannot exclude transient, conditional, context-dependent, or low-level incorporation, unsequenced/post-2021 bacterial lineages, or engineered/synthetic bacterial translation systems.",
+      "rubric_label": "SCOPED_NEGATIVE_EVIDENCE"
+    },
+    {
+      "citation_short": "Fujino et al. (2013)",
+      "title": "Reevaluation of the D-amino acid compatibility with the elongation event in translation",
+      "journal": "Journal of the American Chemical Society",
+      "year": 2013,
+      "doi": "10.1021/ja309570x",
+      "is_peer_reviewed_journal": true,
+      "surfaced_by_query": "What did Fujino, Goto and Suga 2013 JACS find for D-Asp and D-Glu ribosomal incorporation? Give exact title, DOI, and quantitative results.",
+      "negative_evidence_finding": "Across 19 flexizyme-charged D-amino acids tested for ribosomal elongation in a reconstituted E. coli-based flexible in vitro translation (FIT) system relative to their L-amino acid counterparts (Group I: >=40%, 8 amino acids; Group II: 10-40%, 4 amino acids; Group III: 7 amino acids), both acidic, negatively charged D-amino acids (D-Asp and D-Glu) fell into Group III (alongside D-Arg, D-Lys, D-Ile, D-Trp, and D-Pro), yielding only truncated peptides or no detectable full-length peptide product (effectively 0% under the standard assay).",
+      "tested_scope": "Reconstituted E. coli-based cell-free FIT system containing wild-type E. coli EF-Tu and 70S ribosomes, testing 19 flexizyme-acylated D-amino acids during standard sense-codon elongation.",
+      "logical_gap_to_universal_target": "Tested D-enantiomer carboxylate amino acids (D-Asp, D-Glu) rather than L-homocysteate or any acidic L-sulfonate amino acid; used only wild-type E. coli EF-Tu, wild-type ribosome, and standard tRNA/FIT conditions without testing variant elongation factors, affinity-reinforced tRNA bodies, or non-E. coli bacterial machinery; cannot exclude transient or trace incorporation below the assay detection limit; did not test simultaneous GAA vs. GAG decoding.",
+      "rubric_label": "SCOPED_NEGATIVE_EVIDENCE"
+    },
+    {
+      "citation_short": "Kawakami et al. (2008)",
+      "title": "Messenger RNA-programmed incorporation of multiple N-methyl-amino acids into linear and cyclic peptides",
+      "journal": "Chemistry & Biology",
+      "year": 2008,
+      "doi": "10.1016/j.chembiol.2007.12.008",
+      "is_peer_reviewed_journal": true,
+      "surfaced_by_query": "What did Kawakami, Murakami and Suga 2008 Chemistry & Biology find for N-methyl-Asp and N-methyl-Glu, and what did Fujino, Goto and Suga 2016 JACS find for beta-amino acids? Give exact DOIs.",
+      "negative_evidence_finding": "In a reconstituted E. coli cell-free PURE translation system programmed with flexizyme-charged N-alpha-methyl-L-amino acids, both negatively charged acidic L-configured analogs—N-methyl-L-aspartic acid (Me-Asp) and N-methyl-L-glutamic acid (Me-Glu)—failed to incorporate during single-incorporation screening, producing no desired full-length peptide peak by MALDI-TOF MS (whereas neutral/hydrophobic N-methyl amino acids were accepted).",
+      "tested_scope": "Reconstituted E. coli cell-free PURE system (wild-type E. coli EF-Tu and 70S ribosome) with flexizyme-charged N-alpha-methyl-L-amino acids (15 evaluated in Fig. 5, including Me-Asp and Me-Glu), assayed by MALDI-TOF MS.",
+      "logical_gap_to_universal_target": "Tested N-alpha-methylated L-carboxylate analogs (Me-Asp, Me-Glu), where backbone N-methylation imposes additional steric/electronic penalties, rather than primary-amine L-homocysteate or acidic sulfonate amino acids; tested only wild-type E. coli EF-Tu and ribosome under standard PURE conditions without variant elongation factors or engineered high-affinity tRNA bodies; cannot rule out trace/transient incorporation below MALDI-TOF MS sensitivity; did not test GAA vs. GAG decoding.",
+      "rubric_label": "SCOPED_NEGATIVE_EVIDENCE"
+    },
+    {
+      "citation_short": "Park et al. (2011)",
+      "title": "Expanding the Genetic Code of Escherichia coli with Phosphoserine",
+      "journal": "Science",
+      "year": 2011,
+      "doi": "10.1126/science.1207203",
+      "is_peer_reviewed_journal": true,
+      "surfaced_by_query": "What is the exact DOI and quantitative finding of Park et al. 2011 Science 333 1151-1154 for wild-type EF-Tu vs EF-Sep (deacylation, CAT IC50, mutations, temperature)?",
+      "negative_evidence_finding": "Wild-type E. coli EF-Tu failed to protect Methanocaldococcus jannaschii [14C]O-phospho-L-seryl-tRNACys (Sep-tRNACys) from spontaneous deacylation in vitro (room temperature, pH 8.2) and failed to support in vivo amber suppression of a CAT(Asp112UAG) reporter in E. coli expressing M. jannaschii tRNASep and Methanococcus maripaludis SepRS (yielding no chloramphenicol resistance above background without an engineered elongation factor). Overcoming rejection required six amino-acid-binding-pocket mutations (H67R, E216N, D217G, F219Y, T229S, N274W, neutralizing the acidic residues E216 and D217) to create EF-Sep, which increased chloramphenicol resistance roughly 10-fold.",
+      "tested_scope": "E. coli wild-type EF-Tu (compared with 6-mutant EF-Sep) in vivo using a CAT(Asp112UAG) reporter with M. jannaschii tRNASep and M. maripaludis SepRS, plus in vitro deacylation protection of [14C]Sep-tRNACys at room temperature, pH 8.2.",
+      "logical_gap_to_universal_target": "Tested O-phospho-L-serine (a phosphate ester) rather than L-homocysteate (a monoanionic sulfonate structurally closer to L-glutamate); the negative outcome is restricted to wild-type E. coli EF-Tu paired with the unoptimized tRNASep and does not exclude variant elongation factors (explicitly covered by NEG-C4b; notably, six pocket substitutions neutralizing E216/D217 abolished the exclusion for Sep) or tighter-binding tRNA bodies; assayed UAG stop-codon suppression rather than GAA/GAG sense-codon splitting, and did not bound transient/sub-threshold incorporation.",
+      "rubric_label": "SCOPED_NEGATIVE_EVIDENCE"
+    },
+    {
+      "citation_short": "Roy et al. (2007)",
+      "title": "Structural elements defining elongation factor Tu mediated suppression of codon ambiguity",
+      "journal": "Nucleic Acids Research",
+      "year": 2007,
+      "doi": "10.1093/nar/gkm211",
+      "is_peer_reviewed_journal": true,
+      "surfaced_by_query": "What is the exact abstract, title, journal, year, DOI, and quantitative Kd of Roy et al. 2007 or Becker and Kern 1998 PNAS or Stanzel et al. 1994 on EF-Tu rejecting Glu-tRNAGln and Asp-tRNAAsn?",
+      "negative_evidence_finding": "Wild-type Thermus thermophilus EF-Tu·GTP strongly discriminated against the misacylated acidic-amino-acid intermediates Asp-tRNAAsn and Glu-tRNAGln at 0 °C, exhibiting minimal estimated Kd values >=10 uM (for Asp-tRNAAsn, 340 nM aa-tRNA with 10 uM EF-Tu reached only ~15% saturation), compared with low-nanomolar binding for cognate Asp-tRNAAsp (~20-30 nM) and Glu-tRNAGlu (~20-50 nM)—a >=200-fold affinity exclusion barrier against negatively charged amino acids loaded onto non-compensating tRNA bodies.",
+      "tested_scope": "In vitro equilibrium binding and protection assays of wild-type Thermus thermophilus EF-Tu·GTP at 0 °C with cognate (Asp-tRNAAsp, Glu-tRNAGlu) and misacylated (Asp-tRNAAsn, Glu-tRNAGln) tRNAs.",
+      "logical_gap_to_universal_target": "Tested canonical L-Asp and L-Glu rather than L-homocysteate or acidic sulfonate amino acids; restricted to a single wild-type EF-Tu ortholog (T. thermophilus) at 0 °C rather than variant elongation factors, physiological temperatures, or broader bacterial diversity; exclusion depends on absence of a compensating high-affinity tRNA body (tRNAAsn/tRNAGln) and is not strictly zero (~15% saturation at 10 uM EF-Tu); does not test ribosomal incorporation or GAA/GAG decoding.",
+      "rubric_label": "INDIRECT_OR_CONSTRAINT_EVIDENCE"
+    },
+    {
+      "citation_short": "Dale et al. (2004)",
+      "title": "The Affinity of Elongation Factor Tu for an Aminoacyl-tRNA Is Modulated by the Esterified Amino Acid",
+      "journal": "Biochemistry",
+      "year": 2004,
+      "doi": "10.1021/bi036290o",
+      "is_peer_reviewed_journal": true,
+      "surfaced_by_query": "\"Dale\" \"Sanderson\" \"Uhlenbeck\" 2004 \"Biochemistry\" \"affinity of elongation factor Tu\" glutamate aspartate DOI",
+      "negative_evidence_finding": "Using a single misacylated yeast tRNAPhe derivative (YFA2) charged with 13 different canonical amino acids and assayed by ribonuclease protection with T. thermophilus EF-Tu·GTP at 0 °C, the authors showed that binding free energy varies across a ~2.5 kcal/mol span solely due to the esterified amino acid side chain. Negatively charged Asp and Glu yielded the weakest intrinsic side-chain contributions (relative delta-delta-G penalties of approximately +1.5 kcal/mol for Asp and +0.5 kcal/mol for Glu relative to Phe), consistent with electrostatic disfavoring in the EF-Tu amino acid-binding pocket (which carries conserved acidic residues corresponding to E. coli Glu216/Asp217, T. thermophilus Glu226/Asp227).",
+      "tested_scope": "Thermus thermophilus EF-Tu·GTP (and amino-acid-binding-pocket mutants) assayed by ribonuclease protection at 0 °C with yeast tRNAPhe derivative YFA2 esterified with 13 canonical L-amino acids.",
+      "logical_gap_to_universal_target": "Only 13 canonical L-amino acids were measured; L-homocysteate and acidic sulfonate amino acids were not assayed. The measured penalty is a modest energetic bias (~2.5 kcal/mol total side-chain span; ~+0.5 kcal/mol for Glu relative to Phe), not a prohibition of binding, and can be offset by tight-binding tRNA bodies or reshaped by EF-Tu pocket mutations (leaving variant elongation factors unexcluded). Does not test ribosomal peptide bond formation or GAA/GAG codon decoding.",
+      "rubric_label": "INDIRECT_OR_CONSTRAINT_EVIDENCE"
+    },
+    {
+      "citation_short": "Asahara & Uhlenbeck (2002)",
+      "title": "The tRNA specificity of Thermus thermophilus EF-Tu",
+      "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+      "year": 2002,
+      "doi": "10.1073/pnas.052028599",
+      "is_peer_reviewed_journal": true,
+      "surfaced_by_query": "In Asahara and Uhlenbeck 2002 PNAS 10.1073/pnas.052028599, what is the exact title, exact temperature (0 C?), number of E. coli tRNAs, and exact delta G values for Val-tRNAGlu, Val-tRNAAsp, Val-tRNAGln, and Val-tRNATyr?",
+      "negative_evidence_finding": "Across 21 E. coli elongator tRNAs misacylated with valine (or phenylalanine via a GAC anticodon) and assayed for binding to T. thermophilus EF-Tu·GTP at 2 °C, binding free energies spanned 3.6 kcal/mol from -11.7 kcal/mol (Val-tRNAGlu, the tightest binder) to -8.1 kcal/mol (Val-tRNATyr, the weakest binder). Because native tRNAGlu already sits at the tightest-binding extreme of natural E. coli elongator tRNA bodies to compensate for Glu's weak amino acid contribution, wild-type EF-Tu has little remaining natural tRNA-body affinity headroom to offset an amino acid bound even more weakly than Glu, while weaker tRNA bodies (e.g., tRNAGln- or tRNATyr-like) suffer up to a 3.6 kcal/mol deficit.",
+      "tested_scope": "Thermus thermophilus EF-Tu·GTP binding to 21 unmodified/misacylated E. coli elongator tRNAs (carrying Val or Phe) in vitro at 2 °C.",
+      "logical_gap_to_universal_target": "Did not test L-homocysteate or any acidic sulfonate amino acid, and does not prove L-homocysteate interacts with EF-Tu more weakly than Glu or Asp. Restricted to 21 canonical E. coli tRNA bodies and one wild-type EF-Tu ortholog at 2 °C; does not exclude divergent natural bacterial tRNAs matching or exceeding E. coli tRNAGlu T-stem affinity, nor variant elongation factors with altered binding-pocket affinity. Does not test ribosomal incorporation or GAA/GAG splitting.",
+      "rubric_label": "INDIRECT_OR_CONSTRAINT_EVIDENCE"
+    },
+    {
+      "citation_short": "Krüger et al. (1998)",
+      "title": "The modification of the wobble base of tRNAGlu modulates the translation rate of glutamic acid codons in vivo",
+      "journal": "Journal of Molecular Biology",
+      "year": 1998,
+      "doi": "10.1006/jmbi.1998.2196",
+      "is_peer_reviewed_journal": true,
+      "surfaced_by_query": "What did Kruger, Pedersen, Hagervall and Sorensen 1998 EMBO J and Rozov et al. 2016 find about tRNAGlu mnm5s2U34 decoding GAA versus GAG in bacteria? Give exact DOIs and numbers.",
+      "negative_evidence_finding": "In vivo measurements in E. coli showed that the native single glutamate isoacceptor tRNAGlu(UUC) carrying mnm5s2U34 reads both GAA (18 codons/s) and GAG (7.7 codons/s) rather than cleanly segregating them. Even upon loss of either wobble-base substituent, cross-reading of both codons remained non-zero: mnm5U34 (lacking s2) decoded GAA at 4.5 codons/s and GAG at 6.2 codons/s, while s2U34 (lacking mnm5) decoded GAA at 47 codons/s and GAG at 1.9 codons/s.",
+      "tested_scope": "In vivo E. coli translation rates of GAA and GAG codons decoded by native tRNAGlu(UUC) across wild-type (mnm5s2U34) and wobble-modification-deficient (mnm5U34 and s2U34) strains.",
+      "logical_gap_to_universal_target": "Measured only native E. coli tRNAGlu(UUC) charged with canonical glutamate. Does not exclude bacterial lineages that encode a separate GAG-specific tRNAGlu(CUC) isoacceptor paired with an orthogonal or differently modified GAA-decoding tRNA (or competitive suppression of residual GAG wobble reading). Indeed, the s2U34 state exhibited a ~25-fold rate bias toward GAA over GAG (47 vs. 1.9 codons/s), showing incomplete coupling rather than absolute inability to differentiate the two codons, and the study did not test L-homocysteate, EF-Tu, or transient/partial decoding.",
+      "rubric_label": "INDIRECT_OR_CONSTRAINT_EVIDENCE"
+    }
+  ],
+  "excluded_preprints": [
+    {
+      "title": "Scaling agentic discovery reveals anomalous biological phenomena",
+      "doi_or_id": "10.64898/2026.12.17.774882",
+      "reason": "un-peer-reviewed preprint"
+    }
+  ],
+  "dropped_leads_for_recheck": [
+    {
+      "lead": "Ribosomal kinetic safety gate and intrinsic ribosome destabilization (IRD) for anionic substrates: Mittelstaet, Konevega & Rodnina (2013, JACS, DOI 10.1021/ja407511q) and Chadani et al. (2017, Molecular Cell, DOI 10.1016/j.molcel.2017.10.020), plus pre-steady-state peptidyl transfer kinetics for L-homocysteate/L-cysteate.",
+      "reason_dropped": "Mittelstaet et al. (2013) demonstrated a ~43-48-fold EF-Tu Kd loss (0.43 uM vs. 0.009 uM) and a ribosomal proofreading safety gate for a bulky fluorescent lysine analog (BOP-Lys), not an acidic sulfonate (with kpep reduced only ~1.4-fold, 1.7 vs. 2.4 s^-1); Chadani et al. (2017) demonstrated >50% premature termination/ribosome destabilization only for poly-acidic Asp/Glu stretches rather than single-site isolated incorporation.",
+      "suggested_followup_query": "\"peptidyl transferase\" OR \"kpep\" (\"cysteic acid\" OR \"homocysteic acid\" OR \"sulfonate\" OR \"phosphoserine\") \"70S ribosome\" \"Escherichia coli\" pre-steady-state"
+    },
+    {
+      "lead": "Comparative bacterial genomics of tRNAGlu(CUC) absence and C5-modified wobble uridine U·G pairing: Grosjean, de Crécy-Lagard & Marck (2010, FEBS Letters, DOI 10.1016/j.febslet.2009.11.052), Kurata et al. (2008, JBC, DOI 10.1074/jbc.M800233200), and Rozov et al. (2016, Nature Communications, DOI 10.1038/ncomms10457).",
+      "reason_dropped": "Although Grosjean et al. (2010) report that a large majority (~70-80%+) of surveyed bacterial genomes lack tRNAGlu(CUC) and rely solely on tRNAGlu(UUC), exact per-clade table counts were not retrieved directly, and higher-GC bacterial lineages can retain tRNAGlu(CUC); Kurata et al. (2008) and Rozov et al. (2016) establish U·G wobble stabilization by mnm5s2U34 but do not test exclusion of split GAA/GAG decoding when tRNAGlu(CUC) is present.",
+      "suggested_followup_query": "\"Grosjean\" \"2010\" \"tRNAGlu\" \"CUC\" \"UUC\" \"Bacteria\" exact percentage \"Table\" OR \"gtRNAdb\" \"tRNA-Glu-CTC\" absence"
+    },
+    {
+      "lead": "Unindexed print-era microbiological screens and supplementary data tables for L-homocysteate (2-amino-4-sulfobutanoate) and L-cysteate (3-sulfoalanine), alongside Hartman et al. (2007, PLoS ONE 2:e972) and Katoh & Suga (2023, Phil. Trans. R. Soc. B, DOI 10.1098/rstb.2022.0038).",
+      "reason_dropped": "PubMed and PMC searches returned zero peer-reviewed assays directly testing L-homocysteate with EF-Tu, flexizyme, FIT/PURE, or bacterial ribosomes. Hartman et al. (2007) did not include homocysteic or cysteic acid (testing instead L-quisqualate and ibotenate, with ibotenate failing). Katoh & Suga (2023) linked severe WT EF-Tu Glu216/Asp217 repulsion to poor incorporation of D-Asp, D-Glu, MeAsp, and MeGlu, but did not test sulfonates and showed rescue by EF-Sep + tRNAPro1E2. Pre-1990 amino acid analog reviews or unindexed supplementary tables from FIT/PURE libraries may still hold null results for L-homocysteate.",
+      "suggested_followup_query": "\"homocysteic acid\" OR \"homocysteate\" OR \"2-amino-4-sulfobutyric\" \"protein synthesis\" \"analog\" \"Richmond\" OR \"Ravel\" OR \"Fowden\" OR \"Shive\" OR \"Hortin\""
+    },
+    {
+      "lead": "Unannotated ('?') GAA codon calls in Codetta/post-2021 genomic screens and cross-bacterial conservation of the EF-Tu Glu216/Asp217 acidic pocket (and divergent natural EF-Tu paralogs / EF-Sel-like factors; cf. Haruna et al. 2014, NAR, DOI 10.1093/nar/gku691).",
+      "reason_dropped": "Shulgina & Eddy (2021) did not resolve non-canonical amino acid reassignments, and their supplementary unannotated-codon tables (plus post-2021 expansions) were not individually audited; Haruna et al. (2014) studied selenocysteine rather than sulfonates, and no systematic peer-reviewed survey was found verifying whether all natural bacterial EF-Tu orthologs and variant paralogs conserve electrostatic exclusion against L-homocysteate at E216/D217.",
+      "suggested_followup_query": "\"Codetta\" \"Shulgina\" \"unannotated\" \"GAA\" OR \"EF-Tu\" \"Glu216\" \"Asp217\" conservation bacteria \"paralog\" \"sulfonate\""
+    }
+  ],
+  "summary_verdict": "NO_DIRECT_PROVENANCE_FOUND",
+  "strongest_negative_evidence_gap": "No peer-reviewed paper establishes NEG-C4b universally. Targeted PubMed and PMC searches yielded zero peer-reviewed biochemical assays directly testing L-homocysteate with bacterial EF-Tu (or a variant elongation factor) and a bacterial ribosome at GAA codons while decoding GAG as glutamate. The strongest scoped negative evidence comes from (i) Shulgina & Eddy (2021), finding zero GAA or GAG reassignments across >250,000 bacterial and archaeal GenBank genomes (all five bacterial sense-codon reassignments involved AGG, CGA, or CGG), and (ii) wild-type E. coli EF-Tu/ribosome failures with other negatively charged non-canonical amino acids—D-Asp/D-Glu (Fujino et al., 2013), Me-Asp/Me-Glu (Kawakami et al., 2008), and O-phospho-L-serine (Park et al., 2011)—reinforced by thermodynamic constraints showing that wild-type bacterial EF-Tu disfavors acidic side chains via its acidic pocket (E. coli Glu216/Asp217; T. thermophilus Glu226/Asp227; Dale et al., 2004), excludes uncompensated Asp-tRNAAsn and Glu-tRNAGln by >=200-fold (Kd >=10 uM vs. 20-50 nM cognate; Roy et al., 2007), and already uses its tightest natural E. coli tRNA body (-11.7 kcal/mol for tRNAGlu; Asahara & Uhlenbeck, 2002), while E. coli's single tRNAGlu(UUC) reads both GAA and GAG at non-zero rates across WT and s2/mnm5-deficient states (Krüger et al., 1998). Four exact logical gaps remain: (1) substrate gap (none tested L-homocysteate or acidic L-sulfonate amino acids, which are monoanionic and L-configured rather than D-, N-methyl-, or phosphoester analogs); (2) factor-variant gap (all biochemical exclusions apply only to wild-type E. coli/T. thermophilus EF-Tu, not variant elongation factors, and pocket substitutions at E216/D217 remove the WT penalty for other anionic substrates); (3) tRNA/decoding gap (coupled GAA/GAG reading by E. coli tRNAGlu(UUC) does not exclude bacteria carrying a GAG-specific tRNAGlu(CUC) plus a distinct GAA-decoding tRNA, and s2U34 still shows a ~25-fold GAA/GAG rate bias); and (4) detection/coverage gap (Codetta cannot infer non-canonical amino acids or transient/low-level incorporation, and MS/reporter assays do not exclude trace/transient events or unsampled/post-2021 bacterial lineages)."
+}

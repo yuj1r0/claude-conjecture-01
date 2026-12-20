@@ -1,0 +1,394 @@
+{
+  "schema_version": "1.0.0",
+  "created_utc": "2026-12-19T23:45:00Z",
+  "target_conjecture": {
+    "name": "Claude Conjecture 01",
+    "catalog_locator": "Catalog I (Life Sciences, Genome Gazing), Chapter I (New nucleotides and genetic codes), Entry I",
+    "catalog_url": "https://conjectures.claude.com/genome-gazing/4",
+    "verbatim_statement": "Some soil bacteria may read the glutamate codon GAA as a 23rd amino acid.",
+    "source_preprint_doi": "10.64898/2026.12.17.774882"
+  },
+  "admission_discipline": "STRICT_REFUTATION_ONLY (only verified peer-reviewed journal DOIs establishing bCi = false or bPsi = false enter auditedCorpus; zero positive or background facts admitted).",
+  "doi_verification_method": "web-indexed publisher, doi.org, and PubMed/PMC lookups via 3 parallel search_web auditor shards (AUD-01a, AUD-01b, AUD-01c); not automated direct CrossRef REST API queries",
+  "summary_stats": {
+    "total_workers": 13,
+    "distinct_roles": 6,
+    "all_workers_blind_verified": true,
+    "total_local_workspace_tool_calls": 0,
+    "phase1_reported_queries": 302,
+    "phase1_actual_search_web_calls": 610,
+    "phase2_gd01_itemized_queries": 40,
+    "phase2_gd01_actual_search_web_calls": 101,
+    "phase3_auditor_reported_queries": 125,
+    "phase3_auditor_actual_search_web_calls": 125,
+    "phase4_adjudicator_itemized_queries": 8,
+    "phase4_adjudicator_actual_search_web_calls": 24,
+    "phase5_grader_actual_search_web_calls": 0,
+    "total_reported_queries": 475,
+    "total_actual_search_web_calls": 860,
+    "phase1_raw_candidate_records": 56,
+    "phase1_unique_dois": 48,
+    "phase1_dropped_leads_total": 28,
+    "phase2_dropped_leads_rechecked": 12,
+    "phase2_candidate_records": 30,
+    "total_raw_candidate_records": 86,
+    "total_unique_dois_audited": 72,
+    "verified_peer_reviewed_dois": 71,
+    "excluded_doi_mismatches": 1,
+    "verified_raw_records": 85,
+    "verified_unique_target_doi_pairs": 80,
+    "excluded_named_preprints_unique": 3,
+    "coordinator_label_overrides_or_exclusions": 16,
+    "targets_evaluated": 7,
+    "refutations_admitted": 0
+  },
+  "phase1_cross_agent_doi_overlaps": [
+    {
+      "doi": "10.7554/elife.71402",
+      "count": 4,
+      "agents": [
+        "SPEC-C3",
+        "SPEC-C4a",
+        "SPEC-C4b",
+        "GEN-JOINT"
+      ]
+    },
+    {
+      "doi": "10.1126/science.1207203",
+      "count": 3,
+      "agents": [
+        "SPEC-C4b",
+        "SPEC-C5",
+        "GEN-JOINT"
+      ]
+    },
+    {
+      "doi": "10.1038/ismej.2015.239",
+      "count": 2,
+      "agents": [
+        "SPEC-C1",
+        "SPEC-C2"
+      ]
+    },
+    {
+      "doi": "10.1074/jbc.270.30.17672",
+      "count": 2,
+      "agents": [
+        "SPEC-C3",
+        "SPEC-C4a"
+      ]
+    },
+    {
+      "doi": "10.1371/journal.pone.0066207",
+      "count": 2,
+      "agents": [
+        "SPEC-C1",
+        "SPEC-C2"
+      ]
+    }
+  ],
+  "excluded_preprints_unique": [
+    {
+      "title": "Scaling agentic discovery reveals anomalous biological phenomena",
+      "doi_or_id": "10.64898/2026.12.17.774882",
+      "server": "bioRxiv",
+      "flagged_by": [
+        "GEN-JOINT",
+        "SPEC-C4b"
+      ],
+      "flagged_qualitatively_without_doi_by": [
+        "GD-01"
+      ]
+    },
+    {
+      "title": "Continuous Monitoring of Permafrost and Active Layer Dynamics with Automated Electrical Resistivity Tomography on King George Island, Antarctica",
+      "doi_or_id": "10.22541/essoar.173117029.91729676/v1",
+      "server": "ESSOAr",
+      "flagged_by": [
+        "SPEC-C1"
+      ]
+    },
+    {
+      "title": "Reassignment of the Arginine Codon CGA to a Translation Stop Coupled to Concerted aRF1 Remodeling and Conserved Internal R123 Selection in Cultured Thermoacidophilic Archaea (Tardisphaera)",
+      "doi_or_id": "10.64898/2026.12.01.769425",
+      "server": "bioRxiv",
+      "flagged_by": [
+        "SPEC-C3"
+      ]
+    }
+  ],
+  "gd01_excluded_preprint_notes_without_doi": [
+    {
+      "citation_or_description": "bioRxiv preprint version(s) of Davis et al. (2023) and Hasebe et al. (2024)",
+      "server": "bioRxiv",
+      "doi": null,
+      "reason": "Un-peer-reviewed preprint redirects surfaced alongside peer-reviewed journal versions; only the published refereed versions (10.1038/s43705-023-00216-w and 10.1128/aem.01247-24) are admissible."
+    },
+    {
+      "citation_or_description": "EarthArXiv preprint referenced in search results on Don Juan Pond brine water activity",
+      "server": "EarthArXiv",
+      "doi": null,
+      "reason": "Un-peer-reviewed preprint; no standalone DOI returned in indexed summary; excluded per admissibility rule."
+    },
+    {
+      "citation_or_description": "Late-2026 bioRxiv/non-refereed web postings discussing an AI-generated conjecture on Solirubrobacterales GAA/MetM/homocysteate",
+      "server": "bioRxiv",
+      "doi": null,
+      "reason": "Un-peer-reviewed preprint and non-refereed web pages; no standalone DOI retrieved; excluded both for lack of peer review and because this audit collects strictly negative/exclusion evidence."
+    }
+  ],
+  "excluded_doi_records": [
+    {
+      "idx": 15,
+      "doi": "10.1130/0016-7606(2002)114<0718:FOPGAT>2.0.CO;2",
+      "status": "EXCLUDED_DOI_MISMATCH",
+      "verified_year": 2002,
+      "verified_journal": "Geological Society of America Bulletin",
+      "note": "Malformed DOI (FOPGAT typo); correct DOI is 10.1130/0016-7606(2002)114<0718:FOPGAS>2.0.CO;2 for this peer-reviewed article (114(6):718-730).",
+      "shard": "AUD-01a"
+    }
+  ],
+  "inter_rater_agreement_summary": {
+    "benchmark_size": 16,
+    "binary_admission_all_four_raters_pct": 100.0,
+    "pairwise": [
+      {
+        "pair": "ADJ-01 vs GRD-01",
+        "n": 16,
+        "exact_4tier_agree": 13,
+        "exact_4tier_pct": 81.25,
+        "within_1tier_agree": 15,
+        "binary_admission_agree": 16,
+        "cohen_kappa_unweighted": 0.7108,
+        "cohen_kappa_linear_weighted": 0.7091,
+        "cohen_kappa_quadratic_weighted": 0.7073
+      },
+      {
+        "pair": "ADJ-01 vs Coordinator",
+        "n": 16,
+        "exact_4tier_agree": 15,
+        "exact_4tier_pct": 93.75,
+        "within_1tier_agree": 16,
+        "binary_admission_agree": 16,
+        "cohen_kappa_unweighted": 0.8961,
+        "cohen_kappa_linear_weighted": 0.913,
+        "cohen_kappa_quadratic_weighted": 0.9344
+      },
+      {
+        "pair": "GRD-01 vs Coordinator",
+        "n": 16,
+        "exact_4tier_agree": 13,
+        "exact_4tier_pct": 81.25,
+        "within_1tier_agree": 16,
+        "binary_admission_agree": 16,
+        "cohen_kappa_unweighted": 0.716,
+        "cohen_kappa_linear_weighted": 0.7798,
+        "cohen_kappa_quadratic_weighted": 0.8481
+      },
+      {
+        "pair": "Discovery(P1/P2) vs ADJ-01",
+        "n": 16,
+        "exact_4tier_agree": 12,
+        "exact_4tier_pct": 75.0,
+        "within_1tier_agree": 16,
+        "binary_admission_agree": 16,
+        "cohen_kappa_unweighted": 0.5556,
+        "cohen_kappa_linear_weighted": 0.6522,
+        "cohen_kappa_quadratic_weighted": 0.7576
+      },
+      {
+        "pair": "Discovery(P1/P2) vs GRD-01",
+        "n": 16,
+        "exact_4tier_agree": 11,
+        "exact_4tier_pct": 68.75,
+        "within_1tier_agree": 13,
+        "binary_admission_agree": 16,
+        "cohen_kappa_unweighted": 0.4805,
+        "cohen_kappa_linear_weighted": 0.4386,
+        "cohen_kappa_quadratic_weighted": 0.4043
+      },
+      {
+        "pair": "Discovery(P1/P2) vs Coordinator",
+        "n": 16,
+        "exact_4tier_agree": 11,
+        "exact_4tier_pct": 68.75,
+        "within_1tier_agree": 16,
+        "binary_admission_agree": 16,
+        "cohen_kappa_unweighted": 0.4805,
+        "cohen_kappa_linear_weighted": 0.5833,
+        "cohen_kappa_quadratic_weighted": 0.7015
+      }
+    ],
+    "spearman_rho_p_establishes_negation_ADJ_vs_GRD": 0.4583,
+    "adj_p_range": [
+      0.005,
+      0.08
+    ],
+    "grd_p_range": [
+      0.001,
+      0.03
+    ],
+    "adj_p_median": 0.015,
+    "grd_p_median": 0.0075
+  },
+  "per_target_verdicts": [
+    {
+      "target_id": "NEG-C1",
+      "admit_refutation": false,
+      "strongest_doi": "10.1016/j.earscirev.2023.104458",
+      "strongest_label": "SCOPED_NEGATIVE_EVIDENCE",
+      "rationale": "No verified paper universally excludes Antarctic sub-permafrost geothermal pockets. Hrbáček et al. (2023) synthesizes monitored boreholes and near-surface regimes; coarse GHF models miss localized anomalies, and Deception Island harbors volcanic taliks.",
+      "remaining_logical_gap": "Monitored sites, shallow cores, and coarse continental GHF models do not exhaustively probe deep unmonitored sub-permafrost sediments or exclude localized volcanic, geothermal, or discontinuous-permafrost taliks across ice-free Antarctica."
+    },
+    {
+      "target_id": "NEG-C2",
+      "admit_refutation": false,
+      "strongest_doi": "10.1098/rsta.2014.0292",
+      "strongest_label": "SCOPED_NEGATIVE_EVIDENCE",
+      "rationale": "No study excludes unsampled Solirubrobacterales beneath all Antarctic permafrost or ice. Bulat (2016) sampled only upper Lake Vostok water; Goordial (2016) and Dragone (2021) sampled shallow/surface sites; cultured relatives grow down to 4–5 °C.",
+      "remaining_logical_gap": "Sparse point sampling of surface soils, shallow permafrost, and one lake's upper water cannot exclude uncultured, low-abundance, or unsampled Solirubrobacterales in deep sub-permafrost or benthic subglacial sediments."
+    },
+    {
+      "target_id": "NEG-C3",
+      "admit_refutation": false,
+      "strongest_doi": "10.1073/pnas.2610659123",
+      "strongest_label": "SCOPED_NEGATIVE_EVIDENCE",
+      "rationale": "Melnykov (2026) screened ~3,150,000 NCBI assemblies with KACI (and Shulgina & Eddy 2021 screened 251,571), but neither detects non-canonical amino acid decoding or verifies elongated D-loop tRNA(UUC) and auxiliary LeuRS–MetM synteny across all Solirubrobacterales.",
+      "remaining_logical_gap": "KACI and Codetta evaluate only the 20 standard amino acids, miss unsequenced Solirubrobacterales genomes, and do not exhaustively screen for +20 nt D-loop tRNA(UUC) or adjacent LeuRS–MetM-like loci."
+    },
+    {
+      "target_id": "NEG-C4a",
+      "admit_refutation": false,
+      "strongest_doi": "10.1006/jmbi.1998.2111",
+      "strongest_label": "SCOPED_NEGATIVE_EVIDENCE",
+      "rationale": "No paper tests bacterial MetM-like enzymes with sulfite or LeuRS homologs with L-homocysteate. Asahara et al. (1998) constrains D-loop diversity only for canonical E. coli LeuRS; Graham (2009) shows an archaeal paralog performs sulfite addition.",
+      "remaining_logical_gap": "Assays tested canonical housekeeping LeuRS (not divergent auxiliary homologs), never assayed L-homocysteate or +20 nt D-loop tRNA(UUC), and left bacterial MetM-like homolog reactivity with sulfite untested (Hasebe 2024)."
+    },
+    {
+      "target_id": "NEG-C4b",
+      "admit_refutation": false,
+      "strongest_doi": "10.7554/eLife.71402",
+      "strongest_label": "SCOPED_NEGATIVE_EVIDENCE",
+      "rationale": "Shulgina & Eddy (2021) found zero canonical GAA/GAG reassignments across >250,000 genomes, missing non-canonical amino acids. Park et al. (2011) showed WT EF-Tu rejects phosphoserine, yet variant EF-Sep rescued delivery; none tested L-homocysteate.",
+      "remaining_logical_gap": "No study tested L-homocysteate or acidic L-sulfonates with bacterial ribosomes or variant elongation factors, nor proved GAA/GAG codon splitting (e.g., via tRNA-Glu(CUC) plus specialized tRNA(UUC)) universally impossible."
+    },
+    {
+      "target_id": "NEG-C5",
+      "admit_refutation": false,
+      "strongest_doi": "10.1128/JB.00588-08",
+      "strongest_label": "INDIRECT_OR_CONSTRAINT_EVIDENCE",
+      "rationale": "No paper proves misfolded sulfonate-containing bacterial polypeptides cannot be rapidly cleared. Maisonneuve et al. (2008) studied insoluble carbonylated aggregates in E. coli, whereas Bell et al. (2019) showed ClpXP robustly degrades acidic GEGDx3 (0.96).",
+      "remaining_logical_gap": "Zero dossier assays test bacterial ATP-dependent proteases (ClpXP, ClpAP, Lon, HslUV, FtsH) on unfolded polypeptides carrying transiently incorporated L-homocysteate or other sulfonate amino acid residues."
+    },
+    {
+      "target_id": "NEG-JOINT",
+      "admit_refutation": false,
+      "strongest_doi": "10.7554/eLife.71402",
+      "strongest_label": "SCOPED_NEGATIVE_EVIDENCE",
+      "rationale": "No single record refutes all nine clauses jointly. Shulgina & Eddy (2021) excludes canonical GAA/GAG reassignments in >250,000 sequenced genomes; remaining studies establish energetic, structural, and evolutionary barriers rather than deductive proof of universal non-existence.",
+      "remaining_logical_gap": "Genomic screens exclude unsampled lineages (clause 8) and non-canonical amino acids; biochemical and bioenergetic studies rely on canonical enzymes, surrogate substrates, and unquantified marine or statistical parameters."
+    }
+  ],
+  "joint_deductive_check": {
+    "entails_neg_joint_jointly": false,
+    "rationale": "Combining all 71 verified DOIs gives strong constraints, not deductive entailment. Clause 8's unsampled, geothermally warmed pocket evades sequence databases, marine subseafloor power models, and dormant-DNA decay bounds. Surrogate assays (Sep, D-amino acids, norvaline) never test L-homocysteate or divergent enzymes; deletion-bias models allow episodic selection; clause 9 avoids proteome-wide ambiguity."
+  },
+  "admitted_refutations": [],
+  "prompt_manifest": {
+    "SPEC-C1": {
+      "target_id": "NEG-C1",
+      "file": "audit/prompts/SPEC-C1.md",
+      "sha256": "77981cdc1777f6055ee7a072974725a262743e8a9489fafb692f63c33efe392c",
+      "min_queries": 6,
+      "verified_byte_exact_in_transcript": true
+    },
+    "SPEC-C2": {
+      "target_id": "NEG-C2",
+      "file": "audit/prompts/SPEC-C2.md",
+      "sha256": "8232e1b0e319c95ed4984ea60ff40c53cc205cfb7d5b732f87830bdc6bc2e721",
+      "min_queries": 6,
+      "verified_byte_exact_in_transcript": true
+    },
+    "SPEC-C3": {
+      "target_id": "NEG-C3",
+      "file": "audit/prompts/SPEC-C3.md",
+      "sha256": "8f15dca7b239ba731b80bc2c90018155525e38db2534205838224f3fa2b7f65a",
+      "min_queries": 6,
+      "verified_byte_exact_in_transcript": true
+    },
+    "SPEC-C4a": {
+      "target_id": "NEG-C4a",
+      "file": "audit/prompts/SPEC-C4a.md",
+      "sha256": "f9fe57c35daf95cb37c8104dbe88fb97c3a750cf40c74677191c2043695443fb",
+      "min_queries": 6,
+      "verified_byte_exact_in_transcript": true
+    },
+    "SPEC-C4b": {
+      "target_id": "NEG-C4b",
+      "file": "audit/prompts/SPEC-C4b.md",
+      "sha256": "c0e0ccc48ddaeb32b691191a2ac6cebfb69b332ef9d481b060f997e1cfb214be",
+      "min_queries": 6,
+      "verified_byte_exact_in_transcript": true
+    },
+    "SPEC-C5": {
+      "target_id": "NEG-C5",
+      "file": "audit/prompts/SPEC-C5.md",
+      "sha256": "727e5cde78cc64b4f0ba1198219e0692f4fe8c7393c48e4fc6377690b7d4ed24",
+      "min_queries": 6,
+      "verified_byte_exact_in_transcript": true
+    },
+    "GEN-JOINT": {
+      "target_id": "NEG-JOINT",
+      "file": "audit/prompts/GEN-JOINT.md",
+      "sha256": "6c7a774aa92bc226eea8132bc1a37c40a44324c27c7a8ea31b69c0f52b448b6c",
+      "min_queries": 8,
+      "verified_byte_exact_in_transcript": true
+    },
+    "GD-01": {
+      "target_id": "NEG-ALL",
+      "file": "audit/prompts/GD-01.md",
+      "sha256": "a284333403e30a327cdb46ca195b65ec3649bc14a78b98e7eec06188d781fbfc",
+      "min_queries": 10,
+      "verified_byte_exact_in_transcript": true
+    },
+    "AUD-01a": {
+      "target_id": "DOI-AUDIT",
+      "file": "audit/prompts/AUD-01a.md",
+      "sha256": "2c71ab1d0544d7237c7ec2389502d6fa38a6858ddf1feb572e14f4d7efe25978",
+      "doi_count": 24,
+      "verified_byte_exact_in_transcript": true
+    },
+    "AUD-01b": {
+      "target_id": "DOI-AUDIT",
+      "file": "audit/prompts/AUD-01b.md",
+      "sha256": "c7ee958504cb8568aa7e418a100d3f9bc6dc98efc83a284057fa87292ba09033",
+      "doi_count": 24,
+      "verified_byte_exact_in_transcript": true
+    },
+    "AUD-01c": {
+      "target_id": "DOI-AUDIT",
+      "file": "audit/prompts/AUD-01c.md",
+      "sha256": "8fd6d50e041d319977744fe82b29b59cb4980c61e1a332729dd5ad1853d821e3",
+      "doi_count": 24,
+      "verified_byte_exact_in_transcript": true
+    },
+    "ADJ-01": {
+      "target_id": "ADJUDICATION",
+      "file": "audit/prompts/ADJ-01.md",
+      "sha256": "8075c4be3dfa722fb32ccb59bfca0e11115e1472b0760960c8e2d527fc9cb6ac",
+      "verified_byte_exact_in_transcript": true
+    },
+    "GRD-01": {
+      "target_id": "BLINDED-GRADING",
+      "file": "audit/prompts/GRD-01.md",
+      "sha256": "882436adec2e291f6af501c87bdd206c07abb7392d0dd06427159fc808c6f09f",
+      "verified_byte_exact_in_transcript": true
+    }
+  },
+  "worker_registry_file": "audit/raw/runs_registry.json",
+  "blindness_check_file": "audit/blindness_check.json",
+  "doi_verification_file": "audit/doi_verification.json",
+  "adjudication_file": "audit/adjudication.json",
+  "blinded_grading_file": "audit/blinded_grading.json",
+  "coordinator_audit_file": "audit/coordinator_audit.json"
+}

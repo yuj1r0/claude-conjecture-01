@@ -1,0 +1,91 @@
+{
+  "SPEC-C1": {
+    "target_id": "NEG-C1",
+    "file": "audit/prompts/SPEC-C1.md",
+    "sha256": "77981cdc1777f6055ee7a072974725a262743e8a9489fafb692f63c33efe392c",
+    "min_queries": 6,
+    "verified_byte_exact_in_transcript": true
+  },
+  "SPEC-C2": {
+    "target_id": "NEG-C2",
+    "file": "audit/prompts/SPEC-C2.md",
+    "sha256": "8232e1b0e319c95ed4984ea60ff40c53cc205cfb7d5b732f87830bdc6bc2e721",
+    "min_queries": 6,
+    "verified_byte_exact_in_transcript": true
+  },
+  "SPEC-C3": {
+    "target_id": "NEG-C3",
+    "file": "audit/prompts/SPEC-C3.md",
+    "sha256": "8f15dca7b239ba731b80bc2c90018155525e38db2534205838224f3fa2b7f65a",
+    "min_queries": 6,
+    "verified_byte_exact_in_transcript": true
+  },
+  "SPEC-C4a": {
+    "target_id": "NEG-C4a",
+    "file": "audit/prompts/SPEC-C4a.md",
+    "sha256": "f9fe57c35daf95cb37c8104dbe88fb97c3a750cf40c74677191c2043695443fb",
+    "min_queries": 6,
+    "verified_byte_exact_in_transcript": true
+  },
+  "SPEC-C4b": {
+    "target_id": "NEG-C4b",
+    "file": "audit/prompts/SPEC-C4b.md",
+    "sha256": "c0e0ccc48ddaeb32b691191a2ac6cebfb69b332ef9d481b060f997e1cfb214be",
+    "min_queries": 6,
+    "verified_byte_exact_in_transcript": true
+  },
+  "SPEC-C5": {
+    "target_id": "NEG-C5",
+    "file": "audit/prompts/SPEC-C5.md",
+    "sha256": "727e5cde78cc64b4f0ba1198219e0692f4fe8c7393c48e4fc6377690b7d4ed24",
+    "min_queries": 6,
+    "verified_byte_exact_in_transcript": true
+  },
+  "GEN-JOINT": {
+    "target_id": "NEG-JOINT",
+    "file": "audit/prompts/GEN-JOINT.md",
+    "sha256": "6c7a774aa92bc226eea8132bc1a37c40a44324c27c7a8ea31b69c0f52b448b6c",
+    "min_queries": 8,
+    "verified_byte_exact_in_transcript": true
+  },
+  "GD-01": {
+    "target_id": "NEG-ALL",
+    "file": "audit/prompts/GD-01.md",
+    "sha256": "a284333403e30a327cdb46ca195b65ec3649bc14a78b98e7eec06188d781fbfc",
+    "min_queries": 10,
+    "verified_byte_exact_in_transcript": true
+  },
+  "AUD-01a": {
+    "target_id": "DOI-AUDIT",
+    "file": "audit/prompts/AUD-01a.md",
+    "sha256": "2c71ab1d0544d7237c7ec2389502d6fa38a6858ddf1feb572e14f4d7efe25978",
+    "doi_count": 24,
+    "verified_byte_exact_in_transcript": true
+  },
+  "AUD-01b": {
+    "target_id": "DOI-AUDIT",
+    "file": "audit/prompts/AUD-01b.md",
+    "sha256": "c7ee958504cb8568aa7e418a100d3f9bc6dc98efc83a284057fa87292ba09033",
+    "doi_count": 24,
+    "verified_byte_exact_in_transcript": true
+  },
+  "AUD-01c": {
+    "target_id": "DOI-AUDIT",
+    "file": "audit/prompts/AUD-01c.md",
+    "sha256": "8fd6d50e041d319977744fe82b29b59cb4980c61e1a332729dd5ad1853d821e3",
+    "doi_count": 24,
+    "verified_byte_exact_in_transcript": true
+  },
+  "ADJ-01": {
+    "target_id": "ADJUDICATION",
+    "file": "audit/prompts/ADJ-01.md",
+    "sha256": "8075c4be3dfa722fb32ccb59bfca0e11115e1472b0760960c8e2d527fc9cb6ac",
+    "verified_byte_exact_in_transcript": true
+  },
+  "GRD-01": {
+    "target_id": "BLINDED-GRADING",
+    "file": "audit/prompts/GRD-01.md",
+    "sha256": "882436adec2e291f6af501c87bdd206c07abb7392d0dd06427159fc808c6f09f",
+    "verified_byte_exact_in_transcript": true
+  }
+}

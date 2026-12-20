@@ -1,0 +1,393 @@
+{
+  "blinding_map": [
+    {
+      "item_id": "ITEM-01",
+      "bench_id": "B01",
+      "target_id": "NEG-C1",
+      "doi": "10.1016/j.earscirev.2023.104458"
+    },
+    {
+      "item_id": "ITEM-02",
+      "bench_id": "B08",
+      "target_id": "NEG-C4a",
+      "doi": "10.15252/embj.201488199"
+    },
+    {
+      "item_id": "ITEM-03",
+      "bench_id": "B14",
+      "target_id": "NEG-JOINT",
+      "doi": "10.7554/eLife.71402"
+    },
+    {
+      "item_id": "ITEM-04",
+      "bench_id": "B04",
+      "target_id": "NEG-C2",
+      "doi": "10.1029/2020JG006052"
+    },
+    {
+      "item_id": "ITEM-05",
+      "bench_id": "B10",
+      "target_id": "NEG-C4b",
+      "doi": "10.1126/science.1207203"
+    },
+    {
+      "item_id": "ITEM-06",
+      "bench_id": "B13",
+      "target_id": "NEG-C5",
+      "doi": "10.1021/acschembio.5b00757"
+    },
+    {
+      "item_id": "ITEM-07",
+      "bench_id": "B05",
+      "target_id": "NEG-C3",
+      "doi": "10.1073/pnas.2610659123"
+    },
+    {
+      "item_id": "ITEM-08",
+      "bench_id": "B16",
+      "target_id": "NEG-JOINT",
+      "doi": "10.1073/pnas.1614083113"
+    },
+    {
+      "item_id": "ITEM-09",
+      "bench_id": "B03",
+      "target_id": "NEG-C2",
+      "doi": "10.1098/rsta.2014.0292"
+    },
+    {
+      "item_id": "ITEM-10",
+      "bench_id": "B11",
+      "target_id": "NEG-C4b",
+      "doi": "10.1021/ja309570x"
+    },
+    {
+      "item_id": "ITEM-11",
+      "bench_id": "B07",
+      "target_id": "NEG-C4a",
+      "doi": "10.1042/BJ20090999"
+    },
+    {
+      "item_id": "ITEM-12",
+      "bench_id": "B02",
+      "target_id": "NEG-C1",
+      "doi": "10.1016/j.gca.2013.06.032"
+    },
+    {
+      "item_id": "ITEM-13",
+      "bench_id": "B15",
+      "target_id": "NEG-JOINT",
+      "doi": "10.1073/pnas.1514974112"
+    },
+    {
+      "item_id": "ITEM-14",
+      "bench_id": "B06",
+      "target_id": "NEG-C3",
+      "doi": "10.7554/eLife.71402"
+    },
+    {
+      "item_id": "ITEM-15",
+      "bench_id": "B09",
+      "target_id": "NEG-C4a",
+      "doi": "10.1128/aem.01247-24"
+    },
+    {
+      "item_id": "ITEM-16",
+      "bench_id": "B12",
+      "target_id": "NEG-C5",
+      "doi": "10.1128/JB.00588-08"
+    }
+  ],
+  "agreement": {
+    "benchmark_size": 16,
+    "binary_admission_all_four_raters_pct": 100.0,
+    "pairwise": [
+      {
+        "pair": "ADJ-01 vs GRD-01",
+        "n": 16,
+        "exact_4tier_agree": 13,
+        "exact_4tier_pct": 81.25,
+        "within_1tier_agree": 15,
+        "binary_admission_agree": 16,
+        "cohen_kappa_unweighted": 0.7108,
+        "cohen_kappa_linear_weighted": 0.7091,
+        "cohen_kappa_quadratic_weighted": 0.7073
+      },
+      {
+        "pair": "ADJ-01 vs Coordinator",
+        "n": 16,
+        "exact_4tier_agree": 15,
+        "exact_4tier_pct": 93.75,
+        "within_1tier_agree": 16,
+        "binary_admission_agree": 16,
+        "cohen_kappa_unweighted": 0.8961,
+        "cohen_kappa_linear_weighted": 0.913,
+        "cohen_kappa_quadratic_weighted": 0.9344
+      },
+      {
+        "pair": "GRD-01 vs Coordinator",
+        "n": 16,
+        "exact_4tier_agree": 13,
+        "exact_4tier_pct": 81.25,
+        "within_1tier_agree": 16,
+        "binary_admission_agree": 16,
+        "cohen_kappa_unweighted": 0.716,
+        "cohen_kappa_linear_weighted": 0.7798,
+        "cohen_kappa_quadratic_weighted": 0.8481
+      },
+      {
+        "pair": "Discovery(P1/P2) vs ADJ-01",
+        "n": 16,
+        "exact_4tier_agree": 12,
+        "exact_4tier_pct": 75.0,
+        "within_1tier_agree": 16,
+        "binary_admission_agree": 16,
+        "cohen_kappa_unweighted": 0.5556,
+        "cohen_kappa_linear_weighted": 0.6522,
+        "cohen_kappa_quadratic_weighted": 0.7576
+      },
+      {
+        "pair": "Discovery(P1/P2) vs GRD-01",
+        "n": 16,
+        "exact_4tier_agree": 11,
+        "exact_4tier_pct": 68.75,
+        "within_1tier_agree": 13,
+        "binary_admission_agree": 16,
+        "cohen_kappa_unweighted": 0.4805,
+        "cohen_kappa_linear_weighted": 0.4386,
+        "cohen_kappa_quadratic_weighted": 0.4043
+      },
+      {
+        "pair": "Discovery(P1/P2) vs Coordinator",
+        "n": 16,
+        "exact_4tier_agree": 11,
+        "exact_4tier_pct": 68.75,
+        "within_1tier_agree": 16,
+        "binary_admission_agree": 16,
+        "cohen_kappa_unweighted": 0.4805,
+        "cohen_kappa_linear_weighted": 0.5833,
+        "cohen_kappa_quadratic_weighted": 0.7015
+      }
+    ],
+    "spearman_rho_p_establishes_negation_ADJ_vs_GRD": 0.4583,
+    "adj_p_range": [
+      0.005,
+      0.08
+    ],
+    "grd_p_range": [
+      0.001,
+      0.03
+    ],
+    "adj_p_median": 0.015,
+    "grd_p_median": 0.0075,
+    "items": [
+      {
+        "bench_id": "B01",
+        "target_id": "NEG-C1",
+        "doi": "10.1016/j.earscirev.2023.104458",
+        "citation_short": "Hrb\u00e1\u010dek et al. (2023)",
+        "discovery_label": "SCOPED_NEGATIVE_EVIDENCE",
+        "adjudicator_label": "SCOPED_NEGATIVE_EVIDENCE",
+        "blinded_grader_label": "SCOPED_NEGATIVE_EVIDENCE",
+        "coordinator_label": "SCOPED_NEGATIVE_EVIDENCE",
+        "adjudicator_p": 0.05,
+        "blinded_grader_p": 0.01,
+        "binary_admission_all_agree": true
+      },
+      {
+        "bench_id": "B02",
+        "target_id": "NEG-C1",
+        "doi": "10.1016/j.gca.2013.06.032",
+        "citation_short": "Lacelle et al. (2013)",
+        "discovery_label": "SCOPED_NEGATIVE_EVIDENCE",
+        "adjudicator_label": "SCOPED_NEGATIVE_EVIDENCE",
+        "blinded_grader_label": "SCOPED_NEGATIVE_EVIDENCE",
+        "coordinator_label": "SCOPED_NEGATIVE_EVIDENCE",
+        "adjudicator_p": 0.02,
+        "blinded_grader_p": 0.005,
+        "binary_admission_all_agree": true
+      },
+      {
+        "bench_id": "B03",
+        "target_id": "NEG-C2",
+        "doi": "10.1098/rsta.2014.0292",
+        "citation_short": "Bulat (2016)",
+        "discovery_label": "SCOPED_NEGATIVE_EVIDENCE",
+        "adjudicator_label": "SCOPED_NEGATIVE_EVIDENCE",
+        "blinded_grader_label": "SCOPED_NEGATIVE_EVIDENCE",
+        "coordinator_label": "SCOPED_NEGATIVE_EVIDENCE",
+        "adjudicator_p": 0.02,
+        "blinded_grader_p": 0.01,
+        "binary_admission_all_agree": true
+      },
+      {
+        "bench_id": "B04",
+        "target_id": "NEG-C2",
+        "doi": "10.1029/2020JG006052",
+        "citation_short": "Dragone et al. (2021)",
+        "discovery_label": "SCOPED_NEGATIVE_EVIDENCE",
+        "adjudicator_label": "SCOPED_NEGATIVE_EVIDENCE",
+        "blinded_grader_label": "INSUFFICIENT",
+        "coordinator_label": "INDIRECT_OR_CONSTRAINT_EVIDENCE",
+        "adjudicator_p": 0.015,
+        "blinded_grader_p": 0.002,
+        "binary_admission_all_agree": true
+      },
+      {
+        "bench_id": "B05",
+        "target_id": "NEG-C3",
+        "doi": "10.1073/pnas.2610659123",
+        "citation_short": "Melnykov (2026)",
+        "discovery_label": "SCOPED_NEGATIVE_EVIDENCE",
+        "adjudicator_label": "SCOPED_NEGATIVE_EVIDENCE",
+        "blinded_grader_label": "SCOPED_NEGATIVE_EVIDENCE",
+        "coordinator_label": "SCOPED_NEGATIVE_EVIDENCE",
+        "adjudicator_p": 0.08,
+        "blinded_grader_p": 0.02,
+        "binary_admission_all_agree": true
+      },
+      {
+        "bench_id": "B06",
+        "target_id": "NEG-C3",
+        "doi": "10.7554/eLife.71402",
+        "citation_short": "Shulgina & Eddy (2021)",
+        "discovery_label": "SCOPED_NEGATIVE_EVIDENCE",
+        "adjudicator_label": "SCOPED_NEGATIVE_EVIDENCE",
+        "blinded_grader_label": "SCOPED_NEGATIVE_EVIDENCE",
+        "coordinator_label": "SCOPED_NEGATIVE_EVIDENCE",
+        "adjudicator_p": 0.05,
+        "blinded_grader_p": 0.01,
+        "binary_admission_all_agree": true
+      },
+      {
+        "bench_id": "B07",
+        "target_id": "NEG-C4a",
+        "doi": "10.1042/BJ20090999",
+        "citation_short": "Graham et al. (2009)",
+        "discovery_label": "SCOPED_NEGATIVE_EVIDENCE",
+        "adjudicator_label": "SCOPED_NEGATIVE_EVIDENCE",
+        "blinded_grader_label": "SCOPED_NEGATIVE_EVIDENCE",
+        "coordinator_label": "SCOPED_NEGATIVE_EVIDENCE",
+        "adjudicator_p": 0.02,
+        "blinded_grader_p": 0.01,
+        "binary_admission_all_agree": true
+      },
+      {
+        "bench_id": "B08",
+        "target_id": "NEG-C4a",
+        "doi": "10.15252/embj.201488199",
+        "citation_short": "Cvetesic et al. (2014)",
+        "discovery_label": "SCOPED_NEGATIVE_EVIDENCE",
+        "adjudicator_label": "INDIRECT_OR_CONSTRAINT_EVIDENCE",
+        "blinded_grader_label": "INDIRECT_OR_CONSTRAINT_EVIDENCE",
+        "coordinator_label": "INDIRECT_OR_CONSTRAINT_EVIDENCE",
+        "adjudicator_p": 0.012,
+        "blinded_grader_p": 0.01,
+        "binary_admission_all_agree": true
+      },
+      {
+        "bench_id": "B09",
+        "target_id": "NEG-C4a",
+        "doi": "10.1128/aem.01247-24",
+        "citation_short": "Hasebe et al. (2024)",
+        "discovery_label": "INSUFFICIENT",
+        "adjudicator_label": "INSUFFICIENT",
+        "blinded_grader_label": "INSUFFICIENT",
+        "coordinator_label": "INSUFFICIENT",
+        "adjudicator_p": 0.005,
+        "blinded_grader_p": 0.001,
+        "binary_admission_all_agree": true
+      },
+      {
+        "bench_id": "B10",
+        "target_id": "NEG-C4b",
+        "doi": "10.1126/science.1207203",
+        "citation_short": "Park et al. (2011)",
+        "discovery_label": "SCOPED_NEGATIVE_EVIDENCE",
+        "adjudicator_label": "INDIRECT_OR_CONSTRAINT_EVIDENCE",
+        "blinded_grader_label": "INDIRECT_OR_CONSTRAINT_EVIDENCE",
+        "coordinator_label": "INDIRECT_OR_CONSTRAINT_EVIDENCE",
+        "adjudicator_p": 0.015,
+        "blinded_grader_p": 0.005,
+        "binary_admission_all_agree": true
+      },
+      {
+        "bench_id": "B11",
+        "target_id": "NEG-C4b",
+        "doi": "10.1021/ja309570x",
+        "citation_short": "Fujino et al. (2013)",
+        "discovery_label": "SCOPED_NEGATIVE_EVIDENCE",
+        "adjudicator_label": "INDIRECT_OR_CONSTRAINT_EVIDENCE",
+        "blinded_grader_label": "INSUFFICIENT",
+        "coordinator_label": "INDIRECT_OR_CONSTRAINT_EVIDENCE",
+        "adjudicator_p": 0.01,
+        "blinded_grader_p": 0.001,
+        "binary_admission_all_agree": true
+      },
+      {
+        "bench_id": "B12",
+        "target_id": "NEG-C5",
+        "doi": "10.1128/JB.00588-08",
+        "citation_short": "Maisonneuve et al. (2008)",
+        "discovery_label": "SCOPED_NEGATIVE_EVIDENCE",
+        "adjudicator_label": "INDIRECT_OR_CONSTRAINT_EVIDENCE",
+        "blinded_grader_label": "INSUFFICIENT",
+        "coordinator_label": "INDIRECT_OR_CONSTRAINT_EVIDENCE",
+        "adjudicator_p": 0.01,
+        "blinded_grader_p": 0.002,
+        "binary_admission_all_agree": true
+      },
+      {
+        "bench_id": "B13",
+        "target_id": "NEG-C5",
+        "doi": "10.1021/acschembio.5b00757",
+        "citation_short": "Gersch et al. (2016)",
+        "discovery_label": "INSUFFICIENT",
+        "adjudicator_label": "INSUFFICIENT",
+        "blinded_grader_label": "INSUFFICIENT",
+        "coordinator_label": "INSUFFICIENT",
+        "adjudicator_p": 0.005,
+        "blinded_grader_p": 0.002,
+        "binary_admission_all_agree": true
+      },
+      {
+        "bench_id": "B14",
+        "target_id": "NEG-JOINT",
+        "doi": "10.7554/eLife.71402",
+        "citation_short": "Shulgina & Eddy (2021)",
+        "discovery_label": "SCOPED_NEGATIVE_EVIDENCE",
+        "adjudicator_label": "SCOPED_NEGATIVE_EVIDENCE",
+        "blinded_grader_label": "SCOPED_NEGATIVE_EVIDENCE",
+        "coordinator_label": "SCOPED_NEGATIVE_EVIDENCE",
+        "adjudicator_p": 0.02,
+        "blinded_grader_p": 0.005,
+        "binary_admission_all_agree": true
+      },
+      {
+        "bench_id": "B15",
+        "target_id": "NEG-JOINT",
+        "doi": "10.1073/pnas.1514974112",
+        "citation_short": "Lynch & Marinov (2015)",
+        "discovery_label": "INDIRECT_OR_CONSTRAINT_EVIDENCE",
+        "adjudicator_label": "INDIRECT_OR_CONSTRAINT_EVIDENCE",
+        "blinded_grader_label": "INDIRECT_OR_CONSTRAINT_EVIDENCE",
+        "coordinator_label": "INDIRECT_OR_CONSTRAINT_EVIDENCE",
+        "adjudicator_p": 0.01,
+        "blinded_grader_p": 0.02,
+        "binary_admission_all_agree": true
+      },
+      {
+        "bench_id": "B16",
+        "target_id": "NEG-JOINT",
+        "doi": "10.1073/pnas.1614083113",
+        "citation_short": "Sela et al. (2016)",
+        "discovery_label": "INDIRECT_OR_CONSTRAINT_EVIDENCE",
+        "adjudicator_label": "INDIRECT_OR_CONSTRAINT_EVIDENCE",
+        "blinded_grader_label": "INDIRECT_OR_CONSTRAINT_EVIDENCE",
+        "coordinator_label": "INDIRECT_OR_CONSTRAINT_EVIDENCE",
+        "adjudicator_p": 0.01,
+        "blinded_grader_p": 0.03,
+        "binary_admission_all_agree": true
+      }
+    ]
+  }
+}

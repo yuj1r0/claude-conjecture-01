@@ -1,0 +1,472 @@
+{
+  "agent_id": "SPEC-C2",
+  "target_id": "NEG-C2",
+  "queries_executed": [
+    {
+      "query": "\"Dragone\" \"Shackleton Glacier\" Antarctica sterile soil microbial life DOI",
+      "rationale": "Locate the primary peer-reviewed Shackleton Glacier sterile-soil survey and DOI.",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "\"University Valley\" Antarctica permafrost \"no detectable\" OR \"undetectable\" OR \"sterile\" microbial Goordial DOI",
+      "rationale": "Locate the University Valley hyper-arid permafrost null-activity study and DOI.",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "\"Solirubrobacterales\" Antarctica subglacial OR permafrost \"absent\" OR \"not detected\" OR \"below detection\"",
+      "rationale": "Search for direct surveys reporting absence or below-detection status of Solirubrobacterales in Antarctic subglacial or permafrost habitats.",
+      "approx_useful_hits": 0
+    },
+    {
+      "query": "\"Thermoleophilia\" OR \"Solirubrobacterales\" \"strictly aerobic\" OR \"obligately aerobic\" growth temperature limit minimum DOI",
+      "rationale": "Identify taxon-specific oxygen and lower-temperature physiological exclusion limits for Thermoleophilia and Solirubrobacterales.",
+      "approx_useful_hits": 2
+    },
+    {
+      "query": "\"Subglacial Lake\" Antarctica \"Whillans\" OR \"Mercer\" OR \"Vostok\" OR \"Blood Falls\" \"Actinobacteria\" absent OR \"not detected\" OR \"Solirubrobacterales\"",
+      "rationale": "Screen Antarctic subglacial lake and outflow studies for absence or contaminant-rejection of Actinomycetota/Solirubrobacterales.",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "\"Solirubrobacterales\" global biogeography environmental limits OR distribution \"absent\" OR \"restricted\" DOI",
+      "rationale": "Check whether global biogeography studies report exclusion or restriction of Solirubrobacterales across polar or subsurface environments.",
+      "approx_useful_hits": 0
+    },
+    {
+      "query": "\"10.1029/2020JG006052\" \"Exploring the Boundaries of Microbial Habitability in Soil\" \"204\" OR \"20%\" OR \"undetectable\" OR \"chlorate\"",
+      "rationale": "Extract sample size, undetectable fraction, and abiotic predictors from Dragone et al. (2021).",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "\"10.1038/ismej.2015.239\" \"Nearing the cold-arid limits of microbial life\" University Valley results biomass activity",
+      "rationale": "Verify biomass, activity, and environmental constraints reported in Goordial et al. (2016).",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "\"Bulat\" 2016 \"Microbiology of the subglacial Lake Vostok\" Philosophical Transactions DOI",
+      "rationale": "Locate the DOI and bibliographic metadata for Bulat's (2016) Lake Vostok borehole-frozen water survey.",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "\"10.1099/ijsem.0.000770\" Foesel 2016 Parviterribacter Solirubrobacterales emended description",
+      "rationale": "Inspect the exact title, scope, and emended description of Solirubrobacterales in Foesel et al. (2016).",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "\"Reddy\" \"Garcia-Pichel\" 2009 \"Solirubrobacterales\" emended aerobic temperature DOI",
+      "rationale": "Locate the founding description of order Solirubrobacterales ord. nov. and its physiological bounds.",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "\"Clarke\" 2013 \"A low temperature limit for life on Earth\" PLOS ONE vitrification DOI",
+      "rationale": "Locate Clarke et al. (2013) establishing the biophysical vitrification temperature limit for active microbial life.",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "\"10.1098/rsta.2014.0292\" Bulat \"Lake Vostok\" phylotypes \"lifeless\" OR \"sterile\" OR \"contaminants\" OR \"cells\"",
+      "rationale": "Verify contaminant-filtering counts and rejected taxa in Bulat (2016).",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "\"10.1038/ismej.2015.239\" \"Goordial\" 2016 \"cells\" \"10^3\" OR \"10^4\" \"respiration\" \"isolates\" \"dry permafrost\" \"ice-cemented\"",
+      "rationale": "Verify quantitative cell abundance, CFU counts, and radiorespiration results in Goordial et al. (2016).",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "\"Bidle\" 2007 \"Beacon Valley\" \"ancient ice\" DNA degradation PNAS million years DOI",
+      "rationale": "Locate Bidle et al. (2007) on DNA degradation limits in ancient Antarctic buried ice.",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "\"Don Juan Pond\" \"water activity\" sterile OR abiotic OR \"no microbial life\" OR \"uninhabitable\" Antarctica DOI",
+      "rationale": "Search for peer-reviewed studies showing sterility, abiotic chemistry, or uninhabitability in hypersaline Don Juan Pond, Antarctica.",
+      "approx_useful_hits": 2
+    },
+    {
+      "query": "\"Horowitz\" 1972 \"Sterile soil from the Antarctic\" Science DOI",
+      "rationale": "Locate classic McMurdo Dry Valleys sterile-soil publications by Horowitz and colleagues.",
+      "approx_useful_hits": 2
+    },
+    {
+      "query": "\"Mikucki\" \"Priscu\" 2007 \"Blood Falls\" \"Actinobacteria\" clone library OR \"Mikucki\" 2009 \"Science\" \"Blood Falls\" DOI",
+      "rationale": "Locate Blood Falls subglacial brine microbiology papers to check whether Actinomycetota were absent.",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "\"Stevenson\" 2015 \"Is there a common water-activity limit for the three domains of life\" ISME DOI",
+      "rationale": "Locate Stevenson et al. (2015) defining the lower water-activity limit across domains of life.",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "\"10.1128/AEM.01396-06\" Mikucki Priscu 2007 clones phylotypes \"Proteobacteria\" \"Actinobacteria\"",
+      "rationale": "Check whether Blood Falls clone libraries excluded Actinobacteria (ignored as candidate because Actinobacteria were detected).",
+      "approx_useful_hits": 0
+    },
+    {
+      "query": "\"Lanoil\" 2009 \"Kamb Ice Stream\" subglacial sediment \"Environmental Microbiology\" DOI phyla clones",
+      "rationale": "Check Kamb Ice Stream subglacial sediment survey for extremely restricted diversity or absence of Solirubrobacterales.",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "\"Gilichinsky\" 2007 \"Microbial populations in Antarctic permafrost\" Astrobiology DOI \"sterile\" OR \"undetectable\" OR \"Beacon Valley\"",
+      "rationale": "Check Gilichinsky et al. (2007) for sterile Antarctic permafrost horizons (ignored as candidate because study demonstrated viable cryopreserved microbes).",
+      "approx_useful_hits": 0
+    },
+    {
+      "query": "\"Willerslev\" 2004 \"Long-term persistence of bacterial DNA\" \"Current Biology\" DOI Antarctica",
+      "rationale": "Locate Willerslev et al. (2004) on upper geological-time limits for bacterial DNA persistence in Antarctic permafrost.",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "\"10.1099/ijs.0.64185-0\" \"Solirubrobacterales\" \"strictly aerobic\" OR \"aerobic\" OR \"mesophilic\" \"emended\"",
+      "rationale": "Check diagnostic phenotypic limits in Reddy & Garcia-Pichel's (2009) proposal of Solirubrobacterales.",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "\"10.1016/j.cub.2003.12.012\" Willerslev 2004 \"Beacon Valley\" OR \"Antarctica\" \"400\" OR \"600\" OR \"amplified\" DNA",
+      "rationale": "Inspect quantitative amplification and age-limit details in Willerslev et al. (2004).",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "\"10.1038/ismej.2014.219\" Stevenson 2015 \"0.605\" OR \"0.611\" OR \"0.632\" OR \"0.585\" bacteria \"water activity\" limit",
+      "rationale": "Extract exact prokaryotic water-activity thresholds from Stevenson et al. (2015).",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "\"10.1126/science.176.4032.242\" Horowitz 1972 \"sterile\" \"10%\" OR \"12%\" OR \"percent\" dry valleys soil",
+      "rationale": "Verify the reported fraction of culture-negative Antarctic Dry Valley soils in Horowitz et al. (1972).",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "\"Don Juan Pond\" \"water activity\" \"0.28\" OR \"0.45\" OR \"0.3\" \"abiotic\" OR \"sterile\" \"Siegel\" OR \"Oren\" OR \"Meyer\" OR \"Peters\" OR \"Hallsworth\"",
+      "rationale": "Check published water-activity bounds and sterility assessments for Don Juan Pond CaCl2 brine.",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "\"Bakermans\" 2014 \"Antarctic\" permafrost \"Mount Feather\" OR \"Table Mountain\" OR \"Beacon Valley\" \"undetectable\" OR \"sterile\" OR \"no DNA\" DOI",
+      "rationale": "Screen Bakermans et al. (2014) Antarctic permafrost survey for undetectable-DNA or sterile horizons.",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "\"Mercer Subglacial Lake\" \"Davis\" 2023 DOI \"Thermoleophilia\" OR \"Solirubrobacterales\" OR \"Actinobacteriota\" OR \"Actinobacteria\"",
+      "rationale": "Locate the Mercer Subglacial Lake sediment community paper (Davis et al., 2023) to check for absence of Solirubrobacterales.",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "\"10.1038/s43705-023-00216-w\" \"Solirubrobacterales\" OR \"Thermoleophilia\" OR \"Actinobacteriota\" OR \"absent\" OR \"not detected\"",
+      "rationale": "Check whether Davis et al. (2023) explicitly reported absence of Solirubrobacterales or Thermoleophilia in Mercer Subglacial Lake sediments.",
+      "approx_useful_hits": 0
+    },
+    {
+      "query": "\"10.1111/j.1462-2920.2008.01831.x\" \"five phylotypes\" OR \"Actinobacteria\" OR \"Proteobacteria\" OR \"Bacteroidetes\" Lanoil",
+      "rationale": "Verify whether the five recovered phylotypes in Lanoil et al. (2009) excluded Actinobacteria.",
+      "approx_useful_hits": 0
+    },
+    {
+      "query": "\"Subglacial Lake Whillans\" sediment \"Solirubrobacterales\" OR \"Thermoleophilia\" OR \"Actinobacteria\" \"Purcell\" OR \"Achberger\" OR \"Christner\"",
+      "rationale": "Check whether Subglacial Lake Whillans surveys reported absence of Solirubrobacterales (ignored contrary datasets).",
+      "approx_useful_hits": 0
+    },
+    {
+      "query": "\"10.1073/pnas.0702196104\" Bidle 2007 \"8 Myr\" OR \"8-Myr\" \"isolates\" \"viable\" \"PCR\" \"1.1\" \"bp\"",
+      "rationale": "Extract exact DNA half-life, fragment length, and viability findings from Bidle et al. (2007).",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "\"Solirubrobacterales\" \"strictly aerobic\" \"anaerobic\" \"non-spore-forming\" \"growth\" \"temperature\" \"NaCl\" \"10.1099/ijsem\"",
+      "rationale": "Survey IJSEM taxonomic descriptions of Solirubrobacterales for oxygen, spore-formation, salinity, and temperature limits.",
+      "approx_useful_hits": 2
+    },
+    {
+      "query": "\"Oren\" 2013 \"Life in magnesium- and calcium-rich hypersaline environments\" \"Don Juan Pond\" \"water activity\" DOI",
+      "rationale": "Check bibliographic status of Oren (2013) on chaotropic CaCl2/MgCl2 limits (confirmed as a book chapter, so excluded from candidates).",
+      "approx_useful_hits": 0
+    },
+    {
+      "query": "\"10.1099/ijsem.0.000770\" \"strictly aerobic\" \"non-spore-forming\" \"Solirubrobacterales\" \"Thermoleophilia\" \"NaCl\"",
+      "rationale": "Verify physiological properties (strict aerobiosis, non-spore-forming status, NaCl tolerance) in Foesel et al. (2016).",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "\"Nouioui\" 2018 \"Genome-Based Taxonomic Classification of the Phylum Actinobacteria\" \"Solirubrobacterales\" OR \"Thermoleophilia\" DOI",
+      "rationale": "Locate Nouioui et al. (2018) genome-based classification and emendation of Actinobacteria/Solirubrobacterales.",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "\"Rummel\" 2014 \"A New Analysis of Mars 'Special Regions'\" Astrobiology DOI \"-28\" OR \"-25\" \"water activity\" \"0.60\"",
+      "rationale": "Locate the MEPAG SR-SAG2 systematic review defining temperature and water-activity lower limits for terrestrial microbial replication.",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "\"Kminek\" \"Bada\" 2006 \"The effect of ionizing radiation on the preservation of amino acids\" OR \"radiation\" permafrost survival limit \"bacillus\" DOI",
+      "rationale": "Locate ionizing-radiation sterilization bounds for dormant subsurface microbes and spores.",
+      "approx_useful_hits": 2
+    },
+    {
+      "query": "\"10.1038/ngeo847\" Samarkin 2010 \"Don Juan Pond\" \"water activity\" \"sterile\" OR \"microbial\" OR \"abiotic\"",
+      "rationale": "Verify Samarkin et al. (2010) on abiotic N2O emission from Don Juan Pond brine.",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "\"Goordial\" 2017 \"University Valley\" metagenome OR \"metagenomics\" permafrost Antarctica DOI",
+      "rationale": "Locate Goordial et al.'s (2017) follow-up functional ecology study of University Valley permafrost.",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "\"10.1029/2020JG006052\" \"Dragone\" \"204\" \"ATP\" \"culture\" \"PCR\" \"microscopy\" \"respiration\" \"detection\"",
+      "rationale": "Verify the exact assay modalities used to define undetectable microbial life in Dragone et al. (2021).",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "\"10.1111/1462-2920.13353\" Goordial 2017 \"University Valley\" \"permafrost\" \"activity\" \"DNA\" \"failed\" OR \"undetectable\" OR \"none\"",
+      "rationale": "Verify undetectable-activity findings in Goordial et al. (2017).",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "\"10.1098/rsta.2014.0292\" Bulat \"47\" \"49\" \"w123-10\" \"Actinobacteria\" \"cells\" \"mL\"",
+      "rationale": "Verify exact quantitative phylotype counts and metadata in Bulat (2016).",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "\"10.1099/ijsem.0.000770\" \"Emended description of the order Solirubrobacterales\" OR \"Emended description of the class Thermoleophilia\"",
+      "rationale": "Check availability of the verbatim emended description text for Solirubrobacterales in Foesel et al. (2016).",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "\"Price\" \"Sowers\" 2004 \"Temperature dependence of metabolic rates for microbial growth, maintenance, and survival\" PNAS DOI",
+      "rationale": "Locate Price & Sowers (2004) to check temperature-dependent survival bounds (not selected as a candidate because it models survival metabolism down to very low temperatures).",
+      "approx_useful_hits": 0
+    },
+    {
+      "query": "\"Solirubrobacterales\" \"anoxic\" OR \"anaerobic\" \"absent\" OR \"inhibited\" OR \"unable\" OR \"cannot grow\" \"oxygen\"",
+      "rationale": "Search for literature confirming inability of Solirubrobacterales to grow under anoxic or anaerobic conditions.",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "\"What is the exact emended description of Solirubrobacterales in Foesel et al. 2016 10.1099/ijsem.0.000770\"",
+      "rationale": "Confirm exact scope of the Solirubrobacterales emendation in Foesel et al. (2016).",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "\"What are the exact quantitative results of Goordial et al. 2016 10.1038/ismej.2015.239 University Valley permafrost samples\"",
+      "rationale": "Verify exact biomass, CFU, moisture, carbon, nitrogen, elevation, and temperature values in Goordial et al. (2016).",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "\"What are the exact authors, year, and quantitative findings of Bulat 2016 10.1098/rsta.2014.0292 Lake Vostok\"",
+      "rationale": "Confirm sole authorship, publication year, and 49/2 phylotype filtering counts in Bulat (2016).",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "\"What is the exact lower water activity limit for bacteria and Don Juan Pond water activity in Stevenson et al. 2015 10.1038/ismej.2014.219\"",
+      "rationale": "Confirm 0.611 a_w extrapolated limit, 0.635 a_w observed multiplication, and Don Juan Pond comparison in Stevenson et al. (2015).",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "\"What did Murray et al. 2012 PNAS Lake Vida brine find about microbial diversity, Actinobacteria, and Solirubrobacterales\"",
+      "rationale": "Check whether Lake Vida cryogenic brine lacked Actinobacteria or Solirubrobacterales (not selected because Actinobacteria were detected and Solirubrobacterales absence was not specifically reported).",
+      "approx_useful_hits": 0
+    },
+    {
+      "query": "\"What did Hallsworth et al. 2007 Environmental Microbiology find about limits of life in MgCl2 brine and chaotropicity\"",
+      "rationale": "Verify Hallsworth et al. (2007) chaotropicity barrier findings for hypersaline divalent-chloride brines.",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "\"10.1029/2020JG006052\" \"Dragone\" 2021 \"volume\" OR \"issue\" OR \"e2020JG006052\" \"10 features\" OR \"41\" OR \"32\" \"detection limit\"",
+      "rationale": "Verify publication year (2021), volume/issue, and site count (10 features) for Dragone et al. (2021).",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "\"10.1371/journal.pone.0066207\" Clarke 2013 \"-20\" \"-18\" \"-15\" \"unicellular\" \"vitrification\" \"reproduction\"",
+      "rationale": "Verify exact unicellular vitrification temperature range in Clarke et al. (2013).",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "\"10.1099/ijsem.0.000770\" Foesel 2016 \"Parviterribacter\" temperature \"°C\" \"NaCl\" \"%\" \"strictly aerobic\" \"anaerobic\"",
+      "rationale": "Verify exact growth temperature ranges (13–43 °C and 17–43 °C) and strict aerobiosis of Parviterribacter species in Foesel et al. (2016).",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "\"10.1098/rsta.2014.0292\" Bulat 2016 \"49\" \"47\" \"Janthinobacterium\" \"w123-10\" \"Actinobacteria\" \"contaminant\"",
+      "rationale": "Double-check Janthinobacterium similarity (~93%) and contaminant phylotype classification in Bulat (2016).",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "\"10.1073/pnas.0702196104\" Bidle 2007 \"210 bp\" \"1.1\" \"Mullins\" \"Beacon Valley\" \"viable\" \"isolates\" \"radiation\"",
+      "rationale": "Verify 1.1 Ma half-life, 210 bp weighted mean size, sample locations, and ionizing-radiation mechanism in Bidle et al. (2007).",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "\"10.1089/ast.2014.1227\" Rummel 2014 \"-18 °C\" OR \"-20 °C\" \"-28 °C\" \"0.60\" \"0.50\" \"cell division\" \"replication\"",
+      "rationale": "Verify exact biological replication limits (-18 °C, 0.60 a_w) vs. operational safety margins in Rummel et al. (2014).",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "\"Nearing the cold-arid limits of microbial life in permafrost of an upper dry valley, Antarctica\" \"Solirubrobacterales\" OR \"Actinobacteria\" OR \"isolates\" OR \"16S\"",
+      "rationale": "Cross-check full citation and sequencing scope of Goordial et al. (2016) to ensure accurate characterization of logical gaps.",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "\"Fossil genes and microbes in the oldest ice on Earth\" Bidle 2007 abstract \"doubling\" OR \"viable\" OR \"isolates\" OR \"five\" OR \"0\"",
+      "rationale": "Verify sample count (five ice samples) and viability/meltwater-growth caveat in Bidle et al. (2007).",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "\"Microbiology of the subglacial Lake Vostok: first results of borehole-frozen lake water analysis\" Bulat 2016 abstract \"49\" \"47\" \"two\"",
+      "rationale": "Confirm exact abstract-level tally of 49 total, 47 contaminant, and 2 passing phylotypes in Bulat (2016).",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "\"Solirubrobacter pauli\" Singleton 2003 \"Applied and Environmental Microbiology\" DOI temperature \"NaCl\" aerobic",
+      "rationale": "Locate the type-species description of Solirubrobacter pauli and confirm its journal, DOI, and mesophilic aerobic limits.",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "\"10.1099/ijs.0.02438-0\" Singleton 2003 exact title \"Solirubrobacter pauli\" \"19\" \"38\"",
+      "rationale": "Verify exact article title for Singleton et al. (2003) as a secondary taxon-specific lead.",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "\"10.1029/2021GL094635\" Schutte 2022 \"Don Juan Pond\" \"Geophysical Research Letters\" \"microbial\" OR \"sterile\" OR \"abiotic\"",
+      "rationale": "Verify journal, findings, and whether Schutte et al. (2022) tested microbial absence in Don Juan Pond sediments/brine.",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "\"Limits of life in MgCl2-containing environments: chaotropicity defines the window\" Hallsworth 2007 DOI",
+      "rationale": "Verify exact DOI and bibliographic metadata for Hallsworth et al. (2007) for dropped-lead citation.",
+      "approx_useful_hits": 1
+    }
+  ],
+  "candidates": [
+    {
+      "citation_short": "Dragone et al. (2021)",
+      "title": "Exploring the Boundaries of Microbial Habitability in Soil",
+      "journal": "Journal of Geophysical Research: Biogeosciences",
+      "year": 2021,
+      "doi": "10.1029/2020JG006052",
+      "is_peer_reviewed_journal": true,
+      "surfaced_by_query": "\"Dragone\" \"Shackleton Glacier\" Antarctica sterile soil microbial life DOI",
+      "negative_evidence_finding": "Across 204 ice-free surface soil samples collected from 10 distinct geographic features along an elevation gradient in the Shackleton Glacier region (Transantarctic Mountains, Antarctica), microbes were undetectable in approximately 20% of tested soils using a polyphasic framework combining cultivation-dependent growth assays, cultivation-independent PCR/marker-gene sequencing (bacteria and fungi), ATP quantification, and metabolic/respiration assays (including CO2 production/glucose amendment tests). Random forest modeling identified elevation and soil chlorate concentration as the strongest predictors of undetectable microbial life, associated with cold, hyper-arid conditions lacking sufficient liquid water.",
+      "tested_scope": "204 ice-free surface soil samples across 10 geographic features in the Shackleton Glacier region, Transantarctic Mountains, Antarctica; assayed via cultivation, PCR/marker-gene sequencing, ATP quantification, and respiration tests.",
+      "logical_gap_to_universal_target": "Samples only 204 ice-free surface soils from one Transantarctic glacier region rather than Antarctic sub-permafrost or subglacial soils or sediments; approximately 80% of sampled soils did contain detectable microbes; non-detection reflects finite analytical detection limits and cannot exclude ultra-low-biomass or dormant cells below threshold, nor does it establish continent-wide absence of unsampled, uncultured Solirubrobacterales in subsurface habitats.",
+      "rubric_label": "SCOPED_NEGATIVE_EVIDENCE"
+    },
+    {
+      "citation_short": "Bulat (2016)",
+      "title": "Microbiology of the subglacial Lake Vostok: first results of borehole-frozen lake water analysis and prospects for searching for lake inhabitants",
+      "journal": "Philosophical Transactions of the Royal Society A",
+      "year": 2016,
+      "doi": "10.1098/rsta.2014.0292",
+      "is_peer_reviewed_journal": true,
+      "surfaced_by_query": "\"Bulat\" 2016 \"Microbiology of the subglacial Lake Vostok\" Philosophical Transactions DOI",
+      "negative_evidence_finding": "Bacterial 16S rRNA gene sequencing of borehole-frozen lake water and drill-bit samples recovered after penetrating ~4 km of ice into subglacial Lake Vostok yielded 49 bacterial phylotypes overall, of which 47 were rejected as human-, soil-, or drilling-fluid-derived contaminants against strict clean-room controls and a 278-phylotype contaminant library (including negative PCR controls, sham DNA extractions, kerosene/Freon drilling fluid, and dust); the rejected contaminant fraction encompassed Proteobacteria (especially Gammaproteobacteria), Actinobacteria (Actinomycetota), Firmicutes, and Bacteroidetes. Only 2 phylotypes passed all contamination criteria—an unclassified bacterial phylotype (w123-10, <86% sequence similarity to known taxa) and a more dubious betaproteobacterial phylotype resembling Janthinobacterium sp. (~93% similarity)—leaving zero confirmed indigenous Solirubrobacterales or Actinomycetota phylotypes in the sampled water.",
+      "tested_scope": "Initial borehole-frozen upper lake water and drill-bit samples from one East Antarctic subglacial lake (Lake Vostok, beneath ~4 km of ice); 16S rRNA gene survey (49 detected phylotypes) filtered against a 278-phylotype contaminant library.",
+      "logical_gap_to_universal_target": "Tests only upper borehole-frozen water from a single subglacial lake, excluding benthic subglacial sediments, basal tills, all other Antarctic subglacial lakes and hydrologic systems, and all Antarctic sub-permafrost soils. Heavy drilling-fluid contamination, ultra-low biomass, and finite 16S PCR/sequencing coverage cannot rule out rare, unsampled, or uncultured Solirubrobacterales micro-lineages below detection or in unsampled horizons; furthermore, the paper retains w123-10 as a candidate native lineage and does not prove Lake Vostok is lifeless.",
+      "rubric_label": "SCOPED_NEGATIVE_EVIDENCE"
+    },
+    {
+      "citation_short": "Goordial et al. (2016)",
+      "title": "Nearing the cold-arid limits of microbial life in permafrost of an upper dry valley, Antarctica",
+      "journal": "The ISME Journal",
+      "year": 2016,
+      "doi": "10.1038/ismej.2015.239",
+      "is_peer_reviewed_journal": true,
+      "surfaced_by_query": "\"University Valley\" Antarctica permafrost \"no detectable\" OR \"undetectable\" OR \"sterile\" microbial Goordial DOI",
+      "negative_evidence_finding": "In hyper-arid, vapor-deposited ice-cemented and dry permafrost from University Valley (~1,650–1,800 m elevation, mean annual temperature ~-23 to -24 °C, zero degree days above freezing, gravimetric moisture typically <1%, total carbon ~0.01–0.05%, total nitrogen undetectable to 0.09%), in situ microbial metabolic activity was undetectable under ambient subzero conditions using ultra-sensitive radiolabeled acetate/bicarbonate radiorespiration assays (no measurable CO2 mineralization). Culturable microbial counts dropped to 0 CFU g^-1 in part of the sampled range (0 to 10^1 CFU g^-1 overall), and total direct cell counts were approximately 10^3 cells g^-1, near analytical detection limits.",
+      "tested_scope": "Dry and ice-cemented permafrost samples from University Valley, upper McMurdo Dry Valleys, Antarctica; evaluated via direct cell counts, cultivation (CFU), radiorespiration assays, microcosms, and 16S rRNA amplicon sequencing.",
+      "logical_gap_to_universal_target": "Establishes undetectable in situ metabolic activity and 0 CFU g^-1 culturability only in subsets of one extreme upper-valley permafrost locality. Direct microscopy still detected ~10^3 cells g^-1 and culturable counts reached up to 10^1 CFU g^-1 in part of the dataset; thus the study does not prove zero bacterial cells, zero dormant/inactive organisms, or absence of uncultured Solirubrobacterales 16S DNA. It also does not sample deeper unfrozen/saline sub-permafrost soils or wet-based subglacial sediments elsewhere in Antarctica.",
+      "rubric_label": "SCOPED_NEGATIVE_EVIDENCE"
+    },
+    {
+      "citation_short": "Bidle et al. (2007)",
+      "title": "Fossil genes and microbes in the oldest ice on Earth",
+      "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+      "year": 2007,
+      "doi": "10.1073/pnas.0702196104",
+      "is_peer_reviewed_journal": true,
+      "surfaced_by_query": "\"Bidle\" 2007 \"Beacon Valley\" \"ancient ice\" DNA degradation PNAS million years DOI",
+      "negative_evidence_finding": "Analysis of five ancient buried glacial ice samples from Mullins Valley (~100 ka) and upper/central Beacon Valley (up to ~8 Ma) in the Transantarctic Mountains demonstrated an exponential decline in average community genomic DNA fragment size with a half-life of approximately 1.1 Ma. In the oldest (~8 Ma) ice (e.g., sample EME-98-03), the weighted mean size of extracted community DNA fell to ~210 bp, accompanied by severe degradation of viability and drastic slowing of metabolic activity and growth relative to younger ice; the authors attributed this genomic fragmentation primarily to cumulative damage from background ionizing radiation (cosmic rays and muons).",
+      "tested_scope": "Five buried glacial ice core samples spanning ~100 ka to ~8 Ma from Mullins and upper/central Beacon Valleys, Transantarctic Mountains, Antarctica; assayed for community DNA fragment size, metabolic activity, and meltwater/enrichment growth.",
+      "logical_gap_to_universal_target": "Establishes a time-dependent radiolytic degradation constraint on community DNA in five ancient buried-ice samples rather than proving zero viable microbes or non-existence of Solirubrobacterales. Even in the oldest ice samples, drastically slowed microbial growth could still occur in nutrient-enriched meltwaters; moreover, deep subglacial sediments beneath kilometer-thick ice experience much greater cosmic-ray shielding, younger or hydrologically connected Antarctic subglacial/sub-permafrost niches are not aged to ~8 Ma, and metabolically active populations can repair DNA damage.",
+      "rubric_label": "INDIRECT_OR_CONSTRAINT_EVIDENCE"
+    },
+    {
+      "citation_short": "Clarke et al. (2013)",
+      "title": "A Low Temperature Limit for Life on Earth",
+      "journal": "PLOS ONE",
+      "year": 2013,
+      "doi": "10.1371/journal.pone.0066207",
+      "is_peer_reviewed_journal": true,
+      "surfaced_by_query": "\"Clarke\" 2013 \"A low temperature limit for life on Earth\" PLOS ONE vitrification DOI",
+      "negative_evidence_finding": "Demonstrates empirically that free-living unicellular microbial cells cooled in the presence of external ice undergo freeze-induced desiccation followed by an intracellular glass transition (vitrification), typically occurring between -10 °C and -26 °C (typically above -20 °C for unicellular microbes). Vitrification raises cytoplasmic viscosity so drastically that intracellular diffusion of metabolites and oxygen effectively ceases, imposing a biophysical lower thermal boundary halting active metabolism in frozen habitats.",
+      "tested_scope": "Experimental and comparative biophysical analysis of freeze-induced desiccation and intracellular vitrification in free-living unicellular microbes (and comparison with multicellular organisms) cooled in the presence of external ice.",
+      "logical_gap_to_universal_target": "Halts active metabolism rather than eliminating cellular existence or viability: the study explicitly notes that vitrification protects cellular integrity, permitting organisms to survive in a suspended state and resume metabolism once warmed and rehydrated. Furthermore, extensive Antarctic wet-based subglacial sediments (near the pressure-melting point) and deeper geothermal-warmed sub-permafrost layers lie warmer than the -10 to -26 °C vitrification range, and no Solirubrobacterales-specific exclusion is established.",
+      "rubric_label": "INDIRECT_OR_CONSTRAINT_EVIDENCE"
+    },
+    {
+      "citation_short": "Stevenson et al. (2015)",
+      "title": "Is there a common water-activity limit for the three domains of life?",
+      "journal": "The ISME Journal",
+      "year": 2015,
+      "doi": "10.1038/ismej.2014.219",
+      "is_peer_reviewed_journal": true,
+      "surfaced_by_query": "\"Stevenson\" 2015 \"Is there a common water-activity limit for the three domains of life\" ISME DOI",
+      "negative_evidence_finding": "Establishes via growth-curve extrapolation a theoretical minimum water-activity limit of 0.611 a_w for extreme, obligately halophilic Archaea and Bacteria, with experimentally observed multiplication down to 0.635 a_w (haloarchaeal strains GN-2 and GN-5), converging near the ~0.605 a_w eukaryotic xerophile benchmark. Notes that Antarctica's CaCl2-dominated Don Juan Pond lies below the water activity required for cellular division and metabolism, rendering such ultra-low-a_w hypersaline brines functionally uninhabitable for active cell division.",
+      "tested_scope": "Experimental growth measurements and curve extrapolations across extreme halophilic Archaea, Bacteria, and comparative xerophilic eukaryotes under low water-activity conditions, with application to extreme hypersaline sites including Don Juan Pond, Antarctica.",
+      "logical_gap_to_universal_target": "Defines a lower water-activity threshold for active cell division and metabolism, not for physical presence, dormancy, or survival of non-dividing cells, and applies only to niches with a_w below ~0.61. Most freshwater Antarctic subglacial lake sediments, wet basal tills, and many sub-permafrost soils or brines maintain water activities far above 0.611 a_w, so this limit does not universally exclude Solirubrobacterales across Antarctica's sub-permafrost or subglacial environments.",
+      "rubric_label": "INDIRECT_OR_CONSTRAINT_EVIDENCE"
+    },
+    {
+      "citation_short": "Rummel et al. (2014)",
+      "title": "A New Analysis of Mars 'Special Regions': Findings of the Second MEPAG Special Regions Science Analysis Group (SR-SAG2)",
+      "journal": "Astrobiology",
+      "year": 2014,
+      "doi": "10.1089/ast.2014.1227",
+      "is_peer_reviewed_journal": true,
+      "surfaced_by_query": "\"Rummel\" 2014 \"A New Analysis of Mars 'Special Regions'\" Astrobiology DOI \"-28\" OR \"-25\" \"water activity\" \"0.60\"",
+      "negative_evidence_finding": "Comprehensive peer-reviewed systematic synthesis (MEPAG SR-SAG2) reviewing environmental thresholds for terrestrial microbial replication. Establishes -18 °C (255 K) as the baseline lower temperature limit reliably documented for cell division/reproduction by Earth microorganisms and 0.60 a_w as the lower biological water-activity limit for replication, while incorporating safety margins to set operational exclusion thresholds at -28 °C and 0.50 a_w below which terrestrial microbial replication is excluded under planetary protection criteria.",
+      "tested_scope": "Systematic literature synthesis across known terrestrial microorganisms (Bacteria, Archaea, and Eukaryotes) evaluating temperature and water-activity limits for cellular replication/cell division, conducted for COSPAR/MEPAG Mars Special Regions policy.",
+      "logical_gap_to_universal_target": "Explicitly distinguishes cellular replication from long-term survival and minimal metabolic persistence; non-replicating or dormant bacteria can still exist below -18 °C (and -28 °C) and below 0.60 a_w (and 0.50 a_w). Moreover, it synthesizes known terrestrial isolates rather than exhaustively sampling Antarctica, and wide expanses of Antarctic subglacial sediments and deep sub-permafrost horizons exceed both -18 °C and 0.60 a_w; it does not directly prove absence of uncultured Solirubrobacterales.",
+      "rubric_label": "INDIRECT_OR_CONSTRAINT_EVIDENCE"
+    },
+    {
+      "citation_short": "Foesel et al. (2016)",
+      "title": "Parviterribacter kavangonensis gen. nov., sp. nov. and Parviterribacter multiflagellatus sp. nov., novel members of Parviterribacteraceae fam. nov. within the order Solirubrobacterales, and emended descriptions of the classes Thermoleophilia and Rubrobacteria and their orders and families",
+      "journal": "International Journal of Systematic and Evolutionary Microbiology",
+      "year": 2016,
+      "doi": "10.1099/ijsem.0.000770",
+      "is_peer_reviewed_journal": true,
+      "surfaced_by_query": "\"10.1099/ijsem.0.000770\" Foesel 2016 Parviterribacter Solirubrobacterales emended description",
+      "negative_evidence_finding": "Formally establishes Parviterribacteraceae fam. nov. within order Solirubrobacterales and emends the descriptions of Solirubrobacterales and class Thermoleophilia. Characterizes the described Solirubrobacterales representatives (Parviterribacter kavangonensis D16/0/H6T and P. multiflagellatus A22/0/F9_1T) as Gram-type-positive, non-spore-forming, strictly aerobic chemoheterotrophs with mesophilic growth ranges of 13–43 °C and 17–43 °C, respectively, requiring no NaCl and preferring low-salinity conditions—demonstrating physiological barriers (strict oxygen dependence, mesophilic lower temperature limits well above 0 °C, lack of spore formation, and low-salinity preference) against active growth in anoxic, subzero, or hypersaline Antarctic subsurface habitats.",
+      "tested_scope": "Two cultured type strains (P. kavangonensis D16/0/H6T and P. multiflagellatus A22/0/F9_1T) isolated from semi-arid Namibian savannah soil, alongside formal taxonomic/phylogenetic emendation of Solirubrobacterales and Thermoleophilia based on known cultured taxa.",
+      "logical_gap_to_universal_target": "Physiological exclusion ranges are directly measured only on two cultured mesophilic type strains from warm savannah soil (plus cultured-taxon emendations as of 2016). Phenotypic limits of cultured isolates do not prove that unsampled, uncultured Solirubrobacterales micro-lineages cannot tolerate cold or persist in dormant/non-growing states, do not exclude existence in oxic or microoxic subglacial/sub-permafrost niches, and do not report any Antarctic sampling.",
+      "rubric_label": "INDIRECT_OR_CONSTRAINT_EVIDENCE"
+    }
+  ],
+  "excluded_preprints": [],
+  "dropped_leads_for_recheck": [
+    {
+      "lead": "Full-text protologue and comparative-genomic audit of physiological limits across all described Solirubrobacterales genera (e.g., Solirubrobacter pauli in Singleton et al. 2003, DOI 10.1099/ijs.0.02438-0 [19–38 °C, strictly aerobic]; Reddy & Garcia-Pichel 2009, DOI 10.1099/ijs.0.64185-0; Nouioui et al. 2018, DOI 10.3389/fmicb.2018.02007).",
+      "reason_dropped": "Verbatim emended-order protologues and complete genus-wide matrices of minimum growth temperature, maximum NaCl tolerance, and absence of anaerobic respiration/fermentation pathways were not fully retrievable from web-search summaries alone; additionally, cultured-strain traits remain indirect evidence regarding uncultured lineages.",
+      "suggested_followup_query": "\"Solirubrobacterales\" \"strictly aerobic\" \"anaerobic growth\" \"10.1099/ijs.0.64185-0\" OR \"10.3389/fmicb.2018.02007\" minimum temperature NaCl"
+    },
+    {
+      "lead": "Supplementary ASV/OTU abundance tables from cleanly sampled Antarctic subglacial sediment surveys, notably Mercer Subglacial Lake (Davis et al. 2023, ISME Communications, DOI 10.1038/s43705-023-00216-w) and Lake Vostok/East Antarctic subglacial follow-ups.",
+      "reason_dropped": "Search snippets for Davis et al. (2023) did not confirm whether Solirubrobacterales or Thermoleophilia had zero reads or were explicitly listed as absent versus present in supplementary taxonomic tables; direct inspection of supplementary files is required before citing scoped zero-read absence.",
+      "suggested_followup_query": "\"Mercer Subglacial Lake\" \"10.1038/s43705-023-00216-w\" \"Solirubrobacterales\" \"Thermoleophilia\" supplementary table ASV"
+    },
+    {
+      "lead": "Dedicated microbiological/DNA-absence surveys and chaotropicity exclusion thresholds in Antarctic CaCl2-dominated sub-permafrost brines such as Don Juan Pond (Hallsworth et al. 2007, DOI 10.1111/j.1462-2920.2006.01212.x; Samarkin et al. 2010, DOI 10.1038/ngeo847; Schutte et al. 2022, DOI 10.1029/2021GL094635; Oren 2013 book chapter DOI 10.1007/978-94-007-6488-0_8 excluded as non-journal).",
+      "reason_dropped": "Samarkin et al. (2010) and Schutte et al. (2022) demonstrated abiotic N2O generation from Don Juan Pond brine and sediments (down to -40 °C) rather than directly proving absence of bacterial cells or Solirubrobacterales DNA, while Hallsworth et al. (2007) investigated non-Antarctic MgCl2 brines.",
+      "suggested_followup_query": "\"Don Juan Pond\" sediment OR brine \"16S\" OR \"metagenome\" \"below detection\" OR \"sterile\" OR \"no DNA\" \"CaCl2\" DOI"
+    },
+    {
+      "lead": "Ancient bacterial DNA persistence and ionizing-radiation sterilization cutoffs plus legacy Dry Valley sterile-soil surveys (Willerslev et al. 2004, Current Biology, DOI 10.1016/j.cub.2003.12.012; Kminek et al. 2003, Radiation Research, DOI 10.1667/0033-7587(2003)159[0788:RDLFTV]2.0.CO;2; Horowitz et al. 1972, Science, DOI 10.1126/science.176.4032.242; Goordial et al. 2017, Environmental Microbiology, DOI 10.1111/1462-2920.13353).",
+      "reason_dropped": "Exact Beacon Valley PCR-amplification age cutoffs in Willerslev et al. (2004) and primary-text sterile-sample counts in Horowitz et al. (1972) need full-text verification beyond secondary/abstract snippets; Goordial et al. (2017) overlaps with the stronger Goordial et al. (2016) dataset at the same University Valley site.",
+      "suggested_followup_query": "\"Willerslev\" \"10.1016/j.cub.2003.12.012\" \"Beacon Valley\" \"400,000\" OR \"600,000\" OR \"8 million\" \"PCR\" bacterial DNA"
+    }
+  ],
+  "summary_verdict": "NO_DIRECT_PROVENANCE_FOUND",
+  "strongest_negative_evidence_gap": "No peer-reviewed journal article was found that directly proves NEG-C2 across all Antarctic sub-permafrost and subglacial soils and sediments. The strongest scoped negative evidence comes from Dragone et al. (2021; ~20% of 204 Shackleton Glacier ice-free surface soils below detection across cultivation, PCR, ATP, and respiration assays), Bulat (2016; 47 of 49 16S rRNA phylotypes in Lake Vostok borehole-frozen upper water—including all Actinomycetota—rejected as contaminants, leaving 0 confirmed indigenous Solirubrobacterales), and Goordial et al. (2016; undetectable in situ radiorespiration and 0–10^1 CFU g^-1 in University Valley hyper-arid permafrost, though ~10^3 cells g^-1 remained detectable). These are supplemented by indirect biophysical, radiolytic, and physiological constraints: cytoplasmic vitrification halting metabolism typically between -10 and -26 °C (Clarke et al., 2013), replication limits of -18 °C and 0.60–0.611 a_w excluding hypersaline CaCl2 brines such as Don Juan Pond (Rummel et al., 2014; Stevenson et al., 2015), ~1.1 Ma radiolytic DNA-fragment half-life in ancient Beacon/Mullins Valley ice (Bidle et al., 2007), and strictly aerobic, non-spore-forming, mesophilic (13–43 °C), low-salinity phenotypes in cultured Solirubrobacterales type strains (Foesel et al., 2016). Four critical technical gaps remain relative to NEG-C2: (1) geographic and compartment mismatch—the null surveys target surface soils, one upper-valley permafrost site, or upper lake water rather than Antarctic sub-permafrost unfrozen horizons and benthic subglacial sediments continent-wide; (2) finite assay detection limits and primer/contamination constraints cannot exclude ultra-low-biomass, unsampled lineages; (3) thermal and water-activity thresholds halt active metabolism or replication without eliminating dormant/vitrified cell existence, and wet-based Antarctic subglacial sediments and deeper geothermal-warmed sub-permafrost layers lie well above those thresholds; and (4) physiological bounds of cultured mesophilic type strains do not establish that uncultured Solirubrobacterales micro-lineages lack psychrotolerance, cold survival, or dormancy capabilities in the Antarctic subsurface."
+}

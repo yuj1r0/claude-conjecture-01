@@ -1,0 +1,133 @@
+{
+  "agent_id": "GRD-01",
+  "ratings": [
+    {
+      "item_id": "ITEM-01",
+      "doi": "10.1016/j.earscirev.2023.104458",
+      "rubric_label": "SCOPED_NEGATIVE_EVIDENCE",
+      "admit_binary": false,
+      "p_establishes_negation": 0.01,
+      "rationale": "Synthesizes sparse, mainly shallow ice-free boreholes; cannot exclude deep sub-permafrost geothermal pockets, and actually reports maritime taliks near 0 C."
+    },
+    {
+      "item_id": "ITEM-02",
+      "doi": "10.15252/embj.201488199",
+      "rubric_label": "INDIRECT_OR_CONSTRAINT_EVIDENCE",
+      "admit_binary": false,
+      "p_establishes_negation": 0.01,
+      "rationale": "Shows kinetic exclusion of Ile and norvaline in canonical E. coli LeuRS; never tested homocysteate, auxiliary LeuRS homologs, tRNA(UUC), or MetM."
+    },
+    {
+      "item_id": "ITEM-03",
+      "doi": "10.7554/eLife.71402",
+      "rubric_label": "SCOPED_NEGATIVE_EVIDENCE",
+      "admit_binary": false,
+      "p_establishes_negation": 0.005,
+      "rationale": "Screens deposited GenBank genomes using 20 standard amino acids and conserved domains; misses unsampled lineages, homocysteate, conserved-site avoidance, and intermittent decoding."
+    },
+    {
+      "item_id": "ITEM-04",
+      "doi": "10.1029/2020JG006052",
+      "rubric_label": "INSUFFICIENT",
+      "admit_binary": false,
+      "p_establishes_negation": 0.002,
+      "rationale": "Sampled only ice-free surface soils, not sub-permafrost or subglacial sediment; ~80% contained microbes without excluding Solirubrobacterales, and only ~20% were undetectable."
+    },
+    {
+      "item_id": "ITEM-05",
+      "doi": "10.1126/science.1207203",
+      "rubric_label": "INDIRECT_OR_CONSTRAINT_EVIDENCE",
+      "admit_binary": false,
+      "p_establishes_negation": 0.005,
+      "rationale": "Shows WT EF-Tu electrostatic barrier against phosphoserine at UAG, not homocysteate at GAA; variant EF-Sep actually overcomes rejection."
+    },
+    {
+      "item_id": "ITEM-06",
+      "doi": "10.1021/acschembio.5b00757",
+      "rubric_label": "INSUFFICIENT",
+      "admit_binary": false,
+      "p_establishes_negation": 0.002,
+      "rationale": "Assays isolated ClpP P1 specificity on peptides, not homocysteate, folding, or Lon/HslUV/FtsH; ClpP still cleaves adjacent hydrophobic P1 sites."
+    },
+    {
+      "item_id": "ITEM-07",
+      "doi": "10.1073/pnas.2610659123",
+      "rubric_label": "SCOPED_NEGATIVE_EVIDENCE",
+      "admit_binary": false,
+      "p_establishes_negation": 0.02,
+      "rationale": "Screens deposited NCBI genomes for standard-AA reassignment only; misses unsequenced Solirubrobacterales, GAA avoidance, elongated tRNA(UUC), and LeuRS/MetM synteny."
+    },
+    {
+      "item_id": "ITEM-08",
+      "doi": "10.1073/pnas.1614083113",
+      "rubric_label": "INDIRECT_OR_CONSTRAINT_EVIDENCE",
+      "admit_binary": false,
+      "p_establishes_negation": 0.03,
+      "rationale": "Evolutionary model demonstrates pervasive mutational deletion bias, not strict impossibility; cannot rule out transient retention, slow replication, drift, or cryptic fitness benefits."
+    },
+    {
+      "item_id": "ITEM-09",
+      "doi": "10.1098/rsta.2014.0292",
+      "rubric_label": "SCOPED_NEGATIVE_EVIDENCE",
+      "admit_binary": false,
+      "p_establishes_negation": 0.01,
+      "rationale": "Finds zero confirmed indigenous Solirubrobacterales only in one lake's upper frozen water via 16S survey; misses sediment, sub-permafrost soil, and other sites."
+    },
+    {
+      "item_id": "ITEM-10",
+      "doi": "10.1021/ja309570x",
+      "rubric_label": "INSUFFICIENT",
+      "admit_binary": false,
+      "p_establishes_negation": 0.001,
+      "rationale": "Tested D-amino acids (wrong chirality; D-Asp, D-Glu) with WT E. coli machinery; never tested L-homocysteate, sulfonates, variant EFs, or GAA."
+    },
+    {
+      "item_id": "ITEM-11",
+      "doi": "10.1042/BJ20090999",
+      "rubric_label": "SCOPED_NEGATIVE_EVIDENCE",
+      "admit_binary": false,
+      "p_establishes_negation": 0.01,
+      "rationale": "Directly shows null homocysteate formation in vitro only for one archaeal paralog (MA3297); omits bacterial MetM homologs and LeuRS/tRNA(UUC)."
+    },
+    {
+      "item_id": "ITEM-12",
+      "doi": "10.1016/j.gca.2013.06.032",
+      "rubric_label": "SCOPED_NEGATIVE_EVIDENCE",
+      "admit_binary": false,
+      "p_establishes_negation": 0.005,
+      "rationale": "Establishes no liquid meltwater only in shallow University Valley permafrost (under 6 m); misses deep geothermal pockets and other sites."
+    },
+    {
+      "item_id": "ITEM-13",
+      "doi": "10.1073/pnas.1514974112",
+      "rubric_label": "INDIRECT_OR_CONSTRAINT_EVIDENCE",
+      "admit_binary": false,
+      "p_establishes_negation": 0.02,
+      "rationale": "Quantifies bioenergetic selection barrier (s > 1/Ne), not impossibility; weakened by small isolated-pocket Ne, transient expression, or cryptic benefit."
+    },
+    {
+      "item_id": "ITEM-14",
+      "doi": "10.7554/eLife.71402",
+      "rubric_label": "SCOPED_NEGATIVE_EVIDENCE",
+      "admit_binary": false,
+      "p_establishes_negation": 0.01,
+      "rationale": "Screens 251,571 deposited GenBank genomes via Pfam HMMs (20 standard AAs); misses unsequenced Solirubrobacterales, GAA avoidance, elongated tRNA(UUC), and LeuRS/MetM synteny."
+    },
+    {
+      "item_id": "ITEM-15",
+      "doi": "10.1128/aem.01247-24",
+      "rubric_label": "INSUFFICIENT",
+      "admit_binary": false,
+      "p_establishes_negation": 0.001,
+      "rationale": "Documents canonical L-homocysteine synthesis for one S. albulus MetM; never tested sulfite, thiosulfate, L-homocysteate, other homologs, or LeuRS/tRNA(UUC) charging."
+    },
+    {
+      "item_id": "ITEM-16",
+      "doi": "10.1128/JB.00588-08",
+      "rubric_label": "INSUFFICIENT",
+      "admit_binary": false,
+      "p_establishes_negation": 0.002,
+      "rationale": "Tested oxidized, mostly aggregated carbonylated proteins in E. coli, not sulfonate polypeptides, rapid soluble clearance, or FtsH; cannot bar sulfonate-peptide proteolysis."
+    }
+  ]
+}

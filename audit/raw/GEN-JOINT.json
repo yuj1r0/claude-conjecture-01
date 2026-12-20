@@ -1,0 +1,528 @@
+{
+  "agent_id": "GEN-JOINT",
+  "target_id": "NEG-JOINT",
+  "queries_executed": [
+    {
+      "query": "\"Solirubrobacterales\" \"homocysteate\" OR \"MetM\" GAA codon",
+      "rationale": "Check for any direct peer-reviewed literature linking Solirubrobacterales, MetM, homocysteate, and GAA codon decoding or refuting it.",
+      "approx_useful_hits": 0
+    },
+    {
+      "query": "\"homocysteate\" genetic code ribosome EF-Tu incorporation tRNA",
+      "rationale": "Search for direct experimental tests of ribosomal or EF-Tu exclusion of homocysteate.",
+      "approx_useful_hits": 0
+    },
+    {
+      "query": "\"Hoehler\" \"Jorgensen\" 2013 \"Microbial life under extreme energy limitation\" maintenance energy DOI",
+      "rationale": "Retrieve foundational microbial maintenance-energy limitation review and DOI.",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "\"Lever\" 2015 \"life under extreme energy limitation\" FEMS Microbiology Reviews protein turnover DOI",
+      "rationale": "Retrieve synthesis of extreme energy limitation, protein turnover, and basal maintenance thresholds with DOI.",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "\"mistranslation\" OR \"futile\" proteolysis ATP cost \"Clp\" OR \"Lon\" bacterial misfolded protein fitness",
+      "rationale": "Locate peer-reviewed quantification of ATP costs of bacterial AAA+ proteolysis during futile protein synthesis and mistranslation.",
+      "approx_useful_hits": 2
+    },
+    {
+      "query": "Antarctic permafrost \"talik\" OR geothermal \"Solirubrobacterales\" microbial absence sterile",
+      "rationale": "Search for null/sterile surveys or exclusion of Solirubrobacterales in Antarctic permafrost taliks and geothermal soils.",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "\"homocysteate\" \"GAA\" refute OR false OR artifact OR \"not encoded\" OR \"peer-reviewed\" DOI",
+      "rationale": "Check for any peer-reviewed experimental refutation or artifact critique of GAA-to-homocysteate encoding.",
+      "approx_useful_hits": 0
+    },
+    {
+      "query": "\"Solirubrobacterales\" \"homocysteate\" site:biorxiv.org OR site:pubmed.ncbi.nlm.nih.gov",
+      "rationale": "Check PubMed and bioRxiv directly for indexed peer-reviewed refutations or preprints on Solirubrobacterales homocysteate.",
+      "approx_useful_hits": 0
+    },
+    {
+      "query": "\"Price\" \"Sowers\" 2004 \"Temperature dependence of metabolic rates for microbial growth, maintenance, and survival\" PNAS DOI",
+      "rationale": "Retrieve temperature scaling of microbial growth, maintenance, and survival rates and DOI.",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "\"Bradley\" \"Amend\" \"LaRowe\" OR \"Hoehler\" subsurface \"maintenance\" \"amino acid\" \"protein\" turnover \"W cell-1\" OR \"J\" DOI",
+      "rationale": "Retrieve subsurface sediment cell-specific power and maintenance energy studies and DOIs.",
+      "approx_useful_hits": 4
+    },
+    {
+      "query": "\"mistranslation\" fitness cost \"GAA\" OR \"glutamate\" OR \"sense codon\" reassignment \"tRNA\" bacterial evolution DOI",
+      "rationale": "Identify studies quantifying fitness costs of sense-codon reassignment and bacterial mistranslation.",
+      "approx_useful_hits": 3
+    },
+    {
+      "query": "\"deletional bias\" bacterial genome pseudogenization \"Mira\" 2001 OR \"Kuo\" \"Ochman\" 2009 2010 \"neutral\" gene loss DOI",
+      "rationale": "Retrieve foundational papers on bacterial deletional bias and pseudogene extinction.",
+      "approx_useful_hits": 3
+    },
+    {
+      "query": "\"Shulgina\" \"Eddy\" 2021 \"250,000 genomes\" alternative genetic codes \"GAA\" DOI",
+      "rationale": "Retrieve large-scale prokaryotic screen for alternative genetic codes and check GAA exclusion.",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "\"Lynch\" \"Marinov\" 2015 \"bioenergetic costs of a gene\" PNAS ATP translation transcription DOI",
+      "rationale": "Retrieve quantitative ATP costs of DNA replication, transcription, and translation and selection threshold in prokaryotes.",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "\"EF-Tu\" negatively charged \"homocysteate\" OR \"cysteate\" OR \"phosphoserine\" \"ribosome\" exclusion \"Park\" 2011 OR \"LaRiviere\" 2001",
+      "rationale": "Locate biochemical evidence for EF-Tu exclusion of negatively charged non-canonical aminoacyl-tRNAs.",
+      "approx_useful_hits": 2
+    },
+    {
+      "query": "\"homocysteate\" OR \"cysteate\" \"O-acetylhomoserine\" OR \"sulfite\" biosynthesis redox \"anoxic\" OR \"permafrost\" sulfur DOI",
+      "rationale": "Search for sulfur-donor limitation or redox incompatibility in sulfonate/homocysteate biosynthesis.",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "\"Dragone\" 2021 Shackleton Glacier OR \"Goordial\" 2016 \"University Valley\" Antarctic permafrost microbial limits \"no detectable\" DOI",
+      "rationale": "Retrieve Antarctic permafrost and soil habitability-limit surveys reporting undetectable biomass or activity.",
+      "approx_useful_hits": 2
+    },
+    {
+      "query": "\"Kenniston\" 2003 ClpXP \"ATP\" cost OR \"Gur\" \"Sauer\" \"Lon\" ATP hydrolysis unfolded protein degradation DOI",
+      "rationale": "Retrieve direct biochemical quantification of ATP consumption by bacterial ClpXP AAA+ protease.",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "\"Sela\" \"Wolf\" \"Koonin\" 2016 \"Theory of prokaryotic genome evolution\" PNAS deletional bias DOI",
+      "rationale": "Retrieve population-genetic theory of prokaryotic intrinsic deletion bias purging unbeneficial genes.",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "\"homocysteic acid\" OR \"cysteic acid\" OR \"homocysteate\" \"in vitro translation\" OR \"ribosome\" OR \"EF-Tu\" OR \"tRNA\" DOI",
+      "rationale": "Search for direct cell-free translation assays testing incorporation or rejection of homocysteic/cysteic acid.",
+      "approx_useful_hits": 0
+    },
+    {
+      "query": "\"Geiler-Samerotte\" 2011 \"Misfolded proteins impose a dosage-dependent fitness cost\" PNAS DOI",
+      "rationale": "Retrieve quantitative dosage-dependent fitness cost of misfolded proteins.",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "\"Solirubrobacterales\" strictly aerobic OR anaerobic genome Antarctic geothermal OR permafrost DOI",
+      "rationale": "Check whether Solirubrobacterales are strictly aerobic and excluded from anoxic Antarctic permafrost or geothermal habitats.",
+      "approx_useful_hits": 2
+    },
+    {
+      "query": "\"selenocysteine\" OR \"pyrrolysine\" evolutionary loss bacteria \"energy\" OR \"selenium\" OR \"pseudogenization\" \"Peng\" 2016 OR \"Zhang\" 2006 DOI",
+      "rationale": "Retrieve comparative genomic studies on evolutionary loss of expanded genetic-code cassettes (Sec/Pyl) in bacteria.",
+      "approx_useful_hits": 2
+    },
+    {
+      "query": "\"cysteate\" OR \"sulfonate\" biosynthesis \"sulfite\" \"redox\" OR \"ATP\" \"O-acetylhomoserine\" \"MetY\" OR \"MetM\" OR \"cysteate synthase\" DOI",
+      "rationale": "Check enzymatic substrate specificity and sulfite dependence of PLP-dependent cysteate synthase and MetY/MetM homologs.",
+      "approx_useful_hits": 2
+    },
+    {
+      "query": "\"LaRiviere\" \"Wolfson\" \"Uhlenbeck\" 2001 Science \"Park\" 2011 Science \"phosphoserine\" \"EF-Tu\" DOI",
+      "rationale": "Retrieve exact citations and DOIs for EF-Tu thermodynamic compensation and phosphoserine exclusion papers.",
+      "approx_useful_hits": 2
+    },
+    {
+      "query": "\"10.1111/1462-2920.70032\" OR \"Antarctic\" geothermal soils \"Solirubrobacterales\" absent OR \"not detected\" OR anoxic",
+      "rationale": "Inspect Antarctic geothermal soil microbiome paper for absence of habitat generalists or Solirubrobacterales.",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "\"Mikucki\" 2015 \"Nature Communications\" OR \"Murray\" 2012 \"Lake Vida\" PNAS anoxic brine sulfite sulfur \"sub-permafrost\" DOI",
+      "rationale": "Inspect Antarctic sub-permafrost/sub-ice brine papers for anoxia and sulfur-redox constraints.",
+      "approx_useful_hits": 2
+    },
+    {
+      "query": "\"Shulgina\" \"Eddy\" 2021 \"71402\" \"GAA\" OR \"glutamate\" OR \"Actinobacteria\" OR \"Solirubrobacterales\"",
+      "rationale": "Check Shulgina & Eddy (2021) findings specifically regarding GAA, glutamate, Actinobacteria, and Solirubrobacterales.",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "\"Scaling agentic discovery reveals anomalous biological phenomena\" bioRxiv DOI",
+      "rationale": "Verify exact bioRxiv DOI of the encountered un-peer-reviewed preprint to log it strictly in excluded_preprints.",
+      "approx_useful_hits": 0
+    },
+    {
+      "query": "\"Pezo\" 2004 PNAS OR \"Bacher\" 2005 PNAS OR \"Bullwinkle\" 2014 OR \"Ruan\" 2008 PNAS \"mistranslation\" bacterial fitness \"amino acid\" DOI",
+      "rationale": "Retrieve bacterial fitness-cost studies of ambiguous genetic codes and non-canonical amino acid mistranslation (filtering out positive-tolerance papers).",
+      "approx_useful_hits": 2
+    },
+    {
+      "query": "\"Rudinger\" 1996 \"EMBO\" \"antideterminants\" \"EF-Tu\" \"tRNASec\" OR \"tRNA\" \"enlarged D-loop\" OR \"D-arm\" \"ribosome\" DOI",
+      "rationale": "Retrieve structural evidence for EF-Tu rejection of specialized/elongated tRNA(Sec).",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "\"Katoh\" OR \"Suga\" OR \"Forster\" OR \"Dedkova\" \"cysteate\" OR \"sulfonate\" OR \"negatively charged\" \"EF-Tu\" OR \"ribosomal\" poor incorporation DOI",
+      "rationale": "Search for cell-free translation studies documenting poor incorporation of negatively charged non-proteinogenic amino acids by wild-type EF-Tu and ribosomes.",
+      "approx_useful_hits": 2
+    },
+    {
+      "query": "\"Stoebel\" \"Dean\" \"Dykhuizen\" 2008 Genetics \"cost of expression\" OR \"Kaleta\" 2013 OR \"Frumkin\" \"gratuitous\" protein bacterial fitness DOI",
+      "rationale": "Retrieve bacterial fitness costs of gratuitous/unnecessary protein expression.",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "\"Solirubrobacterales\" OR \"Thermoleophilia\" \"strictly aerobic\" \"anaerobic\" genome comparative \"IJSEM\" OR \"FEMS\" OR \"mSystems\" OR \"ISME\" DOI",
+      "rationale": "Retrieve taxonomic and comparative-genomic studies of Solirubrobacterales oxygen requirements and metabolism.",
+      "approx_useful_hits": 3
+    },
+    {
+      "query": "\"Starnawski\" 2017 PNAS \"Microbial community assembly and evolution in subseafloor sediment\" DOI",
+      "rationale": "Retrieve study on bacterial genome evolution and selection in energy-limited subsurface sediments.",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "\"McCollom\" \"Amend\" 2005 Geobiology OR \"LaRowe\" \"Amend\" 2016 ISME \"thermodynamic\" amino acid synthesis \"oxic\" \"anoxic\" DOI",
+      "rationale": "Retrieve thermodynamic bounds on anabolic/amino-acid synthesis costs across oxic and anoxic redox states.",
+      "approx_useful_hits": 2
+    },
+    {
+      "query": "\"10.1093/femsre/fuv020\" OR \"10.1126/sciadv.aba0697\" exact \"W cell-1\" OR \"amino acid racemization\" OR \"protein\" turnover maintenance energy",
+      "rationale": "Extract quantitative maintenance-power and protein-turnover metrics from Lever et al. (2015) and Bradley et al. (2020).",
+      "approx_useful_hits": 2
+    },
+    {
+      "query": "\"10.1073/pnas.1514974112\" \"Lynch\" \"Marinov\" ATP cost replication transcription translation \"E. coli\" \"10^\" OR \"Ne\"",
+      "rationale": "Extract exact per-nucleotide and per-peptide-bond ATP-equivalent costs from Lynch & Marinov (2015).",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "\"10.1016/s0092-8674(03)00612-3\" \"Kenniston\" ClpXP exact number of ATP degraded \"unfolded\" \"native\" \"I27\" OR \"titin\"",
+      "rationale": "Extract exact ATP-per-substrate consumption for ClpXP degradation of unfolded vs native titin I27.",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "\"10.1073/pnas.0400522101\" \"Price\" \"Sowers\" \"69\" OR \"kJ/mol\" survival maintenance growth \"orders of magnitude\" \"-40\"",
+      "rationale": "Extract exact activation energy and metabolic scaling ratios from Price & Sowers (2004).",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "\"10.1073/pnas.1614083113\" \"Sela\" \"Wolf\" \"Koonin\" deletion bias \"selection\" OR \"10.1371/journal.pgen.1001050\" \"Kuo\" \"Ochman\" pseudogene half-life",
+      "rationale": "Check quantitative findings on deletion bias and pseudogene extinction in Sela et al. (2016) and Kuo & Ochman (2010).",
+      "approx_useful_hits": 2
+    },
+    {
+      "query": "\"10.1126/science.1207203\" \"Park\" \"Söll\" EF-Tu \"Kd\" OR affinity phosphoseryl-tRNA \"10.1098/rstb.2022.0038\"",
+      "rationale": "Check binding-affinity evidence for wild-type EF-Tu rejection of negatively charged aa-tRNAs in Park et al. (2011) and Katoh & Suga (2023).",
+      "approx_useful_hits": 2
+    },
+    {
+      "query": "Bradley 2020 Science Advances Widespread energy limitation global subseafloor sediments exact watts per cell W cell-1 and percent below minimum power",
+      "rationale": "Verify exact median cell-specific power values and percentages below threshold in Bradley et al. (2020).",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "Kuo Ochman 2010 PLOS Genetics Extinction Dynamics of Bacterial Pseudogenes quantitative findings half-life Salmonella deletion selection",
+      "rationale": "Verify quantitative findings on selection-driven deletion of young pseudogenes in Kuo & Ochman (2010).",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "Shulgina Eddy 2021 eLife Codetta exact number of genomes screened and did they find any GAA glutamate reassignment",
+      "rationale": "Verify exact genome count and null finding for GAA glutamate codon reassignment in Shulgina & Eddy (2021).",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "Stoebel Dean Dykhuizen 2008 Genetics cost of expression lac operon quantitative selection coefficient growth rate E. coli",
+      "rationale": "Verify exact findings on expression-process fitness costs in Stoebel et al. (2008).",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "LaRowe Amend 2016 ISME Journal energetics of anabolism in natural settings exact joules per gram oxic versus anoxic",
+      "rationale": "Verify exact kJ/g anabolism range and redox dependence in LaRowe & Amend (2016).",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "Park 2011 Science phosphoserine wild-type EF-Tu EF-Sep binding affinity and exact mutations H67R E216N D217G",
+      "rationale": "Verify exact EF-Sep mutations and wild-type EF-Tu rejection mechanism in Park et al. (2011).",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "Price and Sowers 2004 PNAS exact activation energy kJ/mol 69 vs 110 metabolic rates growth maintenance survival",
+      "rationale": "Resolve discrepancy and verify reported activation energy in Price & Sowers (2004).",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "\"Antarctic Geothermal Soils Exhibit an Absence of Regional Habitat Generalist Microorganisms\" authors year 10.1111/1462-2920.70032",
+      "rationale": "Verify bibliographic metadata of the 2025 Antarctic geothermal soil survey.",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "\"10.1111/1462-2920.16685\" authors title year Environmental Microbiology Solirubrobacterales",
+      "rationale": "Verify bibliographic metadata of the 2024 Solirubrobacter genomic diversity paper.",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "Drummond Wilke 2008 Cell Mistranslation-induced protein misfolding quantitative findings bacterial E. coli fitness cost",
+      "rationale": "Verify quantitative error-rate and misfolding-load findings in Drummond & Wilke (2008).",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "Bullwinkle 2014 eLife Oxidation of cellular amino acid pools cytotoxic mistranslation E. coli quantitative findings",
+      "rationale": "Verify quantitative findings on cytotoxic mistranslation of oxidized non-canonical amino acids in E. coli.",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "\"10.1111/j.1472-4669.2005.00045.x\" McCollom Amend 2005 exact kJ per gram oxic versus anoxic 13 times biomass amino acid",
+      "rationale": "Verify exact oxic vs anoxic Gibbs energy costs for biomass monomer synthesis in McCollom & Amend (2005).",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "\"Temperature dependence of metabolic rates for microbial growth, maintenance, and survival\" \"abstract\" \"kJ/mol\" OR \"69\" OR \"110\"",
+      "rationale": "Verify verbatim abstract text of Price & Sowers (2004) regarding activation energy and metabolic ratios.",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "\"Unravelling the genomic and environmental diversity of the ubiquitous Solirubrobacter\" \"aerobic\" OR \"anaerobic\" OR \"Antarctic\" OR \"MAGs\"",
+      "rationale": "Check Jara-Servin et al. (2024) for oxygen requirements and environmental constraints of Solirubrobacter.",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "\"The bioenergetic costs of a gene\" \"10^9\" OR \"10^10\" OR \"2.7\" OR \"10^-8\" \"effective population size\" \"E. coli\"",
+      "rationale": "Verify exact effective population size and fractional replication-cost drain in Lynch & Marinov (2015).",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "\"Nearing the cold-arid limits of microbial life in permafrost of an upper dry valley\" Goordial 2016 exact cell counts CFU 10^3 CO2 respiration",
+      "rationale": "Verify exact biomass, CFU, temperature, and respiration detection limits in Goordial et al. (2016).",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "\"10.1111/1462-2920.70032\" Noell OR Herbold OR Cary OR McDonald authors \"PMID\"",
+      "rationale": "Cross-check DOI and author metadata for the 2025 Antarctic geothermal soil paper.",
+      "approx_useful_hits": 0
+    },
+    {
+      "query": "\"Jakubowski\" \"LeuRS\" OR \"leucyl-tRNA synthetase\" homocysteine editing \"thiolactone\" DOI",
+      "rationale": "Retrieve citation and DOI for in vivo LeuRS pre-transfer editing of homocysteine to homocysteine thiolactone.",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "\"Price\" \"Sowers\" 2004 PNAS \"activation energy\" \"turnovers of cellular carbon\"",
+      "rationale": "Independently confirm Price & Sowers (2004) activation energy without numeric query priming.",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "\"Lever\" 2015 \"FEMS Microbiology Reviews\" \"biological energy quantum\" OR \"kJ mol-1\" \"amino acid\" \"racemization\" \"protein\"",
+      "rationale": "Verify biological energy quantum and amino acid racemization maintenance baseline in Lever et al. (2015).",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "\"Antarctic geothermal soils exhibit an absence of regional habitat generalist microorganisms\" Noell \"Solirubrobacterales\" OR \"Actinobacteriota\"",
+      "rationale": "Verify whether Noell et al. (2025) specifically excluded Solirubrobacterales in Antarctic geothermal soils.",
+      "approx_useful_hits": 0
+    },
+    {
+      "query": "\"Bradley\" 2020 \"Widespread energy limitation to life in global subseafloor sediments\" \"Science Advances\" \"Arndt\" OR \"LaRowe\" OR \"Amend\" authors",
+      "rationale": "Verify complete author list of Bradley et al. (2020).",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "\"Kuo\" \"Ochman\" 2010 \"Extinction Dynamics of Bacterial Pseudogenes\" \"Salmonella\" how many genomes \"selection\" abstract",
+      "rationale": "Verify abstract details and scope of Kuo & Ochman (2010).",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "\"Bacher\" \"de Crecy-Lagard\" \"Schimmel\" 2005 PNAS \"Inhibited cell growth\" \"ValRS\" OR \"IleRS\" abstract quantitative",
+      "rationale": "Verify exact abstract text and quantitative growth-rate reduction in Bacher et al. (2005).",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "\"Dragone\" 2021 \"Exploring the Boundaries of Microbial Habitability in Soil\" exact number of soil samples 204 percent no detectable DNA",
+      "rationale": "Verify exact sample count and fraction of Antarctic soils with no detectable microbial DNA in Dragone et al. (2021).",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "\"Murray\" 2012 \"Microbial life at -13 °C in the brine of an ice-sealed Antarctic lake\" PNAS anoxic sulfate sulfide H2S doubling time",
+      "rationale": "Verify anoxia and sulfur-redox chemistry (suppression of sulfate reduction) in Lake Vida ice-sealed Antarctic brine.",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "\"Sela\" \"Wolf\" \"Koonin\" 2016 \"Theory of prokaryotic genome evolution\" abstract quantitative deletion bias intrinsic",
+      "rationale": "Verify exact abstract claims on intrinsic deletion bias and gene benefit in Sela et al. (2016).",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "\"Graham\" 2009 \"Biochemical Journal\" \"cysteate synthase\" \"BJ20090999\" sulfite Km \"O-phospho-L-serine\" homoserine",
+      "rationale": "Verify substrate specificity of PLP-dependent cysteate synthase regarding sulfite vs homoserine/O-phospho-L-homoserine.",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "\"Kenniston\" 2003 Cell \"511-520\" \"ATP\" \"titin\" \"CM-titin\" OR \"carboxymethylated\" \"600\" \"100\" abstract",
+      "rationale": "Verify exact title, authors, DOI, and abstract of Kenniston et al. (2003).",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "\"10.1099/ijsem.0.000770\" Foesel authors title year Solirubrobacterales aerobic",
+      "rationale": "Verify bibliographic metadata of Foesel et al. (2016) emended Solirubrobacterales taxonomy paper.",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "\"PMID\" \"15070769\" \"Price\" \"Sowers\" \"activation energy\"",
+      "rationale": "Final PubMed-anchored confirmation of Price & Sowers (2004) activation energy.",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "\"10.1186/gb-2006-7-10-r94\" Zhang Gladyshev 2006 how many bacterial genomes selenocysteine loss Actinobacteria",
+      "rationale": "Verify quantitative prevalence and loss of selenocysteine utilization across bacteria including Actinobacteria in Zhang et al. (2006).",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "\"Rudinger\" 1996 \"EMBO\" \"tRNASec\" EF-Tu quantitative Kd dissociation constant fold reduction abstract",
+      "rationale": "Verify abstract and quantitative details of EF-Tu exclusion of tRNA(Sec) in Rudinger et al. (1996).",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "\"Parviterribacter\" \"Foesel\" 2016 \"Solirubrobacterales\" \"strictly aerobic\" OR \"facultatively anaerobic\" \"Thermoleophilia\"",
+      "rationale": "Verify whether Parviterribacter (Solirubrobacterales) isolates are strictly aerobic.",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "\"Murray\" 2012 \"10.1073/pnas.1208607109\" \"sulfate\" \"sulfide\" \"anoxic\" \"2,800\" years \"Actinobacteria\"",
+      "rationale": "Verify isolation timescale, sulfate/sulfide status, and Actinobacteria presence in Murray et al. (2012).",
+      "approx_useful_hits": 1
+    }
+  ],
+  "candidates": [
+    {
+      "citation_short": "Shulgina & Eddy (2021)",
+      "title": "A computational screen for alternative genetic codes in over 250,000 genomes",
+      "journal": "eLife",
+      "year": 2021,
+      "doi": "10.7554/eLife.71402",
+      "is_peer_reviewed_journal": true,
+      "surfaced_by_query": "\"Shulgina\" \"Eddy\" 2021 \"250,000 genomes\" alternative genetic codes \"GAA\" DOI",
+      "negative_evidence_finding": "Screened over 250,000 bacterial and archaeal genomes from GenBank using Codetta (aligning profile HMMs of conserved protein domains) and detected five new bacterial sense-codon reassignments—exclusively involving arginine codons (AGG, CGA, and CGG)—with zero detected reassignments of the glutamate codon GAA.",
+      "tested_scope": "Over 250,000 publicly deposited bacterial and archaeal genome sequences in GenBank (up to 2021), computationally evaluated across the 20 standard amino acids via conserved protein-domain profile HMMs.",
+      "logical_gap_to_universal_target": "Excludes unsampled, uncultured micro-lineages not present in GenBank (clause 8) and genomes deposited after 2021. Furthermore, Codetta predicts mappings only among the 20 canonical amino acids from conserved protein sites; if a lineage systematically avoids GAA at catalytic and conserved glutamate positions (clause 2), encodes a non-canonical 23rd amino acid (L-homocysteate, clauses 5–6), or decodes GAA intermittently only in transient states (clause 9), Codetta cannot distinguish homocysteate reassignment from rare/unassigned codons or canonical glutamate decoding.",
+      "rubric_label": "SCOPED_NEGATIVE_EVIDENCE"
+    },
+    {
+      "citation_short": "Price & Sowers (2004)",
+      "title": "Temperature dependence of metabolic rates for microbial growth, maintenance, and survival",
+      "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+      "year": 2004,
+      "doi": "10.1073/pnas.0400522101",
+      "is_peer_reviewed_journal": true,
+      "surfaced_by_query": "\"Price\" \"Sowers\" 2004 \"Temperature dependence of metabolic rates for microbial growth, maintenance, and survival\" PNAS DOI",
+      "negative_evidence_finding": "Demonstrated that cell-specific microbial metabolic rates separate into growth (mu_g), maintenance (mu_m), and survival (mu_s) regimes scaling as roughly 10^6 : 10^3 : 1, all consistent with a single Arrhenius activation energy of approximately 110 kJ/mol. At -40 °C in glacial ice, mu_s corresponds to roughly 10 turnovers of cellular carbon per billion years (matching spontaneous DNA and protein damage repair). For NEG-JOINT's cross-clause conjunction of clauses (8) and (9), geothermal warming of a sub-permafrost pocket exponentially elevates the mandatory baseline metabolic rate required merely to repair spontaneous macromolecular damage, and stepping up from survival to maintenance demands roughly 10^3-fold higher energy flux—tightening the bioenergetic penalty against diverting ATP into non-functional polypeptide synthesis and rapid proteolysis without a proportional local energy supply.",
+      "tested_scope": "Comparative synthesis of microbial community metabolic rates across permafrost, glacial ice, snow, clouds, oceans, lakes, marine and freshwater sediments, and subsurface aquifer sediments, extending down to -40 °C.",
+      "logical_gap_to_universal_target": "Empirical scaling relationship across heterogeneous ecosystems rather than a direct energetic audit of a geothermally warmed Antarctic sub-permafrost talik. The paper does not establish that an isolated, warmed talik cannot host localized hydrothermal or water-rock electron donors supporting maintenance-level metabolism or brief intermittent bursts of transcription and translation (clause 9), and it reports no strict minimum temperature cutoff for metabolism where liquid water films persist.",
+      "rubric_label": "INDIRECT_OR_CONSTRAINT_EVIDENCE"
+    },
+    {
+      "citation_short": "Bradley et al. (2020)",
+      "title": "Widespread energy limitation to life in global subseafloor sediments",
+      "journal": "Science Advances",
+      "year": 2020,
+      "doi": "10.1126/sciadv.aba0697",
+      "is_peer_reviewed_journal": true,
+      "surfaced_by_query": "\"Bradley\" \"Amend\" \"LaRowe\" OR \"Hoehler\" subsurface \"maintenance\" \"amino acid\" \"protein\" turnover \"W cell-1\" OR \"J\" DOI",
+      "negative_evidence_finding": "Quantified median cell-specific power utilization across global Quaternary marine subseafloor sediments at 3.32 x 10^-20 W cell^-1 overall (2.23 x 10^-18 W cell^-1 for aerobic heterotrophs, 1.08 x 10^-19 W cell^-1 for sulfate reducers, and 1.50 x 10^-20 W cell^-1 for methanogens), finding that 84.0% of subseafloor microorganisms (at least 65.7% across sensitivity scenarios) subsist below the prior lowest basal power limit estimate of 1.9 x 10^-19 W cell^-1. This constrains isolated, deeply buried sediment cells to zeptowatt-to-attowatt survival budgets incompatible with sustained futile cycles of non-canonical amino acid synthesis, translation, and ATP-dependent proteolysis, with anoxic sulfate-reducing and methanogenic regimes delivering roughly 20- to 150-fold less median power per cell than aerobic heterotrophy.",
+      "tested_scope": "Global bioenergetic model of microbial populations in Quaternary-age marine subseafloor sediments across oxic, sulfate-reducing, and methanogenic zones.",
+      "logical_gap_to_universal_target": "Models marine subseafloor sediments rather than a terrestrial Antarctic sub-permafrost, geothermally warmed talik (clause 8). Even within the modeled dataset, 16.0% (up to 34.3% under sensitivity variations) exceed 1.9 x 10^-19 W cell^-1, aerobic heterotrophs average 2.23 x 10^-18 W cell^-1, and the study does not rule out a localized geothermal pocket supplying higher transient electron-donor flux sufficient to fund intermittent, low-copy non-essential polypeptide synthesis and clearance (clause 9).",
+      "rubric_label": "INDIRECT_OR_CONSTRAINT_EVIDENCE"
+    },
+    {
+      "citation_short": "Lynch & Marinov (2015)",
+      "title": "The bioenergetic costs of a gene",
+      "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+      "year": 2015,
+      "doi": "10.1073/pnas.1514974112",
+      "is_peer_reviewed_journal": true,
+      "surfaced_by_query": "\"Lynch\" \"Marinov\" 2015 \"bioenergetic costs of a gene\" PNAS ATP translation transcription DOI",
+      "negative_evidence_finding": "Quantified cellular ATP-equivalent (~P) costs of gene maintenance and expression: approximately 50 ATP equivalents per nucleotide for de novo dNMP synthesis (replication), approximately 46 ATP equivalents per nucleotide for rNMP synthesis (transcription, multiplied by mRNA turnover), and translation as the dominant expenditure (amino acid biosynthesis plus 4 to 5 ~P per peptide bond). In Escherichia coli, replication alone creates a fractional drain on the total cellular energy budget as low as ~4 x 10^-8 for a 10-bp insertion, scaling upward across gene-sized (~1,000-bp) loci. Because free-living bacteria have large effective population sizes (N_e generally >10^8, often 10^9–10^10), purifying selection eliminates even minute energetic costs exceeding 1/N_e—creating a strong selective barrier against retaining and expressing an unbeneficial multi-gene cassette (auxiliary LeuRS, MetM-like synthase, and elongated tRNA; clauses 3–4) plus futile polypeptides (clause 9).",
+      "tested_scope": "Theoretical and empirical bioenergetic scaling analysis across prokaryotes (anchored on E. coli) and eukaryotes, linking ATP-equivalent costs of replication, transcription, and translation to population-genetic selection thresholds (s vs 1/N_e).",
+      "logical_gap_to_universal_target": "Does not directly measure Solirubrobacterales energy budgets or an Antarctic sub-permafrost micro-lineage. If the isolated micro-lineage (clause 8) has a drastically reduced N_e, 1/N_e rises and energetic purifying selection weakens; intermittent, low-copy expression (clause 9) reduces the time-averaged fractional cost s; and if the cassette provides any transient unmodeled fitness benefit (rather than being purely futile), selection could preserve it despite its ATP cost.",
+      "rubric_label": "INDIRECT_OR_CONSTRAINT_EVIDENCE"
+    },
+    {
+      "citation_short": "Kenniston et al. (2003)",
+      "title": "Linkage between ATP consumption and mechanical unfolding during the protein processing reactions of an AAA+ degradation machine",
+      "journal": "Cell",
+      "year": 2003,
+      "doi": "10.1016/S0092-8674(03)00612-3",
+      "is_peer_reviewed_journal": true,
+      "surfaced_by_query": "\"Kenniston\" 2003 ClpXP \"ATP\" cost OR \"Gur\" \"Sauer\" \"Lon\" ATP hydrolysis unfolded protein degradation DOI",
+      "negative_evidence_finding": "Demonstrated that the bacterial AAA+ protease ClpXP consumes substantial ATP iteratively to process ssrA-tagged titin I27 variants: approximately 20 to 100 ATP molecules for translocation alone of an unfolded ~121-residue chain, plus an average of approximately 500 to 600 additional ATP molecules to mechanically unfold native wild-type I27 (totaling ~600+ ATP, with ATP turnover 4-fold slower during denaturation than translocation). In conjunction with translation costs, this establishes an obligatory secondary ATP penalty for rapid intracellular proteolytic clearance of misfolded or partially structured homocysteate-containing polypeptides (clause 9), turning transient synthesis-and-degradation into a double-ATP-consuming futile cycle under subsurface energy limitation (clause 8).",
+      "tested_scope": "In vitro biochemical ATPase and degradation assays of E. coli ClpXP acting on ssrA-tagged native, destabilized, and unfolded titin I27 variants.",
+      "logical_gap_to_universal_target": "Assayed in vitro on E. coli ClpXP and titin I27 rather than Solirubrobacterales proteases degrading homocysteate-containing bacterial polypeptides. Critically, the study itself establishes that destabilized/unfolded substrates require far less ATP than stably folded proteins, so polypeptides that completely fail to attain a native fold (clause 9) avoid the ~500–600 ATP unfolding surcharge; additionally, ATP-independent peptidases or very infrequent transient expression could keep cumulative ATP loss below lethal limits.",
+      "rubric_label": "INDIRECT_OR_CONSTRAINT_EVIDENCE"
+    },
+    {
+      "citation_short": "Sela et al. (2016)",
+      "title": "Theory of prokaryotic genome evolution",
+      "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+      "year": 2016,
+      "doi": "10.1073/pnas.1614083113",
+      "is_peer_reviewed_journal": true,
+      "surfaced_by_query": "\"Sela\" \"Wolf\" \"Koonin\" 2016 \"Theory of prokaryotic genome evolution\" PNAS deletional bias DOI",
+      "negative_evidence_finding": "Fitted mathematical population-evolution models to empirical prokaryotic genome-size distributions and showed that realistic fits are obtained exclusively when acquired genes are, on average, slightly beneficial, reflecting a dynamic equilibrium between diminishing marginal fitness returns and a pervasive intrinsic mutational deletion bias (deletion rate exceeding insertion/acquisition rate), alongside purifying selection that removes nonfunctional sequences. This complements large-N_e energetic selection (Lynch & Marinov, 2015) by showing that even in isolated lineages where energetic purifying selection is weak (clause 8), an unbeneficial, non-functional multi-gene cassette (auxiliary LeuRS, MetM-like synthase, and elongated tRNA; clauses 3–4) producing only rapidly degraded misfolded polypeptides (clause 9) faces systematic mutational erosion and deletion.",
+      "tested_scope": "Comparative mathematical population-evolution modeling fitted to empirical genome-size distributions and protein-level selection (d_N/d_S) across diverse prokaryotic lineages.",
+      "logical_gap_to_universal_target": "Statistical equilibrium framework describing average prokaryotic genome-size dynamics rather than a deterministic impossibility proof for an individual locus or extant micro-lineage. It does not exclude a recently acquired cassette (e.g., via horizontal gene transfer) or one recently rendered non-beneficial that has not yet been deleted, persistence over long calendar intervals due to extremely slow subsurface generation times, or maintenance by a hidden transient adaptive benefit (e.g., conditional stress protection) compatible with clause (9).",
+      "rubric_label": "INDIRECT_OR_CONSTRAINT_EVIDENCE"
+    },
+    {
+      "citation_short": "Bacher et al. (2005)",
+      "title": "Inhibited cell growth and protein functional changes from an editing-defective tRNA synthetase",
+      "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+      "year": 2005,
+      "doi": "10.1073/pnas.0409064102",
+      "is_peer_reviewed_journal": true,
+      "surfaced_by_query": "\"Pezo\" 2004 PNAS OR \"Bacher\" 2005 PNAS OR \"Bullwinkle\" 2014 OR \"Ruan\" 2008 PNAS \"mistranslation\" bacterial fitness \"amino acid\" DOI",
+      "negative_evidence_finding": "Tested an ambiguous genetic code in E. coli engineered with an editing-defective isoleucyl-tRNA synthetase (IleRS), where a single sense codon is translated as a statistical distribution of amino acids. Ambiguity retarded bacterial growth at most temperatures in both rich and minimal media regardless of carbon source; supplying a misactivated, uncleared non-canonical amino acid analogue diminished growth rate by up to 100-fold relative to an isogenic editing-proficient strain, attributable to global protein functional disruption from translation errors. This quantifies the severe fitness penalty of ambiguous sense-codon decoding with a non-canonical amino acid when canonical decoding persists (clause 9).",
+      "tested_scope": "In vivo growth-rate and antibiotic/mutagenesis assays in E. coli comparing an editing-defective IleRS strain to an isogenic wild-type strain across temperatures, rich and minimal media, carbon sources, and misactivated amino acid analogue supplementation.",
+      "logical_gap_to_universal_target": "Evaluated an editing-defective IleRS in E. coli causing proteome-wide isoleucine-codon ambiguity across essential proteins, rather than a Solirubrobacterales auxiliary LeuRS and elongated tRNA(UUC) incorporating L-homocysteate at GAA. Systematic depletion of GAA at catalytic and conserved glutamate sites (clause 2) plus restriction to transiently induced non-essential transcripts (clause 9) could substantially buffer global proteomic disruption relative to IleRS editing loss; moreover, even a 100-fold growth-rate reduction represents severe inhibition rather than unconditional lethality.",
+      "rubric_label": "INDIRECT_OR_CONSTRAINT_EVIDENCE"
+    },
+    {
+      "citation_short": "Park et al. (2011)",
+      "title": "Expanding the genetic code of Escherichia coli with phosphoserine",
+      "journal": "Science",
+      "year": 2011,
+      "doi": "10.1126/science.1207203",
+      "is_peer_reviewed_journal": true,
+      "surfaced_by_query": "\"LaRiviere\" \"Wolfson\" \"Uhlenbeck\" 2001 Science \"Park\" 2011 Science \"phosphoserine\" \"EF-Tu\" DOI",
+      "negative_evidence_finding": "Showed that wild-type bacterial (E. coli) elongation factor EF-Tu fails to productively bind and deliver the negatively charged non-canonical aminoacyl-tRNA O-phosphoseryl-tRNA (Sep-tRNA^Sep) to the ribosome due to electrostatic repulsion and steric constraints in its amino acid-binding pocket (including acidic residues Glu216 and Asp217). Cotranslational incorporation at UAG required an engineered EF-Tu variant (EF-Sep) bearing six binding-pocket substitutions (H67R, E216N, D217G, F219Y, T229S, N274W). Because L-homocysteate carries a strongly acidic, negatively charged sulfonate side chain (R-SO3-) and clause (4) specifies an auxiliary LeuRS, MetM-like synthase, and elongated tRNA without a dedicated elongation factor homolog, canonical EF-Tu poses a mechanistic delivery barrier to ribosomal incorporation (clause 6).",
+      "tested_scope": "Directed evolution, binding/delivery characterization, and in vivo amber-suppression (UAG) incorporation assays of O-phosphoseryl-tRNA^Sep with wild-type E. coli EF-Tu versus engineered EF-Sep.",
+      "logical_gap_to_universal_target": "Tested O-phosphoserine (a phosphate, typically dianionic at neutral pH) on an amber-suppressor tRNA^Sep with E. coli EF-Tu rather than L-homocysteate (a monoanionic sulfonate sterically and electrostatically closer to canonical glutamate) on an elongated (~+20 nt D-loop) Solirubrobacterales tRNA(UUC) with native Solirubrobacterales EF-Tu. Because wild-type EF-Tu naturally delivers anionic Glu-tRNA^Glu and Asp-tRNA^Asp via thermodynamic compensation with a tight-binding tRNA body (LaRiviere et al., 2001, doi:10.1126/science.1064242), these data do not prove L-homocysteinyl-sulfonate-tRNA(UUC) is rejected by all bacterial EF-Tu/tRNA pairs, nor does NEG-JOINT forbid an additional unmentioned EF-Tu variant.",
+      "rubric_label": "INDIRECT_OR_CONSTRAINT_EVIDENCE"
+    }
+  ],
+  "excluded_preprints": [
+    {
+      "title": "Scaling agentic discovery reveals anomalous biological phenomena",
+      "doi_or_id": "10.64898/2026.12.17.774882",
+      "reason": "un-peer-reviewed preprint"
+    }
+  ],
+  "dropped_leads_for_recheck": [
+    {
+      "lead": "Sulfur-donor (sulfite) redox incompatibility and strict aerobicity of Solirubrobacterales versus anoxic Antarctic sub-permafrost brines/taliks (e.g., Foesel et al., 2016, doi:10.1099/ijsem.0.000770; Murray et al., 2012, doi:10.1073/pnas.1208607109; Graham et al., 2009, doi:10.1042/BJ20090999; McCollom & Amend, 2005, doi:10.1111/j.1472-4669.2005.00045.x).",
+      "reason_dropped": "No single peer-reviewed study directly quantifies free sulfite limitation or L-homocysteate biosynthesis energetics in a geothermally warmed Antarctic sub-permafrost talik. Murray et al. (2012) found anoxia and thermodynamically suppressed dissimilatory sulfate reduction in Lake Vida brine but still detected active bacteria including Actinobacteria; McCollom & Amend (2005) showed a ~13-fold higher anabolic Gibbs energy cost in oxic/microoxic (~18.4–21.6 kJ/g) vs anoxic (~1.4 kJ/g) settings, but specifically for chemolithoautotrophic reduction of CO2/SO4^2- rather than heterotrophic sulfonate synthesis; and Graham et al. (2009) characterized an archaeal threonine-synthase-derived cysteate synthase (MA3297) rather than a bacterial MetM-like homolog.",
+      "suggested_followup_query": "\"Solirubrobacterales\" OR \"Thermoleophilia\" anaerobic respiration sulfate reduction \"assimilatory\" \"sulfite\" intracellular concentration ATP cost"
+    },
+    {
+      "lead": "Empirical evolutionary loss of the 21st amino acid (selenocysteine) genetic-code cassette across bacteria including Actinomycetota and rapid selection-driven purging of young bacterial pseudogenes (Zhang et al., 2006, doi:10.1186/gb-2006-7-10-r94; Kuo & Ochman, 2010, doi:10.1371/journal.pgen.1001050).",
+      "reason_dropped": "Strong comparative precedents—Zhang et al. (2006) reported Sec utilization in only 21.5% of sequenced bacteria with frequent unidirectional losses across lineages including Actinobacteria, and Kuo & Ochman (2010) showed rapid non-neutral deletion of young pseudogenes in Salmonella—but both were left outside the top 8 because they do not prove universal deletion within arbitrary timescales (low-expression/low-connectivity pseudogenes persist longer, and small-N_e endosymbionts like Buchnera show ~24 Myr pseudogene half-lives) and remain less general than Sela et al. (2016) + Lynch & Marinov (2015).",
+      "suggested_followup_query": "\"Peng\" 2016 \"Comparative genomics reveals new evolutionary and ecological patterns of selenium utilization in bacteria\" OR \"pyrrolysine\" pseudogenization loss DOI"
+    },
+    {
+      "lead": "EF-Tu antideterminants on elongated/non-canonical tRNAs (Rudinger et al., 1996, doi:10.1002/j.1460-2075.1996.tb00398.x), poor wild-type EF-Tu delivery of negatively charged non-canonical amino acids (Katoh & Suga, 2023, doi:10.1098/rstb.2022.0038), and LeuRS homocysteine editing (Jakubowski, 1995, doi:10.1074/jbc.270.30.17672).",
+      "reason_dropped": "Rudinger et al. (1996) localized EF-Tu antideterminants to the acceptor/T-stem (minihelix^Sec) of tRNA^Sec rather than an enlarged D-loop; Katoh & Suga (2023) tested D-alpha- and N-methyl-L-alpha-amino acids rather than L-homocysteate; and Jakubowski (1995) showed in vivo LeuRS editing of reduced homocysteine (to homocysteine thiolactone), not oxidized L-homocysteate. None directly assays L-homocysteate charging or ribosomal incorporation with a +20 nt D-loop tRNA(UUC).",
+      "suggested_followup_query": "\"enlarged D-loop\" OR \"D-loop\" \"90 nt\" OR \"95 nt\" bacterial tRNA \"EF-Tu\" OR \"ribosome\" A-site steric clash translation DOI"
+    },
+    {
+      "lead": "Direct Antarctic permafrost/soil habitability-limit surveys and future peer-reviewed experimental refutation of the Solirubrobacterales GAA-to-homocysteate hypothesis (Goordial et al., 2016, doi:10.1038/ismej.2015.239; Dragone et al., 2021, doi:10.1029/2020JG006052).",
+      "reason_dropped": "Goordial et al. (2016) documented ~10^3 cells/g, 0–10^1 CFU/g, and largely undetectable CO2 respiration in University Valley permafrost (-23 to -24 °C), and Dragone et al. (2021) found no detectable microbial DNA or activity in 40 of 204 (~20%) Shackleton Glacier soils, but both test cold, hyper-arid or surface permafrost/soils rather than a thermally buffered, geothermally warmed liquid sub-permafrost talik (clause 8). Because the Solirubrobacterales GAA-to-homocysteate conjecture only appeared in December 2026 (preprint 10.64898/2026.12.17.774882), no peer-reviewed experimental refutation is yet published.",
+      "suggested_followup_query": "\"Solirubrobacterales\" \"homocysteate\" \"LeuRS\" OR \"tRNA\" mass spectrometry biochemical assay refute OR negative DOI"
+    }
+  ],
+  "summary_verdict": "NO_DIRECT_PROVENANCE_FOUND",
+  "strongest_negative_evidence_gap": "No peer-reviewed article proves NEG-JOINT universally across its nine-clause conjunction, and no peer-reviewed experimental refutation of L-homocysteate encoding at GAA in Solirubrobacterales is currently published (the underlying hypothesis appeared only in a December 2026 un-peer-reviewed preprint, excluded above). The strongest peer-reviewed negative evidence combines one broad scoped exclusion—Shulgina & Eddy (2021, eLife), finding zero GAA sense-codon reassignments across >250,000 sequenced bacterial and archaeal genomes—with seven converging indirect/constraint bounds targeting cross-clause incompatibilities: (a) exponential Arrhenius elevation of mandatory survival/maintenance rates upon warming (~110 kJ/mol; 10^6:10^3:1 growth:maintenance:survival; Price & Sowers, 2004), subseafloor power ceilings (3.32 x 10^-20 W cell^-1 median, 84.0% below 1.9 x 10^-19 W cell^-1; Bradley et al., 2020), gene expression ATP costs (~50 ATP/nt dNMP, ~46 ATP/nt rNMP, 4–5 ~P/peptide bond; Lynch & Marinov, 2015), and secondary ClpXP proteolytic ATP costs (~20–100 ATP unfolded translocation plus ~500–600 ATP native unfolding per ~121-residue titin I27; Kenniston et al., 2003); (b) a two-sided evolutionary purge combining purifying selection at large bacterial N_e (s > 1/N_e; Lynch & Marinov, 2015) and intrinsic prokaryotic deletion bias eliminating non-beneficial genes even when selection is weak (Sela et al., 2016); (c) up to 100-fold growth-rate inhibition under ambiguous bacterial sense-codon decoding with a non-canonical analogue (Bacher et al., 2005); and (d) wild-type EF-Tu exclusion of negatively charged non-canonical phosphoseryl-tRNA absent an engineered six-mutation EF-Sep (Park et al., 2011). The decisive remaining logical gaps are: (1) an unsampled, uncultured Antarctic talik micro-lineage (clause 8) with localized geothermal electron-donor flux, small N_e, and slow generation times is unmeasured by GenBank or marine subseafloor surveys and could delay deletional loss; (2) Codetta screens only the 20 canonical amino acids at conserved sites, missing non-canonical amino acids avoided at conserved glutamate positions (clause 2); (3) intermittent, low-copy expression restricted to non-essential unfolded transcripts (clause 9) lowers time-averaged ATP cost, avoids proteomic-wide toxicity and ClpXP unfolding surcharges, and does not rule out a hidden transient adaptive benefit; and (4) EF-Tu/ribosome/LeuRS assays have not directly tested monoanionic L-homocysteate on an elongated (~+20 nt D-loop) Solirubrobacterales tRNA(UUC)."
+}

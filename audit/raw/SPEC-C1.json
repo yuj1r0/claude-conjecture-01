@@ -1,0 +1,453 @@
+{
+  "agent_id": "SPEC-C1",
+  "target_id": "NEG-C1",
+  "queries_executed": [
+    {
+      "query": "Antarctic permafrost \"absence of taliks\" OR \"no taliks\" OR \"no unfrozen\" continuous permafrost borehole",
+      "rationale": "Locate peer-reviewed borehole studies directly documenting absence of taliks or unfrozen zones beneath continuous Antarctic permafrost.",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "Obu 2020 \"Earth-Science Reviews\" Antarctic permafrost mapping thermal regime continuous DOI",
+      "rationale": "Retrieve the pan-Antarctic permafrost temperature mapping study, thermal bounds, and DOI.",
+      "approx_useful_hits": 2
+    },
+    {
+      "query": "Vieira 2010 \"Permafrost and Periglacial Processes\" Antarctic permafrost boreholes thermal state DOI",
+      "rationale": "Retrieve the IPY pan-Antarctic permafrost borehole network synthesis and DOI.",
+      "approx_useful_hits": 2
+    },
+    {
+      "query": "McMurdo Dry Valleys permafrost thickness \"geothermal\" borehole temperature DVDP Decker Bucher",
+      "rationale": "Find McMurdo Dry Valleys permafrost thickness and borehole geothermal temperature bounds (DVDP).",
+      "approx_useful_hits": 2
+    },
+    {
+      "query": "University Valley Antarctica permafrost \"liquid water\" \"no active\" microbial metabolism Goordial McKay DOI",
+      "rationale": "Retrieve peer-reviewed null-activity microbiology and liquid-water absence evidence in University Valley permafrost.",
+      "approx_useful_hits": 2
+    },
+    {
+      "query": "Hrbacek Guglielmin Antarctic permafrost thermal regime borehole continuous \"active layer\" DOI",
+      "rationale": "Retrieve the latest continent-wide synthesis of Antarctic permafrost thermal regimes and active layers.",
+      "approx_useful_hits": 2
+    },
+    {
+      "query": "\"Active layer and permafrost thermal regimes in the ice-free areas of Antarctica\" Hrbacek 2023 boreholes temperature talik",
+      "rationale": "Extract quantitative ground temperature, continuity, and talik-restriction findings from Hrbáček et al. (2023).",
+      "approx_useful_hits": 2
+    },
+    {
+      "query": "\"Pan-Antarctic map of near-surface permafrost temperatures\" Obu 2020 mean annual temperature extent continuous",
+      "rationale": "Extract modeled near-surface permafrost temperature ranges and validation statistics from Obu et al. (2020).",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "Antarctica permafrost talik absent OR excluded OR \"only in\" OR \"restricted to\" cryotic DOI",
+      "rationale": "Check whether peer-reviewed studies explicitly exclude non-cryotic taliks across Antarctica or restrict taliks to cryotic conditions.",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "\"Burton-Johnson\" 2020 OR \"Stal\" 2021 geothermal heat flux East Antarctica craton mW DOI",
+      "rationale": "Retrieve peer-reviewed East Antarctic low geothermal heat flow reviews/models and DOIs.",
+      "approx_useful_hits": 2
+    },
+    {
+      "query": "\"Bockheim\" 2007 OR 2008 Antarctic permafrost distribution continuous dry-frozen thickness DOI",
+      "rationale": "Retrieve McMurdo Dry Valleys permafrost distribution and dry-frozen permafrost surveys and DOIs.",
+      "approx_useful_hits": 3
+    },
+    {
+      "query": "Antarctic permafrost airborne electromagnetic OR ERT OR radar survey frozen ground \"no unfrozen\" OR \"absent\" OR \"absence\" talik DOI",
+      "rationale": "Search for geophysical (AEM/ERT/radar) exclusion surveys ruling out unfrozen sub-permafrost pockets.",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "\"Foley\" 2019 OR 2016 airborne electromagnetic McMurdo Dry Valleys permafrost high resistivity \"upper\" OR \"Beacon\" OR \"no\" brine DOI",
+      "rationale": "Check whether McMurdo Dry Valleys AEM surveys reported brine-free high-resistivity permafrost in upper valleys.",
+      "approx_useful_hits": 0
+    },
+    {
+      "query": "\"Lacelle\" 2016 OR 2013 University Valley Antarctica permafrost \"liquid water\" temperature vapor deposition DOI",
+      "rationale": "Retrieve University Valley vapor-deposition ground-ice papers supporting absence of liquid water.",
+      "approx_useful_hits": 2
+    },
+    {
+      "query": "\"Dragone\" 2021 Shackleton Glacier Antarctica microbial life undetectable \"below detection\" permafrost DOI",
+      "rationale": "Retrieve Shackleton Glacier null-detection microbial habitability survey and DOI.",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "\"Clarke\" 2013 \"A low temperature limit for life on Earth\" PLOS ONE bacteria DOI",
+      "rationale": "Retrieve mechanistic lower temperature limit (vitrification) paper for free-living microbial metabolism and DOI.",
+      "approx_useful_hits": 2
+    },
+    {
+      "query": "\"Burton-Johnson\" 2020 \"Geothermal heat flow in Antarctica\" East Antarctica mean median mW \"5194/tc-14-3843-2020\"",
+      "rationale": "Extract quantitative East Antarctic geothermal heat flow bounds from Burton-Johnson et al. (2020).",
+      "approx_useful_hits": 2
+    },
+    {
+      "query": "\"Talalay\" OR \"Decker\" \"Antarctic\" permafrost thickness \"geothermal heat flow\" East Antarctica borehole meters DOI",
+      "rationale": "Retrieve deep Antarctic borehole geothermal heat flux and permafrost thickness studies.",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "\"A Low Temperature Limit for Life on Earth\" Clarke 2013 \"-20\" \"-12\" \"-18\" vitrification bacteria",
+      "rationale": "Extract quantitative vitrification temperature thresholds from Clarke et al. (2013).",
+      "approx_useful_hits": 2
+    },
+    {
+      "query": "\"Nearing the cold-arid limits of microbial life in permafrost of an upper dry valley\" Goordial 2016 temperature \"-23\" depth \"0.5\"",
+      "rationale": "Extract sampling depth, temperature, and null-activity parameters from Goordial et al. (2016).",
+      "approx_useful_hits": 2
+    },
+    {
+      "query": "\"Antarctic Geothermal Heat Flow Model: Aq1\" Stal 2021 East Antarctica \"mW\" mean median DOI",
+      "rationale": "Extract quantitative East Antarctic GHF values and DOIs from Stål et al. (2021).",
+      "approx_useful_hits": 2
+    },
+    {
+      "query": "\"Marchant\" 2002 Beacon Valley Antarctica buried glacier ice \"8.1\" million years subzero permafrost GSA Bulletin DOI",
+      "rationale": "Retrieve Beacon Valley Miocene buried ice preservation paper demonstrating long-term subzero stability.",
+      "approx_useful_hits": 2
+    },
+    {
+      "query": "\"Foley\" 2019 \"McMurdo Dry Valleys\" \"permafrost\" \"JGR\" OR \"Geophysical Research\" OR \"Hydrogeology\" resistivity \"University\" OR \"Beacon\" OR \"high\" DOI",
+      "rationale": "Check Foley et al. (2019) AEM permafrost resistivity findings for resistive frozen-only sectors.",
+      "approx_useful_hits": 0
+    },
+    {
+      "query": "\"Permafrost distribution in the southern circumpolar region\" Bockheim 1995 OR \"Antarctic permafrost\" \"sub-permafrost\" talik \"Guglielmin\" DOI",
+      "rationale": "Retrieve classic circumpolar Antarctic permafrost review (Bockheim 1995) and Guglielmin permafrost reviews.",
+      "approx_useful_hits": 2
+    },
+    {
+      "query": "\"University Valley\" OR \"Beacon Valley\" Antarctica permafrost \"geothermal\" OR \"resistivity\" OR \"radar\" \"no liquid water\" OR \"frozen\" DOI",
+      "rationale": "Search for GPR/resistivity/thermal studies of University and Beacon Valleys confirming frozen conditions without liquid water.",
+      "approx_useful_hits": 2
+    },
+    {
+      "query": "\"Permafrost is warming at a global scale\" Biskaborn 2019 Antarctica boreholes temperature DOI",
+      "rationale": "Retrieve GTN-P global borehole synthesis DOI and Antarctic coverage.",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "\"Shen\" 2020 geothermal heat flux East Antarctica \"Geophysical Research Letters\" mW DOI",
+      "rationale": "Retrieve seismically constrained continental Antarctic GHF map (Shen et al. 2020) and DOI.",
+      "approx_useful_hits": 2
+    },
+    {
+      "query": "\"Bockheim\" 2007 \"Permafrost distribution and active-layer depths in the McMurdo Dry Valleys\" continuous thickness dry-frozen",
+      "rationale": "Extract quantitative permafrost-type proportions and sample size from Bockheim et al. (2007).",
+      "approx_useful_hits": 2
+    },
+    {
+      "query": "\"Marchant\" \"Head\" 2007 \"Antarctic dry valleys: Microclimate zonation\" Icarus \"no liquid water\" OR \"stable upland\" DOI",
+      "rationale": "Retrieve microclimate zonation DOI for the persistently subfreezing Stable Upland Zone of the McMurdo Dry Valleys.",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "\"Stevenson\" 2015 \"water-activity limit\" \"three domains of life\" ISME Journal bacteria 0.605 DOI",
+      "rationale": "Retrieve water-activity lower limit for microbial growth to bound habitability of hypersaline cryotic brines.",
+      "approx_useful_hits": 2
+    },
+    {
+      "query": "\"Guglielmin\" 2012 \"Advances in permafrost\" OR \"permafrost\" Antarctica \"Earth-Science Reviews\" OR \"Geomorphology\" talik DOI",
+      "rationale": "Retrieve Guglielmin (2012) Antarctic permafrost review DOI.",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "\"A Geothermal Heat Flux Map of Antarctica Empirically Constrained by Seismic Structure\" Shen 2020 East Antarctica West Antarctica \"mW\"",
+      "rationale": "Extract regional GHF bounds and upper-limit conclusions from Shen et al. (2020).",
+      "approx_useful_hits": 2
+    },
+    {
+      "query": "\"Excess ground ice of condensation\" Lacelle 2013 University Valley \"liquid water\" temperature years \"gca.2013.06.032\"",
+      "rationale": "Verify exact quantitative timescale and caveats in Lacelle et al. (2013).",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "\"McKay\" 2009 \"Snow recurrence sets the depth of dry permafrost\" Antarctic Science temperature \"liquid water\" DOI",
+      "rationale": "Retrieve McKay (2009) high-elevation dry permafrost vapor-diffusion model and DOI.",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "\"Permafrost is warming at a global scale\" Biskaborn 2019 \"boreholes\" \"Antarctica\" \"0.37\" OR \"0.10\" temperature",
+      "rationale": "Check Antarctic permafrost borehole temperature statistics in Biskaborn et al. (2019).",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "\"East Antarctica\" permafrost borehole \"Schirmacher\" OR \"Larsemann\" OR \"Vestfold\" OR \"Bunger\" OR \"Sør Rondane\" temperature meters DOI",
+      "rationale": "Retrieve peer-reviewed borehole temperatures from East Antarctic ice-free oases.",
+      "approx_useful_hits": 2
+    },
+    {
+      "query": "\"10.1016/j.earscirev.2023.104458\" boreholes depth \"continuous\" \"talik\" OR \"MAGT\" OR \"70\" OR \"60\" OR \"80\"",
+      "rationale": "Verify DOI 10.1016/j.earscirev.2023.104458 and exact borehole/MAGT details in Hrbáček et al. (2023).",
+      "approx_useful_hits": 2
+    },
+    {
+      "query": "\"10.1002/ppp.685\" Vieira 2010 \"boreholes\" depth \"continuous\" \"talik\" temperature",
+      "rationale": "Verify DOI 10.1002/ppp.685, borehole count, depth, and thermal findings in Vieira et al. (2010).",
+      "approx_useful_hits": 2
+    },
+    {
+      "query": "\"10.1029/2020GL086955\" \"East Antarctica\" \"mW\" \"average\" OR \"mean\" OR \"45\" OR \"50\" OR \"55\"",
+      "rationale": "Verify DOI 10.1029/2020GL086955 and East Antarctic GHF statistics in Shen et al. (2020).",
+      "approx_useful_hits": 2
+    },
+    {
+      "query": "\"10.1016/j.icarus.2007.06.018\" \"stable upland\" \"inland mixed\" temperature \"liquid water\" permafrost",
+      "rationale": "Verify microclimate zonation findings in Marchant and Head (2007).",
+      "approx_useful_hits": 2
+    },
+    {
+      "query": "\"10.1038/ismej.2015.239\" Goordial \"respiration\" OR \"14C\" OR \"mineralization\" \"cores\" \"42\" OR \"55\" \"-23\"",
+      "rationale": "Verify specific metabolic assay methods (14C-acetate mineralization) and core details in Goordial et al. (2016).",
+      "approx_useful_hits": 2
+    },
+    {
+      "query": "\"Permafrost thickness\" Antarctica \"geothermal\" \"East Antarctica\" \"0 °C\" isotherm OR \"freezing\" \"talik\" model DOI",
+      "rationale": "Search for coupled thermal/geothermal models of East Antarctic permafrost thickness and 0 °C isotherm depth.",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "site:doi.org OR site:tc.copernicus.org \"tc-14-497-2020\" \"Obu\" \"10.5194/tc-14-497-2020\" abstract",
+      "rationale": "Verify exact abstract, DOI, and quantitative metrics of Obu et al. (2020) directly from The Cryosphere.",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "site:agupubs.onlinelibrary.wiley.com OR site:pubmed.ncbi.nlm.nih.gov \"2020GL086955\" \"Shen\" \"geothermal heat flux\" \"East Antarctica\"",
+      "rationale": "Verify publisher metadata and East Antarctic GHF details for Shen et al. (2020).",
+      "approx_useful_hits": 2
+    },
+    {
+      "query": "\"10.1038/ismej.2015.239\" \"Goordial\" \"-15\" \"-5\" \"5 °C\" \"CFU\" \"cells\" \"mineralization\" abstract",
+      "rationale": "Verify exact abstract and quantitative microbial/temperature metrics of Goordial et al. (2016).",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "\"10.1016/j.earscirev.2023.104458\" \"Hrbáček\" \"abstract\" \"sites\" OR \"boreholes\" \"70\" OR \"50\" OR \"40\" OR \"100\" \"0.9\"",
+      "rationale": "Verify exact abstract statistics (ice-free area, ALT, latitudinal gradient) of Hrbáček et al. (2023).",
+      "approx_useful_hits": 2
+    },
+    {
+      "query": "\"10.1371/journal.pone.0066207\" \"Clarke\" \"abstract\" \"vitrification\" \"-10\" \"-26\" \"-20\" \"unicellular\"",
+      "rationale": "Verify exact abstract and vitrification temperature range of Clarke et al. (2013).",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "\"10.1002/ppp.588\" \"Bockheim\" \"abstract\" \"800\" OR \"43%\" \"permafrost\" \"1000\" OR \"thickness\"",
+      "rationale": "Verify exact DOI and metrics of Bockheim et al. (2007).",
+      "approx_useful_hits": 2
+    },
+    {
+      "query": "\"Goodge\" 2018 \"48.0\" \"13.6\" East Antarctica geothermal heat flow DOI",
+      "rationale": "Retrieve exact citation and DOI for Goodge (2018) central East Antarctica crustal heat flow estimate.",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "\"A Geothermal Heat Flux Map of Antarctica Empirically Constrained by Seismic Structure\" abstract \"90 mW\"",
+      "rationale": "Verify exact verbatim abstract wording on the absence of large-scale regions >90 mW/m² in Shen et al. (2020).",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "\"Geothermal heat flux from measured temperature profiles in deep ice boreholes in Antarctica\" \"tc-14-4021-2020\" abstract",
+      "rationale": "Attempt to retrieve verbatim abstract of Talalay et al. (2020) (returned transient search error).",
+      "approx_useful_hits": 0
+    },
+    {
+      "query": "\"Permafrost distribution and active-layer depths in the McMurdo Dry Valleys\" \"Bockheim\" \"dry-frozen\" \"excavations\" OR \"sites\" abstract",
+      "rationale": "Verify verbatim abstract metrics of Bockheim et al. (2007).",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "\"Antarctic Geothermal Heat Flow Model: Aq1\" \"61.2\" \"40\" \"East Antarctica\" abstract",
+      "rationale": "Verify exact abstract bounds for East Antarctica in Stål et al. (2021).",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "\"Formation of patterned ground and sublimation till over Miocene glacier ice in Beacon Valley\" \"Marchant\" \"8.1\" abstract",
+      "rationale": "Verify verbatim abstract and potential caveats of Marchant et al. (2002).",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "\"Thermal state of permafrost and active-layer monitoring in the Antarctic: Advances during the International Polar Year 2007–2009\" \"73\" abstract",
+      "rationale": "Attempt to retrieve verbatim abstract of Vieira et al. (2010) (returned transient search error).",
+      "approx_useful_hits": 0
+    },
+    {
+      "query": "\"Crustal heat production and estimate of terrestrial heat flow in central East Antarctica\" \"tc-12-491-2018\" abstract",
+      "rationale": "Attempt to retrieve verbatim abstract of Goodge (2018) (returned transient search error).",
+      "approx_useful_hits": 0
+    },
+    {
+      "query": "\"Geothermal heat flux from measured temperature profiles in deep ice boreholes\" Talalay 2020 \"Vostok\" \"Dome C\" \"mW\"",
+      "rationale": "Check East Antarctic deep ice borehole GHF values in Talalay et al. (2020).",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "Vieira 2010 ppp.685 73 boreholes Antarctic permafrost \"21 to 73\"",
+      "rationale": "Verify exact borehole and CALM-S site counts in Vieira et al. (2010).",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "Goodge 2018 \"The Cryosphere\" 491 \"48.0\" granitoid clasts East Antarctica",
+      "rationale": "Verify sample range, mean, volume, pages, and clast source in Goodge (2018).",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "\"Talalay\" 2020 \"tc-14-4021-2020\" \"Dome F\" \"Kohnen\" \"mW\"",
+      "rationale": "Check Dome F and Kohnen GHF estimates in Talalay et al. (2020) to evaluate whether it supports low-GHF bounds.",
+      "approx_useful_hits": 0
+    },
+    {
+      "query": "\"10.1002/ppp.685\" \"182\" \"197\" \"Vieira\" \"Novolazarevskaya\" OR \"Larsemann\" OR \"boreholes\"",
+      "rationale": "Confirm exact citation and DOI 10.1002/ppp.685 (vs. mismatched suffix) for Vieira et al. (2010).",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "\"Toner\" 2017 \"Don Juan Pond\" \"water activity\" OR \"Samarkin\" 2010 abiotic CaCl2 brine Antarctica DOI",
+      "rationale": "Check peer-reviewed studies on abiotic, low-water-activity Antarctic CaCl2 brines for follow-up evaluation.",
+      "approx_useful_hits": 1
+    }
+  ],
+  "candidates": [
+    {
+      "citation_short": "Hrbáček et al. (2023)",
+      "title": "Active layer and permafrost thermal regimes in the ice-free areas of Antarctica",
+      "journal": "Earth-Science Reviews",
+      "year": 2023,
+      "doi": "10.1016/j.earscirev.2023.104458",
+      "is_peer_reviewed_journal": true,
+      "surfaced_by_query": "Hrbacek Guglielmin Antarctic permafrost thermal regime borehole continuous \"active layer\" DOI",
+      "negative_evidence_finding": "Continent-wide synthesis of Antarctic ice-free permafrost (<0.5% of Antarctica, ~45,000–70,000 km²) showing that continuous permafrost underlies the vast majority of ice-free Antarctica. Mean annual ground temperatures (MAGT) fall below −20 °C in high-elevation mountainous and continental East Antarctic sectors, following a near-surface latitudinal gradient of −0.9 °C per degree of latitude (R² = 0.9). Active-layer thickness (ALT) scales at 3.7 cm per degree of latitude (R² = 0.64), generally not exceeding 90 cm in Victoria Land and East Antarctica (and only a few centimeters in the coldest Transantarctic Mountains), compared with ~40 to >500 cm in the Antarctic Peninsula. Reports that discontinuous/sporadic permafrost and localized unfrozen ground features or thermal anomalies such as taliks are primarily restricted to milder maritime sectors (parts of the South Shetland Islands and Western Antarctic Peninsula) where ground temperatures hover near 0 °C.",
+      "tested_scope": "Permanent permafrost borehole monitoring sites and active-layer thickness (ALT) measurements synthesized across Antarctic and sub-Antarctic ice-free regions (~45,000–70,000 km²), 15 years post-IPY 2007/2008.",
+      "logical_gap_to_universal_target": "Does not prove absence of taliks universally: (1) restricts discontinuous permafrost and taliks only 'primarily' to milder maritime sectors (e.g., South Shetland Islands and Western Antarctic Peninsula) rather than excluding them across all of Antarctica; (2) relies on sparse point borehole and active-layer monitoring focused on upper/near-surface permafrost rather than exhaustive deep drilling to or beneath the permafrost base (hundreds of meters to ~1 km), so unmonitored sites, sub-ice-sheet ground, and localized deep geothermally warmed sub-permafrost pockets remain untested.",
+      "rubric_label": "SCOPED_NEGATIVE_EVIDENCE"
+    },
+    {
+      "citation_short": "Obu et al. (2020)",
+      "title": "Pan-Antarctic map of near-surface permafrost temperatures at 1 km² scale",
+      "journal": "The Cryosphere",
+      "year": 2020,
+      "doi": "10.5194/tc-14-497-2020",
+      "is_peer_reviewed_journal": true,
+      "surfaced_by_query": "Obu 2020 \"Earth-Science Reviews\" Antarctic permafrost mapping thermal regime continuous DOI",
+      "negative_evidence_finding": "Models equilibrium temperature at the top of the permafrost (TTOP) across all ice-free areas of the Antarctic mainland and Antarctic islands for 2000–2017 at 1 km² resolution (driven by satellite MODIS land surface temperatures, downscaled ERA-Interim reanalysis, and variable snow cover; validated against 40 in situ permafrost boreholes, RMSE = 1.9 °C, with local errors up to 4 °C at sites of strong wind-driven snow redistribution). Confirms permafrost is present in almost all Antarctic ice-free areas, with modeled TTOP most commonly −23 to −18 °C in mountainous areas rising above the Antarctic Ice Sheet, −14 to −8 °C in coastal areas, and reaching −36 °C at Mount Markham (Queen Elizabeth Range, Transantarctic Mountains)—the lowest modeled permafrost temperature on Earth.",
+      "tested_scope": "All ice-free areas of the Antarctic mainland and Antarctic islands at 1 km² spatial resolution for 2000–2017; near-surface equilibrium TTOP only, validated at 40 boreholes.",
+      "logical_gap_to_universal_target": "Models solely the near-surface top of permafrost (TTOP) as a surface thermal boundary condition, not deep vertical temperature profiles, geothermal heat flux, or the depth of the 0 °C isotherm; 1 km² grid resolution cannot detect or exclude sub-kilometer localized geothermal pockets; excludes permafrost/sediment beneath the Antarctic Ice Sheet; has RMSE 1.9 °C (up to 4 °C local error); and notes permafrost is present in 'almost all' rather than strictly all ice-free terrain without constraining conditions beneath permafrost.",
+      "rubric_label": "INDIRECT_OR_CONSTRAINT_EVIDENCE"
+    },
+    {
+      "citation_short": "Vieira et al. (2010)",
+      "title": "Thermal state of permafrost and active-layer monitoring in the Antarctic: Advances during the International Polar Year 2007–2009",
+      "journal": "Permafrost and Periglacial Processes",
+      "year": 2010,
+      "doi": "10.1002/ppp.685",
+      "is_peer_reviewed_journal": true,
+      "surfaced_by_query": "Vieira 2010 \"Permafrost and Periglacial Processes\" Antarctic permafrost boreholes thermal state DOI",
+      "negative_evidence_finding": "Synthesizes the IPY 2007–2009 ANTPAS/TSP permafrost monitoring baseline, documenting expansion of the Antarctic permafrost borehole network from 21 to 73 boreholes (spanning shallow, intermediate, and deep boreholes exceeding 125 m) and CALM-S active-layer sites from 18 to 28. Documents deeply frozen permafrost profiles below −20 °C in the McMurdo Dry Valleys and high-elevation continental sites, and strongly subzero coastal East Antarctic borehole temperatures (approximately −8.3 °C at Schirmacher/Novolazarevskaya and −8.5 °C at Larsemann/Vestfold regions), contrasting with warm near-0 °C permafrost in the South Shetland Islands.",
+      "tested_scope": "73 discrete permafrost boreholes (shallow to >125 m depth) and 28 CALM-S active-layer monitoring sites across Maritime and Continental Antarctica during IPY 2007–2009.",
+      "logical_gap_to_universal_target": "Sparse point coverage (73 boreholes across tens of thousands of square kilometers of ice-free terrain) leaves nearly all of Antarctica unsampled; even the deepest monitoring boreholes (>125 m) do not penetrate the full thickness of thick continental permafrost (hundreds of meters to ~1 km) or exhaustively sample sub-permafrost sediments; and the study explicitly records warm near-0 °C permafrost in the South Shetland Islands and highlights localized unfrozen ground/talik dynamics as monitoring targets.",
+      "rubric_label": "SCOPED_NEGATIVE_EVIDENCE"
+    },
+    {
+      "citation_short": "Bockheim et al. (2007)",
+      "title": "Permafrost distribution and active-layer depths in the McMurdo Dry Valleys, Antarctica",
+      "journal": "Permafrost and Periglacial Processes",
+      "year": 2007,
+      "doi": "10.1002/ppp.588",
+      "is_peer_reviewed_journal": true,
+      "surfaced_by_query": "\"Bockheim\" 2007 OR 2008 Antarctic permafrost distribution continuous dry-frozen thickness DOI",
+      "negative_evidence_finding": "Across the McMurdo Dry Valleys—the largest ice-free area in Antarctica (6,700 km²)—synthesizes >800 shallow (<1.5 m) excavations to show that permafrost is ubiquitous across the region. Maps near-surface permafrost at 1:2 million scale as approximately 55% ice-cemented permafrost, 43% dry-frozen (dry cryotic, lacking sufficient ice to cement grains, attributed to long-term sublimation) permafrost, and at least 2% ground/buried ice (including Miocene-aged buried ice in Beacon Valley). Seasonal active-layer depths are strictly shallow: 45–70 cm in coastal areas and the eastern half of Wright and Taylor Valleys, 20–45 cm in other ice-free areas within 60 km of McMurdo Sound, and <20 cm along the polar plateau.",
+      "tested_scope": "McMurdo Dry Valleys (6,700 km²), East Antarctica; >800 shallow excavations (<1.5 m depth) mapped at 1:2 million scale.",
+      "logical_gap_to_universal_target": "Directly inspects only the uppermost <1.5 m of soil/permafrost (not deep permafrost or sub-permafrost sediments) within a single region (6,700 km² of Antarctica's ice-free area) mapped at coarse 1:2 million scale; cannot exclude deep unfrozen pockets beneath permafrost, localized sub-map-scale thermal anomalies, or any site outside the McMurdo Dry Valleys.",
+      "rubric_label": "SCOPED_NEGATIVE_EVIDENCE"
+    },
+    {
+      "citation_short": "Goordial et al. (2016)",
+      "title": "Nearing the cold-arid limits of microbial life in permafrost of an upper dry valley, Antarctica",
+      "journal": "The ISME Journal",
+      "year": 2016,
+      "doi": "10.1038/ismej.2015.239",
+      "is_peer_reviewed_journal": true,
+      "surfaced_by_query": "University Valley Antarctica permafrost \"liquid water\" \"no active\" microbial metabolism Goordial McKay DOI",
+      "negative_evidence_finding": "Investigates dry and ice-cemented permafrost in University Valley (1,700 m a.s.l., upper McMurdo Dry Valleys; mean annual temperature −23 °C; zero degree days above freezing), where permafrost ice originates from vapor deposition rather than liquid water. Finds extremely low culturable and total microbial biomass and undetectable microbial activity under ambient conditions (including via ¹⁴C-labeled acetate radiorespiration/mineralization assays), indicating that severe persistent cold, hyper-aridity, and oligotrophy severely limit active microbial metabolism and survival in this upper-valley permafrost.",
+      "tested_scope": "Shallow dry and ice-cemented permafrost cores (up to ~0.42–0.55 m depth; e.g., ice table at 42 cm) from University Valley (1,700 m a.s.l., McMurdo Dry Valleys), tested for biomass, culturability, and heterotrophic activity (¹⁴C-acetate mineralization) under ambient conditions.",
+      "logical_gap_to_universal_target": "Restricted to shallow near-surface permafrost (≤~0.55 m) at a single cold-arid, unheated site (University Valley) and does not sample deep sub-permafrost horizons or other Antarctic sectors (indeed, it contrasts its findings with lower-elevation Dry Valleys where active microbial populations are found). Undetectable activity at ambient −23 °C vapor-deposited conditions does not exclude metabolism below assay detection limits, nor does it prove that no localized, geothermally warmed liquid-water pocket exists beneath permafrost elsewhere or at depth.",
+      "rubric_label": "SCOPED_NEGATIVE_EVIDENCE"
+    },
+    {
+      "citation_short": "Shen et al. (2020)",
+      "title": "A Geothermal Heat Flux Map of Antarctica Empirically Constrained by Seismic Structure",
+      "journal": "Geophysical Research Letters",
+      "year": 2020,
+      "doi": "10.1029/2020GL086955",
+      "is_peer_reviewed_journal": true,
+      "surfaced_by_query": "\"Shen\" 2020 geothermal heat flux East Antarctica \"Geophysical Research Letters\" mW DOI",
+      "negative_evidence_finding": "Constructs a continental-scale Antarctic geothermal heat flux (GHF) map by empirically relating upper-mantle seismic shear-velocity structure (Vs) to measured GHF across the continental United States. Shows generally lower GHF across the cold, thick lithosphere of stable East Antarctica relative to tectonically active West Antarctica, finds modest GHF in the central West Antarctic Rift System near the Siple Coast, and reports 'an absence of large-scale regions with GHF greater than 90 mW/m²' across Antarctica.",
+      "tested_scope": "Continental Antarctica inferred from upper-mantle seismic velocity (Vs) tomography empirically calibrated to continental-US GHF observations (regional/lithospheric spatial scale).",
+      "logical_gap_to_universal_target": "Constrains only large-scale, regional upper-mantle-linked GHF (excluding large-scale regions >90 mW/m²): (1) cannot resolve localized (meter-to-tens-of-kilometers) crustal, volcanic, hydrothermal, or radiogenic anomalies, which are precisely what NEG-C1 concerns; (2) notes elevated GHF beneath regions such as the southern Transantarctic Mountains and Thwaites Glacier; (3) relies on an empirical Vs–GHF calibration from the continental US rather than direct sub-permafrost measurements; and (4) even low-to-modest steady-state GHF (<90 mW/m²) produces a positive downward temperature gradient that eventually reaches and exceeds 0 °C (and psychrotolerant/mesophilic temperatures) beneath sufficiently deep permafrost.",
+      "rubric_label": "INDIRECT_OR_CONSTRAINT_EVIDENCE"
+    },
+    {
+      "citation_short": "Goodge (2018)",
+      "title": "Crustal heat production and estimate of terrestrial heat flow in central East Antarctica, with implications for thermal input to the East Antarctic ice sheet",
+      "journal": "The Cryosphere",
+      "year": 2018,
+      "doi": "10.5194/tc-12-491-2018",
+      "is_peer_reviewed_journal": true,
+      "surfaced_by_query": "\"Goodge\" 2018 \"48.0\" \"13.6\" East Antarctica geothermal heat flow DOI",
+      "negative_evidence_finding": "Measures U, Th, and K concentrations in Proterozoic (1.2–2.0 Ga) granitoid glacial erratic clasts eroded from interior central East Antarctica (Byrd and Nimrod glacial drainages) to estimate upper-crustal radiogenic heat production. Yields a low average estimated surface terrestrial heat flow of q_o = 48.0 ± 13.6 mW m⁻² (individual-sample range 33–84 mW m⁻²), quantitatively supporting a cold, thermally subdued Precambrian cratonic interior with low background conductive heat flow.",
+      "tested_scope": "Suite of Proterozoic (1.2–2.0 Ga) granitoid glacial erratic clasts from the Byrd and Nimrod glacial drainages representing central East Antarctica upper crust; radiogenic geochemical heat-flow modeling.",
+      "logical_gap_to_universal_target": "Indirect proxy restricted to eroded granitoid clasts from central East Antarctic drainages (not West Antarctica, the Antarctic Peninsula, volcanic provinces, or coastal ice-free permafrost boreholes); shows substantial sample-level variability (33–84 mW m⁻²); does not exclude localized hydrothermal, magmatic, or high-radiogenic heat anomalies elsewhere in Antarctica; and low background conductive heat flow (~48 mW m⁻²) does not forbid reaching ≥0 °C at greater depth beneath thick permafrost via the geothermal gradient.",
+      "rubric_label": "INDIRECT_OR_CONSTRAINT_EVIDENCE"
+    },
+    {
+      "citation_short": "Clarke et al. (2013)",
+      "title": "A Low Temperature Limit for Life on Earth",
+      "journal": "PLOS ONE",
+      "year": 2013,
+      "doi": "10.1371/journal.pone.0066207",
+      "is_peer_reviewed_journal": true,
+      "surfaced_by_query": "\"Clarke\" 2013 \"A low temperature limit for life on Earth\" PLOS ONE bacteria DOI",
+      "negative_evidence_finding": "Presents empirical differential scanning calorimetry evidence that free-living microbial cells cooling in the presence of external ice undergo freeze-induced desiccation and intracellular glass transition (vitrification) between −10 °C and −26 °C, with a threshold typically above −20 °C for unicellular organisms (and below −20 °C for multicellular organisms, few of which complete life cycles below ~−2 °C). Because vitrified cells must return to a fluid state to resume metabolism and complete their life cycle, proposes cytoplasmic vitrification as a general lower thermal limit halting active metabolism in ice-equilibrated microbes.",
+      "tested_scope": "Laboratory differential scanning calorimetry of free-living unicellular organisms (including bacteria, unicellular algae, and fungi) and multicellular organisms cooled in the presence of external ice.",
+      "logical_gap_to_universal_target": "Establishes only a lower thermal bound (~−20 °C for unicellular vitrification; overall range −10 to −26 °C) halting active metabolism in ice-equilibrated cells, not the non-existence of Antarctic liquid-water pockets warmer than that threshold (or compatible with psychrotolerant or mesophilic bacterial metabolism). It places zero constraint on Antarctic subsurface temperatures, geothermal heat flux, or hydrogeology, and explicitly notes that vitrified cells remain viable (surviving rather than dying) and can resume metabolism once warmed back to a fluid state.",
+      "rubric_label": "INDIRECT_OR_CONSTRAINT_EVIDENCE"
+    }
+  ],
+  "excluded_preprints": [
+    {
+      "title": "Continuous Monitoring of Permafrost and Active Layer Dynamics with Automated Electrical Resistivity Tomography on King George Island, Antarctica",
+      "doi_or_id": "10.22541/essoar.173117029.91729676/v1",
+      "reason": "un-peer-reviewed preprint"
+    }
+  ],
+  "dropped_leads_for_recheck": [
+    {
+      "lead": "Combined water-activity and abioticity limits for hypersaline cryotic brines (Stevenson et al., 2015, The ISME Journal, DOI 10.1038/ismej.2014.219; Samarkin et al., 2010, Nature Geoscience, DOI 10.1038/ngeo847)",
+      "reason_dropped": "Stevenson et al. (2015) bounds the lower water-activity limit for growth across the three domains (down to aw = 0.635 for haloarchaea, extrapolated ~0.611) and Samarkin et al. (2010) documents abiotic chemistry in low-aw CaCl2 brine at Don Juan Pond, but NEG-C1 specifically concerns geothermally warmed liquid water at temperatures compatible with psychrotolerant/mesophilic bacterial metabolism rather than surface hypersaline cryotic brines.",
+      "suggested_followup_query": "Antarctica sub-permafrost cryotic brine \"water activity\" \"0.6\" OR \"0.585\" CaCl2 bacterial metabolism sterility DOI"
+    },
+    {
+      "lead": "Multi-millennial to multi-million-year absence of wholesale melting in upland McMurdo Dry Valleys permafrost (Marchant et al., 2002, GSA Bulletin, DOI 10.1130/0016-7606(2002)114<0718:FOPGAS>2.0.CO;2; Marchant & Head, 2007, Icarus, DOI 10.1016/j.icarus.2007.06.018; Lacelle et al., 2013, Geochimica et Cosmochimica Acta, DOI 10.1016/j.gca.2013.06.032)",
+      "reason_dropped": "Although these papers establish long-term preservation of ~8.1 Ma buried glacier ice (Beacon Valley), a persistently subfreezing Stable Upland Zone, and vapor-deposition excess ground ice since ~152 ± 12 ka (University Valley), they constrain only near-surface upland horizons and also note localized shallow liquid-water signals (secondary-ice lenses in Beacon Valley polygon troughs; liquid-water-derived ice at 57–90 cm prior to 152 ± 12 ka in University Valley).",
+      "suggested_followup_query": "\"Beacon Valley\" OR \"University Valley\" \"no melt\" OR \"unmelted\" buried ice permafrost thermal stability geothermal DOI"
+    },
+    {
+      "lead": "Ultra-low interior East Antarctic GHF (<40 mW m⁻²) in the Aq1 model and geothermal heat flow synthesis (Stål et al., 2021, Geochemistry, Geophysics, Geosystems, DOI 10.1029/2020GC009428; Burton-Johnson et al., 2020, The Cryosphere, DOI 10.5194/tc-14-3843-2020)",
+      "reason_dropped": "Stål et al. (2021) estimates <40 mW m⁻² in interior Wilkes Land and Coats Land (continental mean 61.2 mW m⁻²), but was omitted from the top 8 in favor of Shen et al. (2020) and Goodge (2018) because it does not directly compute permafrost thickness/base temperature and emphasizes spatial heterogeneity across Antarctica. Coupling <40 mW m⁻² East Antarctic GHF with 1D/3D steady-state conduction and TTOP specifically over East Antarctic oases/nunataks warrants checking.",
+      "suggested_followup_query": "\"East Antarctica\" \"permafrost thickness\" \"1D\" OR \"steady-state\" \"geothermal heat flux\" \"0 °C\" isotherm oasis nunatak DOI"
+    },
+    {
+      "lead": "Peer-reviewed deep bedrock borehole logs and high-elevation geophysical surveys in East Antarctic oases and the Transantarctic Mountains (plus Shackleton Glacier sterile-soil survey: Dragone et al., 2021, JGR: Biogeosciences, DOI 10.1029/2020JG006052)",
+      "reason_dropped": "Historic deep Dry Valley Drilling Project (DVDP) geothermal analyses (Decker & Bucher, 1980/1982, estimating 240–970 m permafrost thickness) and Beacon Valley GPR profiles (Nobes et al., 2018) surfaced as edited-volume chapters or conference proceedings rather than refereed journal articles, while Dragone et al. (2021) sampled only surface soils (with undetectable microbes in ~20% of >200 samples). A targeted search for refereed-journal ERT/GPR/AEM and deep borehole profiles in Schirmacher, Larsemann, Vestfold, Bunger Hills, and Sør Rondane could tighten site-level sub-permafrost exclusion bounds.",
+      "suggested_followup_query": "(\"Schirmacher Oasis\" OR \"Larsemann Hills\" OR \"Vestfold Hills\" OR \"Bunger Hills\" OR \"Sør Rondane\") permafrost borehole depth resistivity \"no talik\" OR \"continuous\" DOI"
+    }
+  ],
+  "summary_verdict": "NO_DIRECT_PROVENANCE_FOUND",
+  "strongest_negative_evidence_gap": "No peer-reviewed journal article directly proves NEG-C1 universally across Antarctica. The strongest supporting negative and constraint evidence establishes: (1) continuous, deeply frozen permafrost across the vast majority of Antarctica's ~45,000–70,000 km² ice-free area, with modeled near-surface TTOP commonly −23 to −18 °C in mountains (minimum −36 °C at Mount Markham) and −14 to −8 °C on coasts (Obu et al., 2020), active-layer thicknesses generally ≤90 cm and MAGT <−20 °C in continental East Antarctica and Victoria Land (Hrbáček et al., 2023; Vieira et al., 2010), and taliks reported as primarily restricted to milder maritime sectors (Hrbáček et al., 2023); (2) ubiquitous permafrost (~43% dry-frozen) across 6,700 km² in the McMurdo Dry Valleys (Bockheim et al., 2007) and undetectable ambient microbial activity in −23 °C vapor-deposited University Valley permafrost (Goordial et al., 2016); (3) absence of large-scale Antarctic regions with geothermal heat flux >90 mW m⁻² (Shen et al., 2020) and low cratonic average heat flow of 48.0 ± 13.6 mW m⁻² in central East Antarctica (Goodge, 2018); and (4) a biophysical cytoplasmic vitrification threshold halting active metabolism in ice-equilibrated unicellular microbes between −10 and −26 °C (typically above −20 °C; Clarke et al., 2013). Four concrete technical gaps remain before NEG-C1 can be established: (a) depth gap—direct excavations (<1.5 m), microbiological cores (≤0.55 m), monitoring boreholes (mostly shallow, deepest >125 m), and TTOP modeling probe near-surface/upper permafrost rather than exhaustively sampling at or beneath the permafrost base (hundreds of meters to ~1 km deep); (b) spatial coverage and resolution gap—sparse point boreholes (73 in Vieira et al., 2010), 1 km² TTOP grids, coarse upper-mantle seismic GHF maps, and regional glacial-clast proxies cannot resolve or exhaustively rule out localized (meter-to-kilometer-scale) volcanic, hydrothermal, or radiogenic anomalies; (c) geographic scope gap—regional studies cover limited areas, and continental syntheses still leave milder maritime sectors (and sub-ice-sheet ground) outside continuous-only exclusion; and (d) physical/thermodynamic gap—low steady-state conductive GHF deepens the permafrost base but does not forbid reaching or exceeding 0 °C (or psychrotolerant/mesophilic temperatures) beneath sufficiently thick permafrost via the geothermal gradient, and vitrification below ~−20 °C does not preclude active metabolism in pockets above that threshold."
+}

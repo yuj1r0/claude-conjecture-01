@@ -1,0 +1,263 @@
+{
+  "agent_id": "SPEC-C3",
+  "target_id": "NEG-C3",
+  "queries_executed": [
+    {
+      "query": "\"Codetta\" \"Shulgina\" \"alternative genetic codes\" \"GAA\" glutamate bacteria",
+      "rationale": "Locate large-scale bacterial genetic code screens testing whether GAA is universally decoded as glutamate.",
+      "approx_useful_hits": 2
+    },
+    {
+      "query": "\"GAA\" codon reassignment bacteria \"sense codon\" survey",
+      "rationale": "Search for surveys of bacterial sense-codon reassignment showing GAA invariance or reassignment barriers.",
+      "approx_useful_hits": 2
+    },
+    {
+      "query": "\"tRNAscan-SE\" \"GtRNAdb\" bacterial tRNA length \"D-loop\" distribution atypical",
+      "rationale": "Search genomic tRNA surveys constraining bacterial tRNA length and D-loop size.",
+      "approx_useful_hits": 3
+    },
+    {
+      "query": "\"leucyl-tRNA synthetase\" paralog OR duplication Actinobacteria OR bacteria genome survey",
+      "rationale": "Search for genome-wide bacterial/actinobacterial surveys demonstrating single-copy LeuRS stability or absence of extra paralogs.",
+      "approx_useful_hits": 2
+    },
+    {
+      "query": "Shulgina Eddy 2021 eLife \"250,000 genomes\" doi \"GAA\" OR \"Actinobacteria\" OR \"sense codon\"",
+      "rationale": "Retrieve exact DOI, scope, and GAA/Actinobacteria findings of the Codetta prokaryotic screen.",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "site:elifesciences.org/articles/71402 \"non-standard\" OR \"selenocysteine\" OR \"pyrrolysine\" OR \"Actinobacteria\" OR \"20 canonical\"",
+      "rationale": "Verify Codetta's exact methodological scope and exclusion of non-canonical amino acids.",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "Shulgina Eddy 2021 eLife 71402 supplementary \"Actinobacteria\" \"251,571\" how many bacteria how many archaea \"unassigned\"",
+      "rationale": "Verify exact total and dereplicated bacterial/archaeal genome counts in Shulgina & Eddy (2021).",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "\"Melnykov\" OR \"Ambrogelly\" OR \"Santesmasses\" OR \"Mariotti\" \"23rd amino acid\" OR \"genetic code\" bacteria doi",
+      "rationale": "Search for peer-reviewed screens for alternative bacterial genetic codes and a 23rd genetically encoded amino acid.",
+      "approx_useful_hits": 3
+    },
+    {
+      "query": "How many genomes were screened in Melnykov 2026 PNAS KACI e2610659123 and which codons were reassigned",
+      "rationale": "Extract exact reassigned codons and scope from Melnykov (2026) PNAS.",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "site:pnas.org \"e2610659123\" \"assemblies\" OR \"200,000\" OR \"KACI\"",
+      "rationale": "Verify KACI benchmarking concordance and genome counts directly from PNAS.",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "In Melnykov 2026 PNAS e2610659123 did KACI analyze 3.15 million assemblies and does it only predict the 20 standard amino acids",
+      "rationale": "Confirm exact ~3.15 million assembly count and whether KACI is restricted to the 20 canonical amino acids.",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "Lobanov Gladyshev \"23rd amino acid\" OR \"twenty-third amino acid\" OR \"novel amino acid\" selenocysteine pyrrolysine doi",
+      "rationale": "Locate peer-reviewed Lobanov et al. null survey for a 23rd genetically encoded amino acid.",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "\"10.1016/j.tig.2006.05.002\" Lobanov \"twenty third amino acid\" number of genomes results",
+      "rationale": "Verify exact genome counts and negative findings in Lobanov et al. (2006).",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "\"Mining prokaryotic genomes for unknown amino acids: a stop-codon-based approach\" Fujita doi genomes",
+      "rationale": "Retrieve exact DOI and bibliographic metadata for Fujita et al. (2007).",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "How many prokaryotic genomes did Fujita et al 2007 BMC Bioinformatics 8 225 analyze and did they find a new amino acid",
+      "rationale": "Verify exact sample size and null result in Fujita et al. (2007).",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "\"tRNAscan-SE 2.0\" Chan Lin Mak Lowe 2021 \"Nucleic Acids Research\" doi",
+      "rationale": "Retrieve exact DOI and metadata for the tRNAscan-SE 2.0 large-scale tRNA survey.",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "What are the exact genome counts in Chan et al 2021 Nucleic Acids Research tRNAscan-SE 2.0 4,036 bacterial genomes",
+      "rationale": "Verify exact bacterial, archaeal, and eukaryotic genome counts in Chan et al. (2021).",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "In Chan et al 2021 tRNAscan-SE 2.0 10.1093/nar/gkab688 what does the paper report about atypical bacterial tRNAs or D-loop insertions or tRNA length",
+      "rationale": "Verify findings and covariance-model filtering thresholds for atypical bacterial tRNAs.",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "Krahn Fischer Soll 2020 \"Naturally occurring tRNAs with non-canonical structures\" doi D-loop bacteria",
+      "rationale": "Locate comprehensive review of non-canonical natural tRNA structures and D-arm constraints.",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "What does Krahn Fischer Soll 2020 10.3389/fmicb.2020.596914 say about bacterial tRNA D-loop or D-stem length and EF-Tu SelB",
+      "rationale": "Extract quantitative D-stem/D-loop limits and EF-Tu affinity exclusion bounds for non-canonical bacterial tRNAs.",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "Chaliotis 2017 \"Nucleic Acids Research\" \"aminoacyl-tRNA\" \"LeuRS\" OR \"leucyl\" paralog doi",
+      "rationale": "Retrieve peer-reviewed survey of prokaryotic aaRS evolution, copy number, and LeuRS stability.",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "Does Cvetesic or Boniecki or Jakubowski show bacterial LeuRS edits homocysteine and prevents incorporation into proteins doi",
+      "rationale": "Identify biochemical proofreading barrier blocking homocysteine charging/incorporation by bacterial LeuRS.",
+      "approx_useful_hits": 2
+    },
+    {
+      "query": "\"Proofreading in vivo. Editing of homocysteine by aminoacyl-tRNA synthetases in Escherichia coli\" Jakubowski 1995 doi",
+      "rationale": "Verify exact DOI for Jakubowski (1995) demonstrating in vivo homocysteine editing by bacterial LeuRS.",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "\"Reassignment of the Arginine Codon CGA to a Translation Stop Coupled to Concerted aRF1 Remodeling\" bioRxiv doi",
+      "rationale": "Verify DOI and un-peer-reviewed preprint status of a encountered GTDB R11-RS232 genetic-code scan for exclusion.",
+      "approx_useful_hits": 1
+    }
+  ],
+  "candidates": [
+    {
+      "citation_short": "Melnykov (2026)",
+      "title": "Alternative genetic codes in bacteria and archaea identified with a fast k-mer–based algorithm",
+      "journal": "Proceedings of the National Academy of Sciences",
+      "year": 2026,
+      "doi": "10.1073/pnas.2610659123",
+      "is_peer_reviewed_journal": true,
+      "surfaced_by_query": "\"Melnykov\" OR \"Ambrogelly\" OR \"Santesmasses\" OR \"Mariotti\" \"23rd amino acid\" OR \"genetic code\" bacteria doi",
+      "negative_evidence_finding": "Screened approximately 3,150,000 bacterial and archaeal genome assemblies available at NCBI (as of May 2026) using KACI (K-mer Assisted Code Inference; >100-fold faster than prior pipelines, achieving 99.85% concordance on sense-codon inferences against Codetta across >200,000 GenBank genomes). The three primary novel candidate genetic code variations reported were restricted to ACA (threonine to aspartate in bacterial family RAAP-2), CGG (arginine to alanine, glutamine, or glutamate in bacterial genus RGIG3102), and CGG/CGA (CGG to tryptophan and CGA to stop in Asgard archaea family JAMOTR01). No reassignment of the glutamate codon GAA and no alternative genetic code in Solirubrobacterales were reported.",
+      "tested_scope": "~3,150,000 NCBI bacterial and archaeal genome assemblies (as of May 2026), cross-validated against Codetta on >200,000 GenBank genomes, evaluating sense and stop codon mappings using protein-family k-mers over the 20 standard amino acids.",
+      "logical_gap_to_universal_target": "Four gaps remain: (1) KACI evaluates codons strictly against the 20 standard amino acids (plus stop) and excludes non-standard amino acids such as selenocysteine and pyrrolysine (treated as breaks), so it cannot directly infer reassignment of GAA to a 23rd non-canonical amino acid; (2) it assesses whole-profile codon decoding rather than specifically testing systematic GAA avoidance at catalytic versus non-conserved glutamate positions in Solirubrobacterales (and sparse GAA codons in high-GC genomes may remain unassigned or average to Glu); (3) it covers only NCBI assemblies available as of May 2026, excluding unsequenced Solirubrobacterales; (4) it does not test conjunct (b) an elongated ~+20 nt D-loop tRNA(UUC) or conjunct (c) an auxiliary LeuRS homolog adjacent to a MetM-like homolog.",
+      "rubric_label": "SCOPED_NEGATIVE_EVIDENCE"
+    },
+    {
+      "citation_short": "Shulgina & Eddy (2021)",
+      "title": "A computational screen for alternative genetic codes in over 250,000 genomes",
+      "journal": "eLife",
+      "year": 2021,
+      "doi": "10.7554/eLife.71402",
+      "is_peer_reviewed_journal": true,
+      "surfaced_by_query": "Shulgina Eddy 2021 eLife \"250,000 genomes\" doi \"GAA\" OR \"Actinobacteria\" OR \"sense codon\"",
+      "negative_evidence_finding": "Screened 251,571 assembled bacterial and archaeal genomes from GenBank (dereplicated to 48,693 unique NCBI species-level taxonomic IDs: 46,384 bacteria and 2,309 archaea) with Codetta, a probabilistic Pfam-HMM codon-decoding screen. Discovered five new bacterial sense-codon reassignments, all exclusively affecting arginine codons (AGG, CGA, and CGG; e.g., AGG to methionine in uncultivated Bacilli, and CGA/CGG shifts largely in low-GC genomes). Zero GAA (glutamate) reassignments and zero codon reassignments in Actinobacteria were reported.",
+      "tested_scope": "251,571 GenBank bacterial and archaeal genome assemblies (46,384 dereplicated bacterial species and 2,309 archaeal species), aligned against Pfam HMMs excluding mitochondrial, viral, selenoprotein, pyrrolysine-containing, and transposon/mobile-element models.",
+      "logical_gap_to_universal_target": "Four gaps remain: (1) Codetta explicitly models only the 20 canonical amino acids plus a nonspecific background model and excluded selenoprotein and pyrrolysine-containing Pfam models, so it cannot predict reassignments to a non-canonical 23rd amino acid; (2) the main study does not publish a dedicated Solirubrobacterales-level audit distinguishing catalytic/conserved glutamate-site GAA avoidance from high-GC mutational bias or tabulating every Solirubrobacterales GAA call (standard Glu vs. unassigned); (3) the dataset is frozen at 251,571 GenBank assemblies prior to 2021 publication, omitting newer and unsequenced Solirubrobacterales genomes and MAGs; (4) it does not examine conjunct (b) enlarged D-loop tRNA(UUC) or conjunct (c) auxiliary LeuRS–MetM synteny.",
+      "rubric_label": "SCOPED_NEGATIVE_EVIDENCE"
+    },
+    {
+      "citation_short": "Chan et al. (2021)",
+      "title": "tRNAscan-SE 2.0: improved detection and functional classification of transfer RNA genes",
+      "journal": "Nucleic Acids Research",
+      "year": 2021,
+      "doi": "10.1093/nar/gkab688",
+      "is_peer_reviewed_journal": true,
+      "surfaced_by_query": "\"tRNAscan-SE 2.0\" Chan Lin Mak Lowe 2021 \"Nucleic Acids Research\" doi",
+      "negative_evidence_finding": "Analyzed 4,036 bacterial genomes (alongside 217 archaeal and 540 eukaryotic genomes) from NCBI GenBank using tRNAscan-SE 2.0 powered by Infernal 1.1 and nearly 100 clade- and isotype-specific covariance models (including refined bacterial tRNA(Sec) models). Found that bacterial tRNAs maintain compact, uniform cloverleaf structures; low-scoring (<50 bits) bacterial predictions from v1.3 exhibiting atypical secondary structures were discarded as pseudogenes or genomic fragments, and no validated family of mature ~+20 nt enlarged D-loop bacterial tRNA(UUC) was reported.",
+      "tested_scope": "4,036 bacterial, 217 archaeal, and 540 eukaryotic genomes from NCBI GenBank annotated with Infernal 1.1 and nearly 100 clade- and isotype-specific covariance models.",
+      "logical_gap_to_universal_target": "Three gaps remain: (1) covariance models are trained on canonical (and known Sec/Pyl/intronic) tRNA architectures, so a genuine mature bacterial tRNA carrying a ~+20 nt D-loop expansion could score below threshold (<50 bits) and be filtered out as a pseudogene or missed rather than proven absent; (2) 4,036 bacterial genomes represent a limited subset of sequenced diversity and do not exhaustively audit Solirubrobacterales isolate genomes and MAGs; (3) the study does not test conjunct (a) GAA avoidance at conserved Glu positions or conjunct (c) auxiliary LeuRS–MetM gene adjacency.",
+      "rubric_label": "SCOPED_NEGATIVE_EVIDENCE"
+    },
+    {
+      "citation_short": "Fujita et al. (2007)",
+      "title": "Mining prokaryotic genomes for unknown amino acids: a stop-codon-based approach",
+      "journal": "BMC Bioinformatics",
+      "year": 2007,
+      "doi": "10.1186/1471-2105-8-225",
+      "is_peer_reviewed_journal": true,
+      "surfaced_by_query": "\"Mining prokaryotic genomes for unknown amino acids: a stop-codon-based approach\" Fujita doi genomes",
+      "negative_evidence_finding": "Mined 191 prokaryotic genomes for novel cotranslationally incorporated amino acids using a stop-codon-based homology and coding-potential screen. While the method successfully recovered known selenoproteins (UGA) and pyrrolysine-containing proteins (UAG), zero promising candidates for a new (23rd) genetically encoded amino acid were detected.",
+      "tested_scope": "191 prokaryotic (bacterial and archaeal) genomes available in 2007; screened exclusively for in-frame stop-codon recoding.",
+      "logical_gap_to_universal_target": "Three major gaps remain: (1) targets stop codons only and cannot detect avoidance or recoding of the sense codon GAA (conjunct a); (2) small historical sample of 191 genomes from 2007, predating virtually all sequenced Solirubrobacterales isolate genomes and MAGs; (3) does not inspect elongated D-loop tRNA(UUC) genes (conjunct b) or auxiliary LeuRS–MetM-like loci (conjunct c).",
+      "rubric_label": "SCOPED_NEGATIVE_EVIDENCE"
+    },
+    {
+      "citation_short": "Lobanov et al. (2006)",
+      "title": "Is there a twenty third amino acid in the genetic code?",
+      "journal": "Trends in Genetics",
+      "year": 2006,
+      "doi": "10.1016/j.tig.2006.05.002",
+      "is_peer_reviewed_journal": true,
+      "surfaced_by_query": "Lobanov Gladyshev \"23rd amino acid\" OR \"twenty-third amino acid\" OR \"novel amino acid\" selenocysteine pyrrolysine doi",
+      "negative_evidence_finding": "Scanned 146 prokaryotic genomes (130 bacterial and 16 archaeal) with specialized tRNA identification programs searching for novel tRNAs decoding stop codons (UAA, UAG, UGA) for a putative 23rd genetically encoded amino acid. Recovered known selenocysteine and pyrrolysine tRNAs, but detected zero novel tRNAs indicating a widespread 23rd amino acid, concluding that additional widely distributed stop-codon-encoded amino acids are unlikely.",
+      "tested_scope": "146 prokaryotic genomes (130 bacterial and 16 archaeal) available by 2006; specialized tRNA search restricted to UAA-, UAG-, and UGA-decoding tRNAs.",
+      "logical_gap_to_universal_target": "Four major gaps remain: (1) restricted to stop-codon-recognizing tRNAs (UAA/UAG/UGA) and does not search for GAA-reading tRNA(UUC) variants (conjunct b); (2) small 2006 dataset of 130 bacterial genomes lacking modern Solirubrobacterales coverage; (3) rules against only a widespread stop-codon-encoded 23rd amino acid, not a lineage-restricted sense-codon system; (4) does not inspect GAA codon avoidance (conjunct a) or auxiliary LeuRS–MetM-like loci (conjunct c).",
+      "rubric_label": "SCOPED_NEGATIVE_EVIDENCE"
+    },
+    {
+      "citation_short": "Krahn, Fischer & Söll (2020)",
+      "title": "Naturally Occurring tRNAs With Non-canonical Structures",
+      "journal": "Frontiers in Microbiology",
+      "year": 2020,
+      "doi": "10.3389/fmicb.2020.596914",
+      "is_peer_reviewed_journal": true,
+      "surfaced_by_query": "Krahn Fischer Soll 2020 \"Naturally occurring tRNAs with non-canonical structures\" doi D-loop bacteria",
+      "negative_evidence_finding": "Reviews characterized naturally occurring non-canonical tRNAs across all three domains of life, contrasting canonical bacterial tRNAs (D-stem 3–5 bp; canonical D-loop 7–12 nt) with bacterial tRNA(Sec), which deviates via a longer 6-bp D-stem, a shorter 4-nt D-loop, and an 8-bp acceptor stem. Documents that such non-canonical architecture lowers EF-Tu binding affinity by roughly 100-fold for Ser-tRNA(Sec) relative to canonical Ser-tRNA(Ser), blocking standard EF-Tu delivery and requiring a dedicated elongation factor (SelB) plus an mRNA SECIS element. No naturally occurring mature bacterial ~+20 nt enlarged D-loop tRNA(UUC) is cataloged.",
+      "tested_scope": "Literature synthesis of structurally characterized naturally occurring non-canonical tRNAs (including tRNA(Sec), tRNA(Pyl), allo-tRNAs, and organellar/mitochondrial tRNAs) across bacteria, archaea, and eukaryotes through October 2020.",
+      "logical_gap_to_universal_target": "Three gaps remain: (1) reviewing already-characterized non-canonical tRNAs cannot exclude uncharacterized bacterial tRNAs discovered after 2020 or absent from published literature (including in Solirubrobacterales); (2) the ~100-fold EF-Tu exclusion penalty is established for tRNA(Sec)'s fold, not directly assayed for a ~+20 nt enlarged D-loop tRNA(UUC), nor does it rule out compensatory EF-Tu interactions or an alternative elongation factor; (3) does not evaluate conjunct (a) GAA avoidance or conjunct (c) auxiliary LeuRS–MetM-like synteny.",
+      "rubric_label": "INDIRECT_OR_CONSTRAINT_EVIDENCE"
+    },
+    {
+      "citation_short": "Chaliotis et al. (2017)",
+      "title": "The complex evolutionary history of aminoacyl-tRNA synthetases",
+      "journal": "Nucleic Acids Research",
+      "year": 2017,
+      "doi": "10.1093/nar/gkw1182",
+      "is_peer_reviewed_journal": true,
+      "surfaced_by_query": "Chaliotis 2017 \"Nucleic Acids Research\" \"aminoacyl-tRNA\" \"LeuRS\" OR \"leucyl\" paralog doi",
+      "negative_evidence_finding": "Analyzed aminoacyl-tRNA synthetase (AARS) copy number, duplication, gene loss, and horizontal gene transfer across >2,500 prokaryotic genomes. Identified leucyl-tRNA synthetase (LeuRS), together with AlaRS, GlyRS, IleRS, and ValRS, as one of the most evolutionarily stable AARS families—predominantly maintained as a single-copy housekeeping gene and exhibiting markedly lower propensity for gene loss or complex paralog expansion than more dynamic families such as GluRS, LysRS, or CysRS.",
+      "tested_scope": ">2,500 prokaryotic genomes (bacteria including Actinobacteria, plus archaea) analyzed prior to 2017 for AARS presence, paralogy, and evolutionary stability.",
+      "logical_gap_to_universal_target": "Three gaps remain: (1) demonstrates relative single-copy stability of LeuRS rather than zero extra LeuRS copies globally, and does not report a Solirubrobacterales-specific tally proving absence of divergent auxiliary LeuRS homologs; (2) spans >2,500 pre-2017 genomes, omitting the vast majority of newer Solirubrobacterales isolates and MAGs, and does not audit genomic adjacency to MetM-like homocysteine-synthase homologs; (3) does not test conjunct (a) GAA avoidance or conjunct (b) elongated D-loop tRNA(UUC).",
+      "rubric_label": "INDIRECT_OR_CONSTRAINT_EVIDENCE"
+    },
+    {
+      "citation_short": "Jakubowski (1995)",
+      "title": "Proofreading in vivo. Editing of homocysteine by aminoacyl-tRNA synthetases in Escherichia coli",
+      "journal": "Journal of Biological Chemistry",
+      "year": 1995,
+      "doi": "10.1074/jbc.270.30.17672",
+      "is_peer_reviewed_journal": true,
+      "surfaced_by_query": "\"Proofreading in vivo. Editing of homocysteine by aminoacyl-tRNA synthetases in Escherichia coli\" Jakubowski 1995 doi",
+      "negative_evidence_finding": "Demonstrated in vivo that canonical bacterial leucyl-tRNA synthetase (LeuRS), alongside isoleucyl-tRNA synthetase in Escherichia coli, actively edits homocysteine by cyclizing it into homocysteine thiolactone, imposing an enzymatic quality-control barrier that prevents homocysteine incorporation into proteins (further reviewed in Jakubowski 2012, WIREs RNA, DOI: 10.1002/wrna.122).",
+      "tested_scope": "In vivo amino acid proofreading assays of canonical housekeeping LeuRS (and IleRS) in Escherichia coli.",
+      "logical_gap_to_universal_target": "Three gaps remain: (1) tests canonical housekeeping E. coli LeuRS rather than a divergent auxiliary LeuRS homolog in Solirubrobacterales, which could carry an inactivated/remodeled editing domain or altered active site; (2) does not establish exclusion of distinct homocysteine-derived or alternative metabolites that resist thiolactone cyclization; (3) addresses only enzymatic proofreading of homocysteine, not genomic absence of the locus in Solirubrobacterales, conjunct (a) GAA avoidance, or conjunct (b) elongated D-loop tRNA(UUC).",
+      "rubric_label": "INDIRECT_OR_CONSTRAINT_EVIDENCE"
+    }
+  ],
+  "excluded_preprints": [
+    {
+      "title": "Reassignment of the Arginine Codon CGA to a Translation Stop Coupled to Concerted aRF1 Remodeling and Conserved Internal R123 Selection in Cultured Thermoacidophilic Archaea (Tardisphaera)",
+      "doi_or_id": "10.64898/2026.12.01.769425",
+      "reason": "un-peer-reviewed preprint"
+    }
+  ],
+  "dropped_leads_for_recheck": [
+    {
+      "lead": "Per-assembly supplementary tables of Shulgina & Eddy (2021) (eLife, DOI: 10.7554/eLife.71402) and Melnykov (2026) (PNAS, DOI: 10.1073/pnas.2610659123) filtered strictly to Solirubrobacterales.",
+      "reason_dropped": "Main-text summaries report zero GAA reassignments globally but do not break out exact Solirubrobacterales assembly counts or distinguish canonical GAA=Glu calls from unassigned ('?') calls caused by low GAA frequency.",
+      "suggested_followup_query": "site:elifesciences.org/articles/71402 \"Supplementary file 1\" \"Solirubrobacterales\" OR \"Thermoleophilia\" \"GAA\""
+    },
+    {
+      "lead": "Genomic-neighborhood and taxonomic-synteny audit of metM homologs following Hasebe et al. (2024) (Applied and Environmental Microbiology, DOI: 10.1128/aem.01247-24).",
+      "reason_dropped": "Hasebe et al. characterized MetM as an O-phospho-L-homoserine-dependent L-homocysteine synthase paired with downstream sulfur-carrier protein MetO in canonical methionine biosynthesis, but did not report a Solirubrobacterales-wide synteny census proving absence of adjacent auxiliary leuS homologs (and metM presence itself does not establish NEG-C3).",
+      "suggested_followup_query": "\"10.1128/aem.01247-24\" OR \"MetM\" \"MetO\" \"synteny\" OR \"gene cluster\" \"Solirubrobacterales\" OR \"Thermoleophilia\""
+    },
+    {
+      "lead": "Neutral high-GC3 mutational-bias baseline and GAR (GAA/GAG) wobble-box decoding constraint (Grosjean, de Crécy-Lagard & Marck, 2010, FEBS Letters, DOI: 10.1016/j.febslet.2009.11.052; Jiang et al., 2023, Frontiers in Microbiology, DOI: 10.3389/fmicb.2023.1267771).",
+      "reason_dropped": "Solirubrobacter genomes are high-G+C (~68–72.2%, e.g., 76 tRNAs in Candidatus Solirubrobacter pratensis URHD0082 across 7 compared strains), and bacterial tRNA(Glu)(UUC) typically carries modified U34 (mnm5s2U34) to co-decode GAA and GAG; however, neither paper quantitatively tested whether GAA avoidance at catalytic/conserved Glu sites is absent in Solirubrobacterales once GC3 bias is controlled.",
+      "suggested_followup_query": "\"Solirubrobacterales\" \"codon usage\" \"GAA\" \"GAG\" \"GC3\" OR \"conserved\" glutamate \"Thermoleophilia\""
+    },
+    {
+      "lead": "Thermodynamic and structural constraints on acidic aminoacyl-tRNA EF-Tu binding and the canonical tRNA elbow/D-loop (Dale, Sanderson & Uhlenbeck, 2004, Biochemistry, DOI: 10.1021/bi036290o; Marck & Grosjean, 2002, RNA, DOI: 10.1017/s1355838202022021; Zhang & Ferré-D'Amaré, 2016, Life, DOI: 10.3390/life6010003).",
+      "reason_dropped": "Dale et al. quantified a ~2.5 kcal/mol EF-Tu·GTP affinity range across 13 esterified amino acids (with negatively charged Glu/Asp binding intrinsically weakly), and Marck & Grosjean / Zhang & Ferré-D'Amaré document strict conservation of canonical D-loop and G18–Psi55/G19–C56 elbow architecture, but none directly assayed whether a ~+20 nt D-loop expansion on a bacterial tRNA(UUC) abolishes RNase P processing, EF-Tu binding, or ribosomal accommodation.",
+      "suggested_followup_query": "bacterial tRNA \"D-loop\" insertion \"20\" OR \"enlarged\" \"EF-Tu\" OR \"RNase P\" OR \"ribosome\" impaired translation doi"
+    }
+  ],
+  "summary_verdict": "NO_DIRECT_PROVENANCE_FOUND",
+  "strongest_negative_evidence_gap": "The strongest peer-reviewed negative evidence comes from Melnykov (2026, PNAS, DOI: 10.1073/pnas.2610659123; ~3.15 million NCBI prokaryotic assemblies) and Shulgina & Eddy (2021, eLife, DOI: 10.7554/eLife.71402; 251,571 GenBank assemblies, 46,384 dereplicated bacterial species), neither of which reported any GAA reassignment (or any Solirubrobacterales code change), complemented by smaller stop-codon 23rd-amino-acid null screens (Fujita et al. 2007, n=191; Lobanov et al. 2006, n=146), bacterial tRNA annotation across 4,036 genomes (Chan et al. 2021), prokaryotic AARS stability profiling showing LeuRS is predominantly single-copy across >2,500 genomes (Chaliotis et al. 2017), and mechanistic constraints on non-canonical tRNA/EF-Tu recognition (Krahn et al. 2020) and canonical LeuRS homocysteine editing (Jakubowski 1995). However, no peer-reviewed paper proves NEG-C3 universally: both Melnykov (2026) and Shulgina & Eddy (2021) restrict codon inference strictly to the 20 canonical amino acids (excluding Sec/Pyl and unable to directly assign a 23rd amino acid) and omit a Solirubrobacterales-specific catalytic-site GAA-avoidance test; covariance-model tRNA pipelines can penalize or filter ~+20 nt D-loop expansions as low-scoring pseudogenes; no peer-reviewed study exhaustively audits all sequenced and unsequenced Solirubrobacterales genomes for the absence of auxiliary leuS–metM-like synteny; and canonical E. coli LeuRS and tRNA(Sec) EF-Tu barriers do not establish impossibility for divergent auxiliary homologs or remodeled D-loop tRNAs."
+}

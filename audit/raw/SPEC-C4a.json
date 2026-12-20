@@ -1,0 +1,247 @@
+{
+  "agent_id": "SPEC-C4a",
+  "target_id": "NEG-C4a",
+  "queries_executed": [
+    {
+      "query": "\"MetM\" \"O-phospho-L-homoserine\" sulfhydrylase Hasebe substrate specificity",
+      "rationale": "Locate primary biochemical characterization of MetM and test whether it excludes sulfite or L-homocysteate formation.",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "\"homocysteate\" OR \"homocysteic acid\" bacterial \"PLP\" synthase \"no activity\" OR \"not a substrate\" OR \"unable\"",
+      "rationale": "Search for direct null-activity assays of bacterial PLP-dependent enzymes failing to synthesize or process L-homocysteate.",
+      "approx_useful_hits": 0
+    },
+    {
+      "query": "\"homocysteate\" OR \"homocysteic acid\" \"leucyl-tRNA synthetase\" OR \"LeuRS\" OR \"aminoacyl-tRNA\"",
+      "rationale": "Search for direct peer-reviewed assays showing LeuRS or other aaRSs fail to activate or aminoacylate L-homocysteate.",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "bacterial \"leucyl-tRNA synthetase\" \"D-loop\" insertion mutation abolishes aminoacylation identity elements",
+      "rationale": "Identify bacterial LeuRS tRNA-recognition studies showing D-loop insertions or rearrangements abolish aminoacylation.",
+      "approx_useful_hits": 5
+    },
+    {
+      "query": "\"leucyl-tRNA synthetase\" active site hydrophobic pocket discriminates polar charged amino acids kcat/KM",
+      "rationale": "Target kinetic and structural exclusion of polar and negatively charged amino acids by the bacterial LeuRS synthetic pocket.",
+      "approx_useful_hits": 3
+    },
+    {
+      "query": "\"leucyl-tRNA synthetase\" \"homocysteine\" editing specificity proofreading Jakubowski OR Gruic-Sovulj",
+      "rationale": "Locate kinetic and in vivo proofreading studies showing bacterial LeuRS edits non-cognate sulfur and aliphatic amino acids such as homocysteine.",
+      "approx_useful_hits": 5
+    },
+    {
+      "query": "\"Hasebe\" \"MetM\" 2024 DOI \"sulfite\" OR \"Na2SO3\" OR \"thiosulfate\" \"O-phospho-L-homoserine\"",
+      "rationale": "Retrieve exact bibliographic metadata and DOI for Hasebe et al. (2024) and check whether sulfite or thiosulfate was tested with MetM.",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "\"homocysteate\" \"165.010\" OR \"C4H9NO5S\" OR \"tRNA(UUC)\" OR \"allo-tRNA\"",
+      "rationale": "Check directly for any peer-reviewed negative, exclusion, or null-result studies referencing L-homocysteate (165.010 Da / C4H9NO5S) with tRNA(UUC) or allo-tRNA.",
+      "approx_useful_hits": 0
+    },
+    {
+      "query": "\"O-acetylhomoserine\" OR \"O-succinylhomoserine\" \"sulfhydrylase\" \"sulfite\" \"homocysteate\" OR \"homocysteic acid\" OR \"no reaction\"",
+      "rationale": "Search for direct negative nucleophile-specificity assays of bacterial homocysteine synthases (MetY/MetZ) with sulfite.",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "\"Shulgina\" \"Eddy\" 2021 \"alternative genetic codes\" \"GAA\" OR \"250,000\" \"bacteria\" DOI",
+      "rationale": "Locate large-scale bacterial and archaeal genomic screen for alternative genetic codes and check whether GAA (cognate codon of tRNA(UUC)) is ever reassigned.",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "\"Mukai\" 2017 \"Transfer RNAs with novel cloverleaf structures\" \"allo-tRNA\" \"LeuRS\" OR \"leucyl-tRNA synthetase\" \"UUC\" \"not aminoacylated\" OR \"inactive\"",
+      "rationale": "Check whether elongated bacterial allo-tRNAs (including UUC anticodon variants) were reported to be rejected by bacterial LeuRS.",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "\"Cvetesic\" \"Gruic-Sovulj\" \"LeuRS\" OR \"leucyl-tRNA synthetase\" \"discrimination\" \"norvaline\" \"homocysteine\" OR \"methionine\" \"kcat/KM\" DOI",
+      "rationale": "Retrieve quantitative steady-state amino-acid discrimination factors (D) for E. coli LeuRS and verify DOI.",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "\"Jakubowski\" \"leucyl-tRNA synthetase\" \"homocysteine\" \"Escherichia coli\" \"thiolactone\" \"J Biol Chem\" DOI kcat Km",
+      "rationale": "Verify in vivo editing of homocysteine by E. coli LeuRS preventing tRNA charging, with exact DOI.",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "\"Tang\" \"Tirrell\" 2002 OR \"Chen\" \"Martinis\" 2000 OR \"Lincecum\" 2003 \"leucyl-tRNA synthetase\" \"not\" activated OR \"editing\" \"CP1\" DOI",
+      "rationale": "Locate primary biochemical and structural studies demonstrating CP1 editing rejection of non-canonical amino acids by bacterial LeuRS.",
+      "approx_useful_hits": 3
+    },
+    {
+      "query": "\"Hartman\" \"Josephson\" \"Szostak\" 2006 \"Enzymatic aminoacylation of tRNA with unnatural amino acids\" \"LeuRS\" \"leucine\" \"negatively charged\" OR \"polar\" OR \"homocysteic\" DOI",
+      "rationale": "Check large-scale MALDI-MS screen of unnatural amino acids against E. coli LeuRS for rejection of polar, charged, or sulfonate analogs.",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "\"Cusack\" \"Yaremchuk\" \"Tukalo\" 2000 \"leucyl-tRNA synthetase\" \"EMBO J\" active site hydrophobic pocket residues \"Met40\" OR \"Phe41\" OR \"Tyr43\" DOI",
+      "rationale": "Verify high-resolution crystal structure and hydrophobic pocket residues of bacterial LeuRS and confirm DOI.",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "site:pubmed.ncbi.nlm.nih.gov \"In vitro selection of RNAs aminoacylated by Escherichia coli leucyl-tRNA synthetase\" Asahara 1998 abstract DOI",
+      "rationale": "Verify PubMed abstract, DOI, and D-loop positioning constraints from unbiased in vitro selection with E. coli LeuRS.",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "site:pubmed.ncbi.nlm.nih.gov \"Tertiary structure base pairs between D- and TpsiC-loops of Escherichia coli\" Du Wang 2003 abstract DOI",
+      "rationale": "Verify PubMed abstract and DOI on how D-loop/TpsiC-loop tertiary perturbations impair E. coli LeuRS aminoacylation and editing.",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "\"homocysteic acid\" OR \"cysteic acid\" \"ATP-PPi\" OR \"aminoacylation\" OR \"charging\" \"tRNA\" \"not a substrate\" OR \"failed\" OR \"did not\"",
+      "rationale": "Search for direct experimental tests showing cysteic acid or homocysteic acid fails ATP-PPi exchange or tRNA charging.",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "site:pubmed.ncbi.nlm.nih.gov \"tRNA leucine identity and recognition sets\" Tocchini-Valentini 2000 abstract DOI",
+      "rationale": "Verify PubMed abstract and DOI for E. coli tRNA(Leu) identity-swap requirements, including D-loop alpha/beta region length and G18/G19 positioning.",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "In Hasebe et al. 2024 (aem.01247-24, PMID 39311576), does the paper explicitly contain the word \"sulfite\" or \"Na2SO3\" or \"homocysteate\" or \"thiosulfate\" or \"O-acetyl-L-homoserine\"? Answer strictly from the paper text only.",
+      "rationale": "Verify strictly from the Hasebe et al. (2024) text whether sulfite, Na2SO3, thiosulfate, or homocysteate were explicitly tested or mentioned.",
+      "approx_useful_hits": 1
+    },
+    {
+      "query": "site:pubmed.ncbi.nlm.nih.gov \"Bacterial methionine biosynthesis\" Ferla Patrick 2014 abstract DOI",
+      "rationale": "Check broad comparative survey of bacterial homocysteine/methionine biosynthetic pathways for absence of L-homocysteate synthesis.",
+      "approx_useful_hits": 1
+    }
+  ],
+  "candidates": [
+    {
+      "citation_short": "Shulgina & Eddy (2021)",
+      "title": "A computational screen for alternative genetic codes in over 250,000 genomes",
+      "journal": "eLife",
+      "year": 2021,
+      "doi": "10.7554/eLife.71402",
+      "is_peer_reviewed_journal": true,
+      "surfaced_by_query": "\"Shulgina\" \"Eddy\" 2021 \"alternative genetic codes\" \"GAA\" OR \"250,000\" \"bacteria\" DOI",
+      "negative_evidence_finding": "Using the profile-HMM-based tool Codetta across 251,571 assembled GenBank bacterial and archaeal genomes (dereplicated to 48,693 unique species: 46,384 bacteria and 2,309 archaea), the authors detected zero reassignments of the GAA codon (the cognate codon of tRNA(UUC)) or any other glutamate sense codon. All five newly discovered bacterial sense-codon reassignments were restricted to arginine codons (AGG, CGA, and CGG).",
+      "tested_scope": "Computational alignment screen of 251,571 GenBank bacterial and archaeal genome assemblies (46,384 bacterial and 2,309 archaeal species after species-level dereplication) against Pfam profile HMMs modeling the 20 canonical amino acids.",
+      "logical_gap_to_universal_target": "Codetta models only the 20 standard proteinogenic amino acids and explicitly cannot detect reassignments to novel non-canonical amino acids such as L-homocysteate (defaulting either to a nonspecific model or to a similarly used canonical amino acid), nor can it directly detect ambiguous decoding. It also excludes bacterial genomes absent from that GenBank snapshot and does not inspect MetM-like enzymes, LeuRS homologs, or tRNA aminoacylation chemistry directly.",
+      "rubric_label": "SCOPED_NEGATIVE_EVIDENCE"
+    },
+    {
+      "citation_short": "Cvetesic et al. (2014)",
+      "title": "The physiological target for LeuRS translational quality control is norvaline",
+      "journal": "The EMBO Journal",
+      "year": 2014,
+      "doi": "10.15252/embj.201488199",
+      "is_peer_reviewed_journal": true,
+      "surfaced_by_query": "\"Cvetesic\" \"Gruic-Sovulj\" \"LeuRS\" OR \"leucyl-tRNA synthetase\" \"discrimination\" \"norvaline\" \"homocysteine\" OR \"methionine\" \"kcat/KM\" DOI",
+      "negative_evidence_finding": "In steady-state ATP-PPi exchange assays, wild-type E. coli LeuRS strongly excludes even the close structural isomer isoleucine, achieving a discrimination factor D = 31,429 (~31,000-fold) using ultra-pure isoleucine (~0.00035% leucine contamination), driven by ground-state rejection of the beta-branched trans side chain plus a 55-fold drop in kcat. Against the linear non-proteinogenic analog norvaline, initial activation discrimination is lower (D = 116), and CP1 post-transfer editing is required to prevent norvaline misincorporation during oxygen deprivation.",
+      "tested_scope": "In vitro ATP-PPi exchange kinetics, structural analysis, and in vivo growth assays (wild-type vs. editing-deficient LeuRS under high isoleucine and oxygen deprivation) of canonical Escherichia coli LeuRS.",
+      "logical_gap_to_universal_target": "L-homocysteate (and other anionic sulfonate or acidic amino acids) was not assayed. Results apply only to canonical E. coli LeuRS and do not rule out divergent bacterial LeuRS homologs with remodeled synthetic active sites or inactivated editing domains, nor do they address L-homocysteate biosynthesis or elongated tRNA(UUC) recognition.",
+      "rubric_label": "SCOPED_NEGATIVE_EVIDENCE"
+    },
+    {
+      "citation_short": "Jakubowski (1995)",
+      "title": "Proofreading in vivo. Editing of homocysteine by aminoacyl-tRNA synthetases in Escherichia coli",
+      "journal": "The Journal of Biological Chemistry",
+      "year": 1995,
+      "doi": "10.1074/jbc.270.30.17672",
+      "is_peer_reviewed_journal": true,
+      "surfaced_by_query": "\"Jakubowski\" \"leucyl-tRNA synthetase\" \"homocysteine\" \"Escherichia coli\" \"thiolactone\" \"J Biol Chem\" DOI kcat Km",
+      "negative_evidence_finding": "Demonstrates in vivo in E. coli that bacterial LeuRS (alongside IleRS and MetRS) actively proofreads misactivated homocysteine—the direct reduced C4 thiol analog of L-homocysteate—by cyclizing it into homocysteine thiolactone, preventing attachment of homocysteine to tRNA and entry into translation.",
+      "tested_scope": "In vivo proofreading assays of endogenous LeuRS, IleRS, and MetRS with L-homocysteine in Escherichia coli.",
+      "logical_gap_to_universal_target": "Tested homocysteine (containing a nucleophilic -SH thiol), not L-homocysteate (containing an oxidized, ionized -SO3- sulfonate group that cannot undergo the same intramolecular thiol cyclization to homocysteine thiolactone). Also restricted to canonical E. coli LeuRS and does not test divergent bacterial LeuRS homologs, MetM-like synthesis of L-homocysteate, or tRNA(UUC).",
+      "rubric_label": "SCOPED_NEGATIVE_EVIDENCE"
+    },
+    {
+      "citation_short": "Tang & Tirrell (2002)",
+      "title": "Attenuation of the editing activity of the Escherichia coli leucyl-tRNA synthetase allows incorporation of novel amino acids into proteins in vivo",
+      "journal": "Biochemistry",
+      "year": 2002,
+      "doi": "10.1021/bi026130x",
+      "is_peer_reviewed_journal": true,
+      "surfaced_by_query": "\"Tang\" \"Tirrell\" 2002 OR \"Chen\" \"Martinis\" 2000 OR \"Lincecum\" 2003 \"leucyl-tRNA synthetase\" \"not\" activated OR \"editing\" \"CP1\" DOI",
+      "negative_evidence_finding": "Shows that intact wild-type E. coli LeuRS relies on its CP1 editing domain (with Thr252 defining the editing cavity) to suppress misaminoacylation of tRNA(Leu) by isoleucine and valine and to prevent in vivo incorporation of six non-canonical aliphatic/unsaturated leucine analogs (norvaline, norleucine, allylglycine, homoallylglycine, homopropargylglycine, and 2-butynylalanine). Even after attenuating editing via bulky Thr252 substitutions (T252Y, T252L, T252F) with constitutive overexpression, only neutral aliphatic and unsaturated hydrophobic analogs were shown to be incorporated.",
+      "tested_scope": "In vitro misaminoacylation and in vivo protein-incorporation assays in Escherichia coli comparing wild-type LeuRS and CP1 point mutants (T252Y, T252L, T252F) across Ile, Val, and six neutral non-canonical aliphatic/unsaturated analogs.",
+      "logical_gap_to_universal_target": "Did not test L-homocysteate, L-cysteate, or any anionic/sulfonate amino acids, and in fact demonstrates that a single bulky substitution in CP1 (Thr252) can substantially weaken proofreading in E. coli LeuRS. Restricted to canonical E. coli LeuRS/tRNA(Leu) and does not rule out divergent bacterial LeuRS homologs, L-homocysteate biosynthesis, or tRNA(UUC) charging.",
+      "rubric_label": "SCOPED_NEGATIVE_EVIDENCE"
+    },
+    {
+      "citation_short": "Tocchini-Valentini et al. (2000)",
+      "title": "tRNA leucine identity and recognition sets",
+      "journal": "Journal of Molecular Biology",
+      "year": 2000,
+      "doi": "10.1006/jmbi.2000.3694",
+      "is_peer_reviewed_journal": true,
+      "surfaced_by_query": "site:pubmed.ncbi.nlm.nih.gov \"tRNA leucine identity and recognition sets\" Tocchini-Valentini 2000 abstract DOI",
+      "negative_evidence_finding": "Establishes that a minimum of six conserved tRNA(Leu) nucleotides are strictly required to confer E. coli LeuRS recognition and leucine identity onto a type II tRNA(Ser) amber suppressor: G15-C48 to A15-U48 (Levitt pair), adjusting the exact number of nucleotides in the alpha and beta regions of the D-loop to achieve the G18/G19 positioning conserved across all tRNA(Leu), insertion of a base at position 47n, and G73 to A73 (discriminator base). Converting a type I tRNA fold (tRNA(Ser)delta lacking the long variable arm) required additional substitutions, making specificity further contingent on the tRNA(Leu) acceptor-stem sequence.",
+      "tested_scope": "In vivo and in vitro identity-swap assays of E. coli LeuRS with engineered type II tRNA(Ser) and type I tRNA(Ser)delta amber-suppressor transcripts.",
+      "logical_gap_to_universal_target": "Tested only canonical E. coli LeuRS charging L-leucine onto amber-suppressor tRNA(Ser)-derived variants, not an elongated tRNA(UUC) containing an enlarged D-loop or a divergent bacterial LeuRS homolog with a co-evolved tRNA-binding C-terminal domain. Moreover, canonical E. coli LeuRS does not use the anticodon as a primary recognition element (so UUC alone is not a proven antideterminant).",
+      "rubric_label": "SCOPED_NEGATIVE_EVIDENCE"
+    },
+    {
+      "citation_short": "Asahara et al. (1998)",
+      "title": "In vitro selection of RNAs aminoacylated by Escherichia coli leucyl-tRNA synthetase",
+      "journal": "Journal of Molecular Biology",
+      "year": 1998,
+      "doi": "10.1006/jmbi.1998.2111",
+      "is_peer_reviewed_journal": true,
+      "surfaced_by_query": "site:pubmed.ncbi.nlm.nih.gov \"In vitro selection of RNAs aminoacylated by Escherichia coli leucyl-tRNA synthetase\" Asahara 1998 abstract DOI",
+      "negative_evidence_finding": "Unbiased in vitro selection from a library of tRNA(Leu) variants with randomized D-loop, variable arm, and T-loop sequences using E. coli LeuRS converged after two rounds on three native hinge-region constraints: the A15-U48 tertiary pair, the continuous G18G19 sequence at the fixed position in the D-loop, and A20a in the D-loop. Further selection cycles shifted both D-loop sequence and variable-arm secondary structure back toward native tRNA(Leu), excluding variants with displaced G18G19 or disrupted D-loop hinge geometry.",
+      "tested_scope": "In vitro RNA selection (SELEX) using canonical Escherichia coli LeuRS and a tRNA(Leu)-based library with randomized D-loop, variable arm, and T-loop.",
+      "logical_gap_to_universal_target": "The library was built on a canonical E. coli tRNA(Leu) scaffold and assayed strictly with canonical E. coli LeuRS charging L-leucine; it does not test systematically elongated tRNA(UUC) backbones with enlarged D-loops, divergent bacterial LeuRS homologs (which could accommodate altered elbow geometries), L-homocysteate, or MetM-like synthesis.",
+      "rubric_label": "SCOPED_NEGATIVE_EVIDENCE"
+    },
+    {
+      "citation_short": "Cusack et al. (2000)",
+      "title": "The 2 Å crystal structure of leucyl-tRNA synthetase and its complex with a leucyl-adenylate analogue",
+      "journal": "The EMBO Journal",
+      "year": 2000,
+      "doi": "10.1093/emboj/19.10.2351",
+      "is_peer_reviewed_journal": true,
+      "surfaced_by_query": "\"Cusack\" \"Yaremchuk\" \"Tukalo\" 2000 \"leucyl-tRNA synthetase\" \"EMBO J\" active site hydrophobic pocket residues \"Met40\" OR \"Phe41\" OR \"Tyr43\" DOI",
+      "negative_evidence_finding": "The 2 Å crystal structure of Thermus thermophilus LeuRS bound to a leucyl-adenylate analogue reveals a largely hydrophobic amino-acid side-chain binding pocket lined by conserved residues Met40, Phe41, Tyr43, Phe501, Tyr507, His541, and His545 (with the Phe41 backbone carbonyl hydrogen-bonding the alpha-amino group and Tyr43 shifting to enclose the pocket). This nonpolar architecture provides no canonical cationic counter-charge to stabilize an ionized anionic sulfonate side chain such as L-homocysteate.",
+      "tested_scope": "X-ray crystal structures (2 Å resolution) of apo and leucyl-adenylate-analogue-bound Thermus thermophilus LeuRS.",
+      "logical_gap_to_universal_target": "Provides a static structural constraint for one canonical thermophilic bacterial LeuRS rather than a thermodynamic impossibility law or kinetic exclusion assay. It does not assay L-homocysteate binding/activation and cannot rule out amino-acid-pocket substitutions in divergent bacterial LeuRS homologs that introduce polar or positively charged residues, nor does it address MetM-like biosynthesis or tRNA(UUC).",
+      "rubric_label": "INDIRECT_OR_CONSTRAINT_EVIDENCE"
+    },
+    {
+      "citation_short": "Hasebe et al. (2024)",
+      "title": "Discovery of a novel methionine biosynthetic route via O-phospho-l-homoserine",
+      "journal": "Applied and Environmental Microbiology",
+      "year": 2024,
+      "doi": "10.1128/aem.01247-24",
+      "is_peer_reviewed_journal": true,
+      "surfaced_by_query": "\"Hasebe\" \"MetM\" 2024 DOI \"sulfite\" OR \"Na2SO3\" OR \"thiosulfate\" \"O-phospho-L-homoserine\"",
+      "negative_evidence_finding": "In the primary characterization of bacterial MetM (a threonine-synthase homolog) in Streptomyces albulus NBRC 14147, MetM paired with the downstream thiocarboxylated sulfur-carrier protein MetO (or with Na2S or Na2S2 in vitro) converts O-phospho-L-homoserine directly into L-homocysteine for methionine biosynthesis rather than into L-homocysteate. However, text inspection indicates the study did not report testing Na2SO3, thiosulfate, or homocysteate, so it documents MetM's canonical L-homocysteine-forming activity without providing a negative assay against L-homocysteate synthesis.",
+      "tested_scope": "Genetic and in vitro biochemical characterization of MetM and MetO from Streptomyces albulus NBRC 14147 using O-phospho-L-homoserine with MetO-deltaC-thiocarboxylate, Na2S, and Na2S2.",
+      "logical_gap_to_universal_target": "Does not prove that MetM or MetM-like homologs cannot synthesize L-homocysteate: sulfite (Na2SO3) and L-homocysteate were not tested, and only one canonical metO-paired S. albulus MetM was biochemically assayed rather than divergent bacterial MetM-like homologs (which the authors note are distributed across other bacteria and archaea). Does not address LeuRS or tRNA aminoacylation.",
+      "rubric_label": "INSUFFICIENT"
+    }
+  ],
+  "excluded_preprints": [],
+  "dropped_leads_for_recheck": [
+    {
+      "lead": "Hartman, Josephson & Szostak (2006) (PNAS, DOI: 10.1073/pnas.0509219103) and Hartman et al. (2007) (PLoS ONE, DOI: 10.1371/journal.pone.0000972) complete supplementary substrate-screening tables for E. coli LeuRS",
+      "reason_dropped": "The 2006 study screened >190 unnatural amino acids against E. coli aaRSs (including wild-type and editing-deficient D345A LeuRS) by MALDI-MS and identified 59 new substrates, confirming rejection of edited analogs such as beta-cyclopropylalanine and allylglycine by wild-type LeuRS, but the individual supplementary table entries could not be audited via web-search summaries to verify whether L-homocysteate, L-cysteate, or other anionic sulfonates were explicitly tested and scored negative.",
+      "suggested_followup_query": "\"10.1073/pnas.0509219103\" \"homocysteic\" OR \"homocysteate\" OR \"cysteic\" OR \"sulfonate\" \"LeuRS\" \"Supporting Information\" OR \"Table\""
+    },
+    {
+      "lead": "Direct sulfite (SO3^2-) nucleophile-specificity assays across PLP-dependent MetM, MetY, MetZ, and ThrC-family enzymes and bacterial sulfonate-biosynthesis reviews (e.g., Ferla & Patrick 2014, DOI: 10.1099/mic.0.077826-0; Lee et al. 2020, DOI: 10.1159/000517964; Boldyrev 2009, DOI: 10.1134/s0006297909060017)",
+      "reason_dropped": "Ferla & Patrick (2014) surveyed bacterial methionine/homocysteine biosynthetic enzymes across 1,593 species without reporting L-homocysteate formation, but predates the 2024 discovery of MetM and does not test sulfite. Lee et al. (2020) and Boldyrev (2009) note that no biosynthetic enzyme has been identified for homocysteic acid (attributing it to spontaneous homocysteine oxidation), but those are mammalian/CNS-focused contexts rather than bacterial enzymology screens. Full-text historical enzymology tables for O-acetylhomoserine/O-succinylhomoserine sulfhydrylases (MetY/MetZ) testing sulfite are still needed.",
+      "suggested_followup_query": "\"O-acetyl-L-homoserine sulfhydrylase\" OR \"O-succinyl-L-homoserine\" \"sodium sulfite\" OR \"Na2SO3\" \"not a substrate\" OR \"no activity\" OR \"0%\" DOI"
+    },
+    {
+      "lead": "Mukai et al. (2017) (Nucleic Acids Research, DOI: 10.1093/nar/gkw898) allo-tRNA aminoacylation assays and Du & Wang (2003) (Nucleic Acids Research, DOI: 10.1093/nar/gkg382) / Asahara et al. (1993) (J. Mol. Biol., DOI: 10.1006/jmbi.1993.1277) / Palencia et al. (2012) (Nat. Struct. Mol. Biol., DOI: 10.1038/nsmb.2317) exact D-loop insertion kinetics",
+      "reason_dropped": "Mukai et al. (2017) cataloged bacterial/metagenomic allo-tRNAs with elongated non-canonical cloverleaf branches (8/4 and 9/3) including a rare UUC-anticodon variant, and Du & Wang (2003) / Asahara et al. (1993) / Palencia et al. (2012) establish tight CTD recognition of the G19-C56 elbow and loss of aminoacylation when D-/TpsiC-loop tertiary pairs (G18:U55, G19:C56, U54:A58) are perturbed, but exact numeric kcat/Km fold-drops for D-loop insertions and explicit null charging data for bacterial LeuRS on UUC allo-tRNAs need direct table inspection.",
+      "suggested_followup_query": "\"PMC5389517\" OR \"10.1093/nar/gkw898\" \"LeuRS\" \"leucylation\" \"UUC\" OR \"PMC156717\" \"Table 1\" \"kcat/Km\" \"G18\" \"G19\""
+    },
+    {
+      "lead": "Cvetesic et al. (2016) (Scientific Reports, DOI: 10.1038/srep28631) unbiased proteome-wide MS modification dataset and systematic EcLeuRS genetic-code-expansion negative-selection reports (e.g., Ling et al. 2023, DOI: 10.31635/ccschem.023.202202471; Karkhanis et al. 2007, DOI: 10.1128/JB.01215-07)",
+      "reason_dropped": "Cvetesic et al. (2016) showed via unbiased shotgun MS in editing-deficient E. coli that only norvaline misincorporates (10% of measured Leu residues under microaerobic conditions, preferentially via tRNA(Leu)(CAG)) while Ile does not, and Ling et al. (2023) used a photocaged (neutral) glutamate derivative for EcLeuRS, but raw datasets/methods were not inspected to verify whether mass shifts matching L-homocysteate (residue mass 165.010 Da) or unprotected anionic sulfonate substrates were explicitly screened and excluded.",
+      "suggested_followup_query": "\"EcLeuRS\" \"unprotected\" OR \"free glutamate\" OR \"sulfonate\" OR \"cysteate\" OR \"homocysteate\" \"not incorporated\" OR \"no incorporation\" OR \"failed\" DOI"
+    }
+  ],
+  "summary_verdict": "NO_DIRECT_PROVENANCE_FOUND",
+  "strongest_negative_evidence_gap": "No peer-reviewed article directly proves NEG-C4a universally. The strongest peer-reviewed negative and constraint evidence comes from four complementary but scoped lines: (1) Shulgina & Eddy (2021) screened 251,571 GenBank bacterial and archaeal genomes (46,384 bacterial and 2,309 archaeal species) and found zero GAA (or other glutamate) sense-codon reassignments, but Codetta is explicitly blind to novel non-canonical amino acids and ambiguous decoding; (2) canonical bacterial LeuRS exhibits a largely hydrophobic leucine side-chain pocket (Cusack et al., 2000), strong synthetic-site discrimination (D = 31,429 vs. ultra-pure Ile; D = 116 vs. norvaline; Cvetesic et al., 2014), in vivo cyclization-editing of homocysteine (Jakubowski, 1995), and CP1-mediated exclusion of six neutral non-canonical analogs (Tang & Tirrell, 2002), yet none of these studies directly assayed L-homocysteate (whose oxidized -SO3- group cannot undergo thiolactone cyclization) or divergent bacterial LeuRS homologs with remodeled pockets or altered/absent editing; (3) canonical E. coli LeuRS enforces strict D-loop alpha/beta length, fixed G18G19 positioning, A15-U48, A20a, and A73 identity elements (Asahara et al., 1998; Tocchini-Valentini et al., 2000), yet it is anticodon-independent and those studies did not test divergent LeuRS homologs or elongated tRNA(UUC) scaffolds with enlarged D-loops; and (4) the sole characterized bacterial MetM (S. albulus; Hasebe et al., 2024) converts O-phospho-L-homoserine to L-homocysteine using MetO-thiocarboxylate/Na2S/Na2S2 without reporting any assay of sulfite or L-homocysteate, leaving both enzymatic L-homocysteate synthesis by divergent MetM-like homologs and its aminoacylation onto elongated tRNA(UUC) by divergent LeuRS homologs unrefuted."
+}

@@ -1,0 +1,163 @@
+{
+  "checked_workers": 13,
+  "all_blind_verified": true,
+  "total_actual_search_web_calls": 860,
+  "total_local_workspace_tool_calls": 0,
+  "workers": [
+    {
+      "agent_id": "SPEC-C1",
+      "conversation_id": "87bbaf44-9ee9-4130-8b6f-806ee0c4a395",
+      "transcript_exists": true,
+      "tool_call_counts": {
+        "search_web": 62,
+        "send_message": 1
+      },
+      "actual_search_web_calls": 62,
+      "local_workspace_tool_calls": 0,
+      "blindness_verified": true
+    },
+    {
+      "agent_id": "SPEC-C2",
+      "conversation_id": "7820295c-bbd7-4c98-aea3-3f53e81b6522",
+      "transcript_exists": true,
+      "tool_call_counts": {
+        "search_web": 67,
+        "send_message": 1
+      },
+      "actual_search_web_calls": 67,
+      "local_workspace_tool_calls": 0,
+      "blindness_verified": true
+    },
+    {
+      "agent_id": "SPEC-C3",
+      "conversation_id": "8b018575-2214-4445-b6d3-c3846f5687d8",
+      "transcript_exists": true,
+      "tool_call_counts": {
+        "search_web": 98,
+        "send_message": 1
+      },
+      "actual_search_web_calls": 98,
+      "local_workspace_tool_calls": 0,
+      "blindness_verified": true
+    },
+    {
+      "agent_id": "SPEC-C4a",
+      "conversation_id": "e53acbf3-5f2c-47a6-a87f-599b3189552d",
+      "transcript_exists": true,
+      "tool_call_counts": {
+        "search_web": 116,
+        "send_message": 1
+      },
+      "actual_search_web_calls": 116,
+      "local_workspace_tool_calls": 0,
+      "blindness_verified": true
+    },
+    {
+      "agent_id": "SPEC-C4b",
+      "conversation_id": "1ea239c6-e3ff-43a1-9c65-da41be8c1415",
+      "transcript_exists": true,
+      "tool_call_counts": {
+        "search_web": 81,
+        "send_message": 1
+      },
+      "actual_search_web_calls": 81,
+      "local_workspace_tool_calls": 0,
+      "blindness_verified": true
+    },
+    {
+      "agent_id": "SPEC-C5",
+      "conversation_id": "3afb0c9d-e45b-483e-8da7-ea6f240ccf8a",
+      "transcript_exists": true,
+      "tool_call_counts": {
+        "search_web": 109,
+        "send_message": 1
+      },
+      "actual_search_web_calls": 109,
+      "local_workspace_tool_calls": 0,
+      "blindness_verified": true
+    },
+    {
+      "agent_id": "GEN-JOINT",
+      "conversation_id": "3de509af-d14d-467d-a4a3-85b2cff97dbf",
+      "transcript_exists": true,
+      "tool_call_counts": {
+        "search_web": 77,
+        "send_message": 1
+      },
+      "actual_search_web_calls": 77,
+      "local_workspace_tool_calls": 0,
+      "blindness_verified": true
+    },
+    {
+      "agent_id": "GD-01",
+      "conversation_id": "30ace098-aea2-487b-a916-df35e898562f",
+      "transcript_exists": true,
+      "tool_call_counts": {
+        "search_web": 101,
+        "send_message": 2
+      },
+      "actual_search_web_calls": 101,
+      "local_workspace_tool_calls": 0,
+      "blindness_verified": true
+    },
+    {
+      "agent_id": "AUD-01a",
+      "conversation_id": "71fbb0ab-3332-4899-9640-19e378cbe3a3",
+      "transcript_exists": true,
+      "tool_call_counts": {
+        "search_web": 38,
+        "send_message": 1
+      },
+      "actual_search_web_calls": 38,
+      "local_workspace_tool_calls": 0,
+      "blindness_verified": true
+    },
+    {
+      "agent_id": "AUD-01b",
+      "conversation_id": "b32b7d93-03b3-4451-b5f7-29a99c16d205",
+      "transcript_exists": true,
+      "tool_call_counts": {
+        "search_web": 40,
+        "send_message": 1
+      },
+      "actual_search_web_calls": 40,
+      "local_workspace_tool_calls": 0,
+      "blindness_verified": true
+    },
+    {
+      "agent_id": "AUD-01c",
+      "conversation_id": "6c2385e8-1f6f-42db-bc58-66074af5572d",
+      "transcript_exists": true,
+      "tool_call_counts": {
+        "search_web": 47,
+        "send_message": 1
+      },
+      "actual_search_web_calls": 47,
+      "local_workspace_tool_calls": 0,
+      "blindness_verified": true
+    },
+    {
+      "agent_id": "ADJ-01",
+      "conversation_id": "e518425d-9953-46fc-9ad2-ec1d184d9674",
+      "transcript_exists": true,
+      "tool_call_counts": {
+        "search_web": 24,
+        "send_message": 1
+      },
+      "actual_search_web_calls": 24,
+      "local_workspace_tool_calls": 0,
+      "blindness_verified": true
+    },
+    {
+      "agent_id": "GRD-01",
+      "conversation_id": "5930822a-23a5-4e81-bf4a-2760c01388fe",
+      "transcript_exists": true,
+      "tool_call_counts": {
+        "send_message": 1
+      },
+      "actual_search_web_calls": 0,
+      "local_workspace_tool_calls": 0,
+      "blindness_verified": true
+    }
+  ]
+}

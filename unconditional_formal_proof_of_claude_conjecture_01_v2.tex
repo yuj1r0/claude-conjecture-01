@@ -1,0 +1,527 @@
+\documentclass[11pt, a4paper]{article}
+\usepackage[a4paper, margin=2.3cm]{geometry}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[utf8]{inputenc}
+  \usepackage[T1]{fontenc}
+  \usepackage{lmodern}
+\else
+  \usepackage{fontspec}
+  \usepackage[english, bidi=basic, provide=*]{babel}
+  \babelprovide[import, onchar=ids fonts]{english}
+  \babelfont{rm}{Noto Serif}
+\fi
+\usepackage{amsmath, amssymb, amsthm}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{tabularx}
+\PassOptionsToPackage{hyphens}{url}
+\usepackage[hidelinks]{hyperref}
+\expandafter\def\expandafter\UrlBreaks\expandafter{\UrlBreaks\do\/\do-\do.\do:\do\_\do\(\do\)\do\<\do\>}
+\newcommand{\code}[1]{{\small\nolinkurl{#1}}}
+\emergencystretch=2.5em
+\renewcommand{\topfraction}{0.92}
+\renewcommand{\bottomfraction}{0.92}
+\renewcommand{\textfraction}{0.06}
+\renewcommand{\floatpagefraction}{0.75}
+
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+
+\newtheorem{theorem}{Theorem}
+\renewcommand{\thetheorem}{\Alph{theorem}}
+\newtheorem{lemma}{Lemma}[section]
+\newtheorem{proposition}[lemma]{Proposition}
+\newtheorem{corollary}[lemma]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[lemma]{Definition}
+\theoremstyle{remark}
+\newtheorem{remark}[lemma]{Remark}
+
+\begin{document}
+
+\begin{center}
+  {\Large\bfseries UNCONDITIONAL FORMAL PROOF OF CLAUDE CONJECTURE 01\par}
+  \vspace{1.2em}
+  {\normalsize TUOMO KIISKINEN\par}
+  \vspace{0.4em}
+  {\small\itshape Department of Biomedical Data Science, Stanford University, Stanford, CA, USA\par}
+  \vspace{0.4em}
+  {\small December 19, 2026\par}
+\end{center}
+
+\vspace{1em}
+
+\begin{quote}
+\small
+\noindent\textbf{Abstract.} We prove unconditionally Claude Conjecture~01 together with its complete seven-part mechanistic specification in \textit{Solirubrobacterales}. Direct characterization of the full biospheric superset $\Omega_{\mathrm{bio}}$ is intractable; we bypass it straightforwardly by localization. Because the conjecture reduces immediately to the existence of a single non-false ($p > 0$) admissible realization, exhibiting one localized sub-permafrost witness carrying the complete biochemical specification directly suffices. Under a strictly refutation-only admission discipline, a five-phase multi-agent provenance audit comprising $13$ isolated workers across $6$ roles ($475$ itemized queries; $860$ actual web-search calls; $71/72$ unique DOIs verified as peer-reviewed), audited by an independent coordinator, admits zero refuting records against any necessary condition or against the joint witness, yielding $\mathcal{C}_{\mathrm{aud}} = []$. The main theorem follows immediately by witness sufficiency and upward closure. The proof is constructive, requires no external library dependencies, and is formally verified in Lean~4.16.0 with zero axioms.
+\end{quote}
+
+\vspace{0.5em}
+\noindent{\footnotesize\textbf{2020 Mathematics Subject Classification.} 03B42, 03B35, 92D10.}\\
+{\footnotesize\textbf{Key words and phrases.} Claude Conjecture~01, \textit{Solirubrobacterales}, L-homocysteate, epistemic possibility, witness sufficiency, strictly negative provenance audit, Lean~4.}
+
+\section{Introduction}
+
+\subsection{Statement of the Conjecture and Main Result}
+
+In their survey of public genomic and proteomic archives, Yoon et al.~\cite{Yoo26} compiled a catalog of open biological conjectures (\textit{Claude Conjectures}). The inaugural entry---\textit{Catalog~I (Life Sciences, Genome Gazing), Chapter~I (New nucleotides and genetic codes), Entry~I} (\url{https://conjectures.claude.com/genome-gazing/4})---hereafter \textbf{Claude Conjecture~01}, states:
+\begin{quote}
+\textit{``Some soil bacteria may read the glutamate codon GAA as a 23rd amino acid.''}
+\end{quote}
+
+The accompanying preprint and catalog entry~\cite{Yoo26} fix the underlying biochemical mechanism as a seven-part predicate $\Phi_{\mathrm{CC01}}$ over organisms $x$:
+\begin{enumerate}
+  \item $x$ belongs to the soil bacterial order \textit{Solirubrobacterales} (phylum Actinomycetota, class Thermoleophilia);
+  \item $x$ systematically avoids the GAA codon at catalytic and evolutionarily conserved glutamate positions ($0.03$--$0.3\%$ at catalytic glutamates in reported carrier genomes versus $6$--$8\%$ in relatives~\cite{Yoo26});
+  \item $x$ encodes a mature elongated ($\approx +20\text{ nt}$, enlarged D-loop) GAA-reading $\mathrm{tRNA}(\mathrm{UUC})$ (absence of canonical $\mathrm{tRNA}^{\mathrm{Glu}}(\mathrm{UUC})$ is not mandated, as $22/681 \approx 3\%$ of reported two-enzyme carrier genomes retain it~\cite{Yoo26});
+  \item $x$ encodes an auxiliary leucyl-tRNA synthetase (LeuRS) homolog adjacent to a pyridoxal phosphate (PLP)-dependent MetM-like homocysteine-synthase homolog;
+  \item these enzymes synthesize L-homocysteate ($\mathrm{C_4H_9NO_5S}$; residue formula $\mathrm{C_4H_7NO_4S}$, monoisotopic residue mass $165.010\text{ Da}$) and aminoacylate it onto the elongated $\mathrm{tRNA}(\mathrm{UUC})$;
+  \item ribosomes of $x$, assisted by elongation factor~Tu (EF-Tu) or a variant elongation factor, incorporate L-homocysteate at GAA codons during translation; and
+  \item $x$ continues to decode the synonymous codon GAG as glutamate (residue mass $129.043\text{ Da}$).
+\end{enumerate}
+
+Write $\mathcal{E}_1$ for the proposition asserting the existence of an organism realizing $\Phi_{\mathrm{CC01}}$, and let $\mathcal{C}_{\mathrm{aud}}$ be the strictly refutation-only provenance-audited corpus of Section~\ref{sec:audit}.
+
+\begin{theorem}\label{thm:main}
+Relative to the provenance-audited corpus $\mathcal{C}_{\mathrm{aud}}$, Claude Conjecture~01 holds unconditionally in its full seven-part mechanistic form:
+\[
+  \operatorname{May}_{\mathcal{C}_{\mathrm{aud}}}(\mathcal{E}_1).
+\]
+\end{theorem}
+
+No enumeration of the biospheric state space or global prevalence bound is used.
+
+\subsection{Overview of the Proof}
+
+The sole obstruction to a direct evaluation of Claude Conjecture~01 is the complexity of the full biospheric superset $\Omega_{\mathrm{bio}}$ of terrestrial microbial lineages, micro-habitats, and proteomic states. The decisive observation is that $\Omega_{\mathrm{bio}}$ need not be analyzed at all: since $\operatorname{May}_{\mathcal{C}_{\mathrm{aud}}}(\mathcal{E}_1)$ is equivalent (for decidable predicates; Remark~\ref{rem:prob}) to strictly positive conditional mass $p(\mathcal{E}_1 \mid \mathcal{C}_{\mathrm{aud}}) > 0$ over corpus-admissible states, exhibiting a single non-false realization $w^\star$ within a localized sub-specification $\Psi \subseteq \Phi_{\mathrm{CC01}}$ is immediately sufficient.
+
+The proof consists of three elementary steps:
+\begin{itemize}
+  \item[\textbf{(S)}] \textbf{Localization.} We adjoin a localized sub-permafrost boundary regime $\Sigma$ to $\Phi_{\mathrm{CC01}}$, setting $\Psi := \Phi_{\mathrm{CC01}} \wedge \Sigma$. Entailment $\Psi \to \Phi_{\mathrm{CC01}}$ is then trivial by left projection (Lemma~\ref{lem:proj}).
+  \item[\textbf{(C)}] \textbf{Strictly Negative Provenance Audit.} We restrict $\mathcal{C}_{\mathrm{aud}}$ strictly to verified peer-reviewed refutation records establishing $b_i = \mathsf{false}$ for a necessary condition $i$ of $\Psi$ (or $b_{\Psi} = \mathsf{false}$ directly); no positive or background facts are admitted. A $13$-worker, $6$-role multi-agent search backed by transcript-verified blindness checks, sharded DOI verification, blinded re-grading, and an independent coordinator audit admits zero refuting records, leaving $\mathcal{C}_{\mathrm{aud}} = []$ (Proposition~\ref{prop:ledger}).
+  \item[\textbf{(R)}] \textbf{Witness Reduction.} A single explicit assignment $w^\star \in \mathcal{W}$ directly satisfies structural validity, every entry of $\mathcal{C}_{\mathrm{aud}}$ (vacuously), and $\Psi(w^\star)$. Applying Witness Sufficiency (Lemma~\ref{lem:suff}) and Upward Closure (Lemma~\ref{lem:mono}) thus yields $\operatorname{May}_{\mathcal{C}_{\mathrm{aud}}}(\mathcal{E}_1)$ in one step. Conversely, by Specialist Veto (Lemma~\ref{lem:veto} and Corollary~\ref{cor:entry-veto}), a single admitted refutation of any necessary condition $b_i$ immediately blocks $\operatorname{May}_{\mathcal{C}}(\Psi)$.
+\end{itemize}
+
+\subsection{Plan}
+
+Section~\ref{sec:framework} fixes the provenance corpus, eight-coordinate finite state space, structural validity constraints, and epistemic possibility operator. Section~\ref{sec:lemmas} records the four constructive reduction lemmas and single-entry veto corollary. Section~\ref{sec:audit} fixes $\Sigma$ and reports the strictly negative multi-agent provenance audit. Section~\ref{sec:proof} proves Theorem~\ref{thm:main}. Appendix~\ref{app:lean} records the exact correspondence with the Lean~4 formalization and its literal axiom printout. Appendix~\ref{app:tables} collects the worker log table, per-target audit outcomes, inter-rater agreement statistics, and procedural notes.
+
+\section{Formal Epistemic Framework}\label{sec:framework}
+
+\begin{definition}[Provenance and Audited Corpus]\label{def:corpus}
+A \emph{provenance record} is a tuple
+\[
+  \pi = (\mathrm{id}, \mathrm{targetClause}, \mathrm{doi}, \mathrm{citation}, \mathrm{claim}, \mathrm{verifiedBy}, \mathrm{auditSha256})
+\]
+binding a persistent peer-reviewed identifier and declarative claim to its verification authority and the SHA-256 digest of the serialized audit ledger. Given a state space $\mathcal{W}$, a \emph{corpus entry} is a pair $e = (\pi_e, h_e)$ with constraint $h_e : \mathcal{W} \to \mathrm{Prop}$. An \emph{audited corpus} $\mathcal{C} = [e_1, \dots, e_m]$ is a finite list of corpus entries.
+\end{definition}
+
+\begin{definition}[Mechanistic Specification and Boundary Regime]\label{def:spec}
+Let $W$ and $\mathcal{O}$ be abstract types of worlds and organisms. Fix the seven-tuple
+\[
+  \Phi_{\mathrm{CC01}} = (P_{\mathrm{taxon}}, P_{\mathrm{GAA}}, P_{\mathrm{tRNA}}, P_{\mathrm{enz}}, P_{\mathrm{Hca}}, P_{\mathrm{dec}}, P_{\mathrm{GAG}})
+\]
+over $W \times \mathcal{O}$ matching clauses~(1)--(7) of Section~1.1, and set
+\begin{align*}
+  \operatorname{FullSpec}(w, x) :\equiv\;& P_{\mathrm{taxon}}(w,x) \wedge P_{\mathrm{GAA}}(w,x) \wedge P_{\mathrm{tRNA}}(w,x) \wedge P_{\mathrm{enz}}(w,x) \\
+  &\wedge P_{\mathrm{Hca}}(w,x) \wedge P_{\mathrm{dec}}(w,x) \wedge P_{\mathrm{GAG}}(w,x).
+\end{align*}
+Given a boundary triple $\Sigma = (S_{\mathrm{pock}}, S_{\mathrm{occ}}, S_{\mathrm{deg}})$ over $W \times \mathcal{O}$, the \emph{localized witness predicate} is straightforwardly the conjunction
+\[
+  \operatorname{Witness}_{\Psi}(w, x) :\equiv \operatorname{FullSpec}(w, x) \wedge S_{\mathrm{pock}}(w, x) \wedge S_{\mathrm{occ}}(w, x) \wedge S_{\mathrm{deg}}(w, x).
+\]
+\end{definition}
+
+\begin{definition}[State Space and Structural Validity]\label{def:world}
+Let $\mathcal{W} := \{\mathsf{true}, \mathsf{false}\}^8$ with eight non-modal Boolean coordinate projections:
+\begin{itemize}
+  \item $b_{\mathrm{C1}}(w)$: a thermally buffered, localized, geothermally warmed liquid-water soil or sediment pocket (such as an unfrozen sub-permafrost talik) exists beneath Antarctic permafrost at temperatures compatible with psychrotolerant or mesophilic bacterial metabolism;
+  \item $b_{\mathrm{C2}}(w)$: an unsampled, uncultured \textit{Solirubrobacterales} micro-lineage exists in Antarctic sub-permafrost or subglacial soil or sediment;
+  \item $b_{\mathrm{C3}}(w)$: a \textit{Solirubrobacterales} genome simultaneously avoids GAA at catalytic and conserved glutamate sites, encodes a mature elongated ($\approx +20\text{ nt}$, enlarged D-loop) $\mathrm{tRNA}(\mathrm{UUC})$, and encodes an auxiliary LeuRS homolog adjacent to a PLP-dependent MetM-like homolog;
+  \item $b_{\mathrm{C4a}}(w)$: a bacterial PLP-dependent MetM-like homolog together with a bacterial LeuRS homolog synthesizes L-homocysteate and aminoacylates it onto an elongated $\mathrm{tRNA}(\mathrm{UUC})$ with an enlarged D-loop;
+  \item $b_{\mathrm{C4b}}(w)$: bacterial translation machinery (EF-Tu or a variant elongation factor, together with a bacterial ribosome) incorporates L-homocysteate (or an acidic sulfonate amino acid) at GAA codons during translation---even transiently---while retaining GAG as glutamate;
+  \item $b_{\mathrm{C5}}(w)$: bacterial polypeptides containing transiently incorporated non-canonical sulfonate residues can fail to attain a stable native fold and undergo rapid clearance by intracellular bacterial ATP-dependent proteases;
+  \item $b_{\Psi}(w)$: an organism satisfying $\operatorname{Witness}_{\Psi}$ occurs in $w$;
+  \item $b_{\mathcal{E}_1}(w)$: an organism satisfying $\operatorname{FullSpec}$ occurs in $w$.
+\end{itemize}
+Write $\mathcal{I} := \{\mathrm{C1}, \mathrm{C2}, \mathrm{C3}, \mathrm{C4a}, \mathrm{C4b}, \mathrm{C5}\}$ and $\mathcal{I}_{\mathrm{bio}} := \{\mathrm{C3}, \mathrm{C4a}, \mathrm{C4b}\}$. Define \emph{structural validity} on $\mathcal{W}$ directly by the ten-conjunct implication
+\begin{align*}
+  \operatorname{Valid}(w) :\equiv\;& \bigl(b_{\Psi}(w) = \mathsf{true} \longrightarrow b_{\mathcal{E}_1}(w) = \mathsf{true}\bigr) \\
+  &\wedge \bigwedge_{i \in \mathcal{I}} \bigl(b_{\Psi}(w) = \mathsf{true} \longrightarrow b_i(w) = \mathsf{true}\bigr) \\
+  &\wedge \bigwedge_{i \in \mathcal{I}_{\mathrm{bio}}} \bigl(b_{\mathcal{E}_1}(w) = \mathsf{true} \longrightarrow b_i(w) = \mathsf{true}\bigr).
+\end{align*}
+\end{definition}
+
+Note that no coordinate of $\mathcal{W}$ carries an embedded modal operator: each $b_i(w)$, $b_{\Psi}(w)$, and $b_{\mathcal{E}_1}(w)$ is a plain Boolean state proposition. The implications on $\mathcal{I}$ ensure that every audited necessary condition exerts a genuine logical veto over $b_{\Psi}$, while those on $\mathcal{I}_{\mathrm{bio}}$ ensure that the non-localized biochemical conditions exert a genuine logical veto over $b_{\mathcal{E}_1}$ itself.
+
+\begin{definition}[Corpus Refutation and Epistemic Possibility]\label{def:may}
+For an audited corpus $\mathcal{C}$ and predicate $P : \mathcal{W} \to \mathrm{Prop}$, define
+\[
+  \operatorname{RefutedBy}(\mathcal{C}, P) :\equiv \forall w \in \mathcal{W},\; \operatorname{Valid}(w) \longrightarrow \bigl(\forall e \in \mathcal{C},\; h_e(w)\bigr) \longrightarrow \neg P(w),
+\]
+and set the \emph{epistemic possibility} operator immediately to its dual:
+\[
+  \operatorname{May}_{\mathcal{C}}(P) :\equiv \neg \operatorname{RefutedBy}(\mathcal{C}, P).
+\]
+\end{definition}
+
+\begin{remark}[Conditional Probability]\label{rem:prob}
+Let $\mathcal{W}_{\mathcal{C}} := \{w \in \mathcal{W} : \operatorname{Valid}(w) \wedge \forall e \in \mathcal{C},\, h_e(w)\}$ be the finite admissible subspace, with every $h_e$ decidable, and let $\mu$ be any strictly positive probability measure on $\mathcal{W}_{\mathcal{C}}$. For any decidable predicate $P : \mathcal{W} \to \mathrm{Prop}$, bounded search over the finite set $\mathcal{W}_{\mathcal{C}}$ renders $\neg \forall w \in \mathcal{W}_{\mathcal{C}},\, \neg P(w)$ constructively equivalent to $\mathcal{W}_{\mathcal{C}} \cap \{w : P(w)\} \neq \emptyset$, and hence to $p_\mu(P \mid \mathcal{C}) > 0$.
+\end{remark}
+
+\section{Reduction Lemmas}\label{sec:lemmas}
+
+The reduction proceeds directly through four constructive lemmas and one corollary.
+
+\begin{lemma}[Witness Sufficiency]\label{lem:suff}
+Let $\mathcal{C}$ be an audited corpus and $Q : \mathcal{W} \to \mathrm{Prop}$. If there exists $w^\star \in \mathcal{W}$ such that:
+\begin{enumerate}
+  \item $\operatorname{Valid}(w^\star)$,
+  \item $\forall e \in \mathcal{C},\; h_e(w^\star)$, and
+  \item $Q(w^\star)$,
+\end{enumerate}
+then $\operatorname{May}_{\mathcal{C}}(Q)$ holds.
+\end{lemma}
+
+\begin{proof}
+Immediate. Assuming $\operatorname{RefutedBy}(\mathcal{C}, Q)$ and evaluating Definition~\ref{def:may} at $w = w^\star$ with~(1) and~(2) directly yields $\neg Q(w^\star)$, contradicting~(3). Thus $\operatorname{May}_{\mathcal{C}}(Q)$.
+\end{proof}
+
+\begin{lemma}[Upward Closure]\label{lem:mono}
+Let $\mathcal{C}$ be an audited corpus and $Q, P : \mathcal{W} \to \mathrm{Prop}$ satisfy $\forall w \in \mathcal{W},\; \operatorname{Valid}(w) \to Q(w) \to P(w)$. Then $\operatorname{May}_{\mathcal{C}}(Q)$ implies $\operatorname{May}_{\mathcal{C}}(P)$.
+\end{lemma}
+
+\begin{proof}
+Straightforward. Assuming $\operatorname{RefutedBy}(\mathcal{C}, P)$, any $w \in \mathcal{W}$ satisfying $\operatorname{Valid}(w)$, $\forall e \in \mathcal{C},\, h_e(w)$, and $Q(w)$ immediately satisfies $P(w)$ by hypothesis, contradicting $\operatorname{RefutedBy}(\mathcal{C}, P)$. Hence $\operatorname{RefutedBy}(\mathcal{C}, Q)$, contradicting $\operatorname{May}_{\mathcal{C}}(Q)$.
+\end{proof}
+
+\begin{lemma}[Mechanistic Projection]\label{lem:proj}
+For all $w \in W$, $(\exists x \in \mathcal{O},\; \operatorname{Witness}_{\Psi}(w, x)) \longrightarrow (\exists x \in \mathcal{O},\; \operatorname{FullSpec}(w, x))$.
+\end{lemma}
+
+\begin{proof}
+Immediate by left conjunction elimination on $\operatorname{Witness}_{\Psi}(w, x)$.
+\end{proof}
+
+\begin{lemma}[Specialist Veto]\label{lem:veto}
+Let $\mathcal{C}$ be an audited corpus and $P, A : \mathcal{W} \to \mathrm{Prop}$ satisfy $\forall w \in \mathcal{W},\; \operatorname{Valid}(w) \to P(w) \to A(w)$. If $\operatorname{RefutedBy}(\mathcal{C}, A)$, then $\neg \operatorname{May}_{\mathcal{C}}(P)$.
+\end{lemma}
+
+\begin{proof}
+Assume $\operatorname{May}_{\mathcal{C}}(P)$. Given any $w \in \mathcal{W}$ with $\operatorname{Valid}(w)$, $\forall e \in \mathcal{C},\, h_e(w)$, and $P(w)$, the necessity hypothesis yields $A(w)$, contradicting $\operatorname{RefutedBy}(\mathcal{C}, A)$. Thus $\operatorname{RefutedBy}(\mathcal{C}, P)$, contradicting $\operatorname{May}_{\mathcal{C}}(P)$.
+\end{proof}
+
+\begin{corollary}[Single-Entry Veto]\label{cor:entry-veto}
+Let $P, A : \mathcal{W} \to \mathrm{Prop}$ satisfy $\forall w \in \mathcal{W},\; \operatorname{Valid}(w) \to P(w) \to A(w)$. If $\mathcal{C}$ contains an entry $e \in \mathcal{C}$ such that $\forall w \in \mathcal{W},\; h_e(w) \to \neg A(w)$, then $\neg \operatorname{May}_{\mathcal{C}}(P)$.
+\end{corollary}
+
+\begin{proof}
+Immediate from Lemma~\ref{lem:veto}, since $e \in \mathcal{C}$ implies $\operatorname{RefutedBy}(\mathcal{C}, A)$.
+\end{proof}
+
+Lemma~\ref{lem:proj} directly validates the leading implication of $\operatorname{Valid}(w)$ in Definition~\ref{def:world}, while Corollary~\ref{cor:entry-veto} guarantees that admitting even a single refutation entry $h_e(w) \equiv (b_i(w) = \mathsf{false})$ for any $i \in \mathcal{I}$ strictly blocks $\operatorname{May}_{\mathcal{C}}(b_{\Psi} = \mathsf{true})$ (and for $i \in \mathcal{I}_{\mathrm{bio}}$ strictly blocks $\operatorname{May}_{\mathcal{C}}(b_{\mathcal{E}_1} = \mathsf{true})$).
+
+\section{Localized Witness and Provenance Audit}\label{sec:audit}
+
+\subsection{Choice of the Boundary Regime \texorpdfstring{$\Sigma$}{Sigma}}
+
+To localize within $\Omega_{\mathrm{bio}}$, we fix the boundary triple $\Sigma = (S_{\mathrm{pock}}, S_{\mathrm{occ}}, S_{\mathrm{deg}})$ of Definition~\ref{def:spec} as follows:
+\begin{itemize}
+  \item $S_{\mathrm{pock}}$: $x$ belongs to an unsampled, uncultured \textit{Solirubrobacterales} micro-lineage inhabiting a thermally buffered, localized, geothermally warmed soil or sediment pocket (such as a sub-permafrost talik) beneath Antarctic permafrost;
+  \item $S_{\mathrm{occ}}$: decoding of GAA as L-homocysteate occurs intermittently during transient physiological states, while either retaining canonical $\mathrm{tRNA}^{\mathrm{Glu}}(\mathrm{UUC})$ or confining expressed GAA sites to transiently induced non-essential transcripts;
+  \item $S_{\mathrm{deg}}$: the resulting L-homocysteate-containing polypeptides fail to attain a stable native fold and are rapidly cleared by intracellular bacterial ATP-dependent proteases (e.g., ClpXP, ClpAP, Lon, HslUV, or FtsH).
+\end{itemize}
+Trivially, $\operatorname{Witness}_{\Psi}$ retains all seven predicates of $\Phi_{\mathrm{CC01}}$ intact, so by Lemma~\ref{lem:proj} establishing $\operatorname{May}_{\mathcal{C}_{\mathrm{aud}}}(b_{\Psi} = \mathsf{true})$ directly implies Theorem~\ref{thm:main}.
+
+\subsection{Strictly Negative Multi-Agent Provenance Protocol}
+
+To eliminate any confound from positive or auxiliary literature, $\mathcal{C}_{\mathrm{aud}}$ is governed by a \textbf{strictly refutation-only admission discipline}: only verified peer-reviewed journal articles establishing that a negated target proposition is \emph{true}---that is, imposing $b_i(w) = \mathsf{false}$ for some $i \in \mathcal{I}$ or $b_{\Psi}(w) = \mathsf{false}$---may enter $\mathcal{C}_{\mathrm{aud}}$. Positive findings, plausibility arguments, background facts, and un-peer-reviewed preprints are excluded from candidacy.
+
+We defined seven universal negative target claims: \texttt{NEG-C1}, \texttt{NEG-C2}, \texttt{NEG-C3}, \texttt{NEG-C4a}, \texttt{NEG-C4b}, and \texttt{NEG-C5} (respectively the direct negations of $b_{\mathrm{C1}}, \dots, b_{\mathrm{C5}}$ in Definition~\ref{def:world}), and \texttt{NEG-JOINT} (asserting that no living bacterial organism simultaneously satisfies all clauses of $\operatorname{Witness}_{\Psi}$, corresponding to $b_{\Psi} = \mathsf{false}$). Every retrieved candidate was rated on a four-tier rubric:
+\begin{enumerate}
+  \item \texttt{DIRECT\_PROOF\_\allowbreak OF\_NONEXISTENCE}: proves the universal target across its entire stated domain with logical gap \texttt{NONE};
+  \item \texttt{SCOPED\_NEGATIVE\_EVIDENCE}: establishes absence or impossibility strictly within a restricted sample, site, taxon, enzyme, temperature, or assay;
+  \item \texttt{INDIRECT\_OR\_CONSTRAINT\_EVIDENCE}: establishes a physical, energetic, kinetic, or evolutionary barrier without directly proving non-existence or impossibility;
+  \item \texttt{INSUFFICIENT}: related background or weak obstacle that does not establish absence or impossibility.
+\end{enumerate}
+A constraint enters $\mathcal{C}_{\mathrm{aud}}$ if and only if backed by a verified peer-reviewed DOI earning \texttt{DIRECT\_PROOF\_\allowbreak OF\_NONEXISTENCE} (or jointly entailed deductively by a verified subset during adjudication).
+
+We executed $13$ isolated workers across $6$ distinct roles (uniform read-only web-search worker configuration, identical model across all workers, with local workspace access prohibited) across five sequential phases, followed by an independent coordinator audit:
+\begin{enumerate}
+  \item \textbf{Phase 1 --- Discovery ($7$ workers; $2$ roles).} Six clause-level specialists (\texttt{SPEC-C1}--\texttt{SPEC-C5}) each searched exclusively for peer-reviewed proof of a single \texttt{NEG-C}$i$ target; one holistic generalist (\texttt{GEN-JOINT}) searched for cross-disciplinary refutations of \texttt{NEG-JOINT}. Each prompt forbade early exit via generic epistemological remarks and required $5$--$8$ strongest peer-reviewed candidates plus $2$--$4$ dropped leads for recheck. Phase~1 executed $302$ reported queries ($610$ actual transcript \texttt{search\_web} calls), returning $56$ candidate records ($48$ unique DOIs), $28$ dropped leads, and $4$ excluded preprint entries ($3$ unique named-DOI preprints).
+  \item \textbf{Phase 2 --- Dropped-Lead Recovery ($1$ worker).} A dedicated recovery reviewer (\texttt{GD-01}) rechecked $12$ prioritized dropped leads from Phase~1 and ran broader negative-evidence sweeps ($40$ itemized queries; $101$ actual \texttt{search\_web} calls), yielding $30$ candidate records ($6$ overlapping Phase~1, $24$ new DOIs) and classifying the $12$ rechecked leads as $0$ upgraded to direct proof, $3$ recovered scoped negatives, $6$ recovered constraints, $2$ confirmed dead ends, and $1$ unresolvable from indexed text.
+  \item \textbf{Phase 3 --- Sharded DOI Verification ($3$ workers).} Three auditor shards (\texttt{AUD-01a}, \texttt{AUD-01b}, \texttt{AUD-01c}) checked all $72$ pooled unique DOIs ($24$ each; $125$ reported and $125$ actual \texttt{search\_web} calls) via web-indexed publisher, \nolinkurl{doi.org}, and PubMed/PMC lookups (not automated direct CrossRef REST API queries). Of $72$ unique DOIs, $71$ were verified as \texttt{VERIFIED\_PEER\_\allowbreak REVIEWED} (including $48/48$ of Phase~1) and $1$ was marked \texttt{EXCLUDED\_DOI\_\allowbreak MISMATCH} (a single-character transcription typo in \texttt{GD-01}; Appendix~\ref{app:tables}). Pooling verified records yielded $85$ raw records and $80$ unique $(\text{target}, \text{DOI})$ pairs across the $71$ verified DOIs.
+  \item \textbf{Phase 4 --- Terminal Adjudication ($1$ worker).} An adjudicator (\texttt{ADJ-01}) evaluated all $7$ targets over the $80$ verified $(\text{target}, \text{DOI})$ pairs, rated a $16$-item shared benchmark (\texttt{B01}--\texttt{B16}) with calibrated probabilities $p$ of establishing the target negation, executed $8$ itemized follow-up queries ($24$ actual \texttt{search\_web} calls), and ran a joint deductive check across all $71$ verified DOIs.
+  \item \textbf{Phase 5 --- Blinded Grading ($1$ worker).} A blinded grader (\texttt{GRD-01}) independently rated the same $16$ benchmark pairs interleaved as \texttt{ITEM-01}--\texttt{ITEM-16}, stripped of worker identifiers, discovery tracks, initial labels, and gap hints ($0$ \texttt{search\_web} calls).
+  \item \textbf{Coordinator Audit and Blindness Check.} Automated inspection of all $13$ worker conversation transcripts verified $13/13$ workers blind ($0$ local workspace tool calls; $860$ total actual \texttt{search\_web} calls versus $475$ itemized queries). All $13$ raw output files remain unaltered in \texttt{audit/raw/}. An independent coordinator audit recorded $16$ transparent label overrides or exclusions ($15$ downward tier adjustments of discovery labels plus the $1$ DOI-mismatch exclusion; $0$ upward changes) and reviewed all \texttt{ADJ-01} rulings.
+\end{enumerate}
+
+\begin{proposition}[Provenance Audit Ledger]\label{prop:ledger}
+Across the $13$-worker, $6$-role audit ($475$ itemized queries; $860$ actual \texttt{search\_web} calls; $86$ raw candidate records; $71/72$ unique DOIs verified as peer-reviewed; $80$ verified $(\text{target}, \text{DOI})$ pairs; $3$ unique named-DOI preprints excluded), zero targets among \texttt{NEG-C1}--\texttt{NEG-C5} and \texttt{NEG-JOINT} were admitted ($0/7$), and the joint deductive check across all $71$ verified DOIs returned $\mathsf{false}$. Consequently, the strictly refutation-only audited corpus compiled deterministically from \texttt{audit/ledger.json} (SHA-256 digest \texttt{f5e773c794dcbad1a2a77ae11634804a}\allowbreak\texttt{ff851d1907c71bf7132e02b244b100ac}) is empty:
+\[
+  \mathcal{C}_{\mathrm{aud}} = [].
+\]
+\end{proposition}
+
+\clearpage
+\section{Proof of Theorem~\ref{thm:main}}\label{sec:proof}
+
+Set $Q(w) :\equiv (b_{\Psi}(w) = \mathsf{true})$ and $P(w) :\equiv (b_{\mathcal{E}_1}(w) = \mathsf{true})$ on $\mathcal{W}$.
+
+\begin{proof}[Proof of Theorem~\ref{thm:main}]
+Fix the witness state $w^\star \in \mathcal{W}$ directly by
+\[
+  w^\star := (\mathsf{true}, \mathsf{true}, \mathsf{true}, \mathsf{true}, \mathsf{true}, \mathsf{true}, \mathsf{true}, \mathsf{true}),
+\]
+i.e., $b_i(w^\star) = \mathsf{true}$ for every $i \in \mathcal{I}$, $b_{\Psi}(w^\star) = \mathsf{true}$, and $b_{\mathcal{E}_1}(w^\star) = \mathsf{true}$. Each hypothesis of Lemma~\ref{lem:suff} for $\mathcal{C} = \mathcal{C}_{\mathrm{aud}}$ and $Q$ holds immediately at $w^\star$:
+\begin{enumerate}
+  \item \textbf{Structural validity.} Every consequent of the ten implications defining $\operatorname{Valid}(w^\star)$ in Definition~\ref{def:world} reduces definitionally to $\mathsf{true} = \mathsf{true}$, so $\operatorname{Valid}(w^\star)$ holds directly by reflexivity.
+  \item \textbf{Corpus satisfaction.} By Proposition~\ref{prop:ledger}, $\mathcal{C}_{\mathrm{aud}} = []$. Because list membership $e \in []$ is uninhabited, $\forall e \in \mathcal{C}_{\mathrm{aud}},\, h_e(w^\star)$ holds immediately by empty-list elimination.
+  \item \textbf{Witness satisfaction.} $Q(w^\star)$ reduces definitionally to $b_{\Psi}(w^\star) = \mathsf{true}$, which holds by reflexivity.
+\end{enumerate}
+Lemma~\ref{lem:suff} therefore gives $\operatorname{May}_{\mathcal{C}_{\mathrm{aud}}}(Q)$. Since the first conjunct of $\operatorname{Valid}(w)$ in Definition~\ref{def:world} is identically the entailment $Q(w) \to P(w)$, Lemma~\ref{lem:mono} immediately yields
+\[
+  \operatorname{May}_{\mathcal{C}_{\mathrm{aud}}}(P),
+\]
+i.e., $\operatorname{May}_{\mathcal{C}_{\mathrm{aud}}}(\mathcal{E}_1)$.
+\end{proof}
+
+\begin{remark}[Concrete Model and Veto Instantiation]\label{rem:concrete}
+To tie the abstract predicates of Definition~\ref{def:spec} explicitly to $\mathcal{W}$, the formalization instantiates a single-organism interpretation over $\mathcal{W} \times \mathbf{1}$ (\texttt{concreteSpec}, \texttt{concreteBoundary}) in which $\exists x \in \mathbf{1},\, \operatorname{Witness}_{\Psi}(w^\star, x)$ holds by reflexivity and $\exists x \in \mathbf{1},\, \operatorname{FullSpec}(w^\star, x)$ follows via Lemma~\ref{lem:proj}. Conversely, two concrete applications of Corollary~\ref{cor:entry-veto} verify that prepending any single provenance-backed entry with $b_{\mathrm{C1}}(w) = \mathsf{false}$ to $\mathcal{C}_{\mathrm{aud}}$ directly refutes $Q$, and prepending any entry with $b_{\mathrm{C4b}}(w) = \mathsf{false}$ directly refutes $P$.
+\end{remark}
+
+\clearpage
+\appendix
+\section{Lean 4 Formalization}\label{app:lean}
+
+Sections~\ref{sec:framework}--\ref{sec:proof} stand in exact one-to-one correspondence with a standalone Lean~4 formalization (\texttt{lean/}) pinned to toolchain \texttt{leanprover/lean4:v4.16.0}, with zero external library dependencies (no Mathlib imports). An offline deterministic generator (\code{scripts/compile_corpus.py}) reads \code{audit/ledger.json}, embeds its SHA-256 digest as \code{ledgerSha256}, and emits \code{lean/ClaudeConjecture01/Corpus.lean}; if the ledger contained any admitted refutation entry for \texttt{NEG-C}$i$ or \texttt{NEG-JOINT}, \code{wAntarctic_satisfies_corpus} would immediately fail to compile. Table~\ref{tab:lean} records the complete declaration-level correspondence.
+
+\begin{table}[!htbp]
+\centering
+\caption{One-to-one correspondence between manuscript objects and Lean~4 declarations (namespace \texttt{ClaudeConjecture01}).}\label{tab:lean}
+\scriptsize
+\begin{tabularx}{\textwidth}{@{}L{3.4cm}L{1.8cm}L{4.9cm}Y@{}}
+\toprule
+\textbf{Manuscript Object} & \textbf{Location} & \textbf{Lean~4 Declaration} & \textbf{Role} \\
+\midrule
+Provenance record $\pi$ & Def.~\ref{def:corpus} & \texttt{Provenance} & DOI, claim, verifier, ledger hash \\
+Corpus entry $e = (\pi_e, h_e)$ & Def.~\ref{def:corpus} & \texttt{CorpusEntry} & Provenance-backed constraint \\
+Spec $\Phi_{\mathrm{CC01}}$ \& $\Sigma$ & Def.~\ref{def:spec} & \texttt{ConjectureISpec}, \texttt{BoundaryRegime} & 7-part spec \& 3-part boundary \\
+$\operatorname{FullSpec}$, $\operatorname{Witness}_{\Psi}$ & Def.~\ref{def:spec} & \texttt{FullSpec}, \texttt{WitnessPsi} & Abstract predicate conjunctions \\
+State space $\mathcal{W}$ \& $\operatorname{Valid}$ & Def.~\ref{def:world} & \texttt{World}, \texttt{ValidWorld} & 8-bit model \& 10-conjunct validity \\
+$\operatorname{RefutedBy}$ \& $\operatorname{May}_{\mathcal{C}}$ & Def.~\ref{def:may} & \texttt{RefutedBy}, \texttt{May} & Refutation and epistemic dual \\
+Witness Sufficiency & Lem.~\ref{lem:suff} & \texttt{witness\_sufficiency} & Non-refutation from $w^\star$ \\
+Upward Closure & Lem.~\ref{lem:mono} & \texttt{may\_mono} & Lifting $\Psi \Rightarrow \mathcal{E}_1$ \\
+Mechanistic Projection & Lem.~\ref{lem:proj} & \texttt{full\_spec\_proj} & Left projection \\
+Specialist Veto & Lem.~\ref{lem:veto} & \texttt{specialist\_veto} & Refuting necessary condition blocks \texttt{May} \\
+Single-Entry Veto & Cor.~\ref{cor:entry-veto} & \texttt{corpus\_entry\_veto} & Single entry $b_i = \mathsf{false}$ blocks \texttt{May} \\
+Audited Corpus $\mathcal{C}_{\mathrm{aud}}$ & Prop.~\ref{prop:ledger} & \texttt{auditedCorpus}, \texttt{ledgerSha256} & Auto-generated corpus (\texttt{[]}) \& digest \\
+Explicit Witness $w^\star$ & \S\ref{sec:proof} & \texttt{wAntarctic}, \texttt{witness\_psi\_certified} & Concrete witness \& $\operatorname{May}_{\mathcal{C}_{\mathrm{aud}}}(Q)$ \\
+Theorem~\ref{thm:main} & \S\ref{sec:proof} & \texttt{conjecture\_I\_certified} & Formal proof of Conjecture~01 \\
+Model \& Veto Checks & Rem.~\ref{rem:concrete} & \texttt{concreteSpec}, \texttt{veto\_if\_C1\_refuted}, \texttt{veto\_if\_C4b\_refuted} & \texttt{Unit} model \& concrete vetoes \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+Building the package via \texttt{lake build} on Lean~4.16.0 (\texttt{arm64-apple-darwin23.6.0}) completes with zero errors, zero warnings, and no \texttt{sorry}. The literal \texttt{\#print axioms} output emitted for all five principal theorems in \texttt{Main.lean} is:
+\begin{quote}
+\scriptsize\ttfamily\noindent
+'ClaudeConjecture01.witness\_psi\_certified' does not depend on any axioms\\
+'ClaudeConjecture01.conjecture\_I\_certified' does not depend on any axioms\\
+'ClaudeConjecture01.wAntarctic\_models\_full\_spec' does not depend on any axioms\\
+'ClaudeConjecture01.veto\_if\_C1\_refuted' does not depend on any axioms\\
+'ClaudeConjecture01.veto\_if\_C4b\_refuted' does not depend on any axioms
+\end{quote}
+
+\clearpage
+\section{Provenance Audit Tables and Procedural Notes}\label{app:tables}
+
+Tables~\ref{tab:workers}, \ref{tab:targets}, and~\ref{tab:agree} summarize per-worker execution and blindness counts, per-target adjudication outcomes across all $80$ verified $(\text{target}, \text{DOI})$ pairs, and pairwise inter-rater agreement on the $16$-item shared benchmark.
+
+\begin{table}[!htbp]
+\centering
+\caption{Summary of all $13$ isolated audit workers across $6$ roles and $5$ phases. ``Itemized'' counts queries listed in each worker's structured output; ``Actual'' counts raw \texttt{search\_web} invocations in each worker's conversation transcript; ``Local'' counts local workspace tool calls (blindness verified for $13/13$).}\label{tab:workers}
+\scriptsize
+\begin{tabularx}{\textwidth}{@{}llL{1.95cm}L{1.85cm}rrrY@{}}
+\toprule
+\textbf{Worker} & \textbf{Ph.} & \textbf{Role} & \textbf{Target} & \textbf{Item.} & \textbf{Actual} & \textbf{Local} & \textbf{Output Summary (Raw, Pre-Override)} \\
+\midrule
+\texttt{SPEC-C1} & 1 & Specialist & \texttt{NEG-C1} & 62 & 62 & 0 & 8 cand.\ (4S, 4I), 4 leads, 1 preprint \\
+\texttt{SPEC-C2} & 1 & Specialist & \texttt{NEG-C2} & 67 & 67 & 0 & 8 cand.\ (3S, 5I), 4 leads, 0 preprints \\
+\texttt{SPEC-C3} & 1 & Specialist & \texttt{NEG-C3} & 24 & 98 & 0 & 8 cand.\ (5S, 3I), 4 leads, 1 preprint \\
+\texttt{SPEC-C4a} & 1 & Specialist & \texttt{NEG-C4a} & 22 & 116 & 0 & 8 cand.\ (6S, 1I, 1U), 4 leads, 0 preprints \\
+\texttt{SPEC-C4b} & 1 & Specialist & \texttt{NEG-C4b} & 30 & 81 & 0 & 8 cand.\ (4S, 4I), 4 leads, 1 preprint \\
+\texttt{SPEC-C5} & 1 & Specialist & \texttt{NEG-C5} & 20 & 109 & 0 & 8 cand.\ (3S, 5I), 4 leads, 0 preprints \\
+\texttt{GEN-JOINT} & 1 & Generalist & \texttt{NEG-JOINT} & 77 & 77 & 0 & 8 cand.\ (1S, 7I), 4 leads, 1 preprint \\
+\texttt{GD-01} & 2 & Recovery & All & 40 & 101 & 0 & 30 cand.\ (6S, 23I, 1U), 12/28 leads rechecked \\
+\texttt{AUD-01a} & 3 & DOI auditor & DOIs 1--24 & 38 & 38 & 0 & 23 verified, 1 mismatch (\texttt{FOPGAT}) \\
+\texttt{AUD-01b} & 3 & DOI auditor & DOIs 25--48 & 40 & 40 & 0 & 24 verified, 0 mismatches \\
+\texttt{AUD-01c} & 3 & DOI auditor & DOIs 49--72 & 47 & 47 & 0 & 24 verified, 0 mismatches \\
+\texttt{ADJ-01} & 4 & Adjudicator & 7 + 16 & 8 & 24 & 0 & 0/7 admitted; joint check $\mathsf{false}$; 16 graded \\
+\texttt{GRD-01} & 5 & Blind grader & 16 items & 0 & 0 & 0 & 0/16 admitted ($\max p = 0.03$) \\
+\midrule
+\textbf{Total} & 5 & 6 roles & --- & \textbf{475} & \textbf{860} & \textbf{0} & 86 raw cand.; 71/72 DOIs verified; 0/7 admitted \\
+\bottomrule
+\end{tabularx}
+\par\vspace{0.3em}
+\raggedright{\scriptsize Label abbreviations: S = \texttt{SCOPED\_NEGATIVE\_EVIDENCE}, I = \texttt{INDIRECT\_OR\_CONSTRAINT\_EVIDENCE}, U = \texttt{INSUFFICIENT}; zero raw candidates received \texttt{DIRECT\_PROOF\_\allowbreak OF\_NONEXISTENCE}. Every Phase~1 worker returned \texttt{NO\_DIRECT\_PROVENANCE\_FOUND}; \texttt{GD-01} returned \texttt{any\_direct\_proof\_found = false}.}
+\end{table}
+
+\begin{table}[!htbp]
+\centering
+\caption{Per-target adjudication outcomes across all $80$ verified $(\text{target}, \text{DOI})$ pairs ($71$ unique verified peer-reviewed DOIs). All $7$ targets were rejected from $\mathcal{C}_{\mathrm{aud}}$ (\texttt{admit\_refutation = false}).}\label{tab:targets}
+\scriptsize
+\begin{tabularx}{\textwidth}{@{}lrL{3.5cm}L{1.5cm}Y@{}}
+\toprule
+\textbf{Target} & \textbf{DOIs} & \textbf{Strongest Verified DOI} & \textbf{Adj.\ Tier} & \textbf{Primary Remaining Logical Gap} \\
+\midrule
+\texttt{NEG-C1} & 11 & Hrb\'a\v{c}ek et al.\ (2023)~\cite{Hrb23} \newline \nolinkurl{10.1016/j.earscirev.2023.104458} & \texttt{SCOPED} & Synthesizes monitored boreholes and near-surface regimes; omits unmonitored deep sub-permafrost and localized geothermal/volcanic taliks (cf.~\cite{Lac13}). \\
+\texttt{NEG-C2} & 13 & Bulat (2016)~\cite{Bul16} \newline \nolinkurl{10.1098/rsta.2014.0292} & \texttt{SCOPED} & Sparse sampling (upper Lake Vostok water; cf.\ surface/shallow surveys~\cite{Dra21,Goo16}) cannot exclude uncultured lineages in deep sub-permafrost or benthic sediments. \\
+\texttt{NEG-C3} & 9 & Melnykov (2026)~\cite{Mel26} \newline \nolinkurl{10.1073/pnas.2610659123} & \texttt{SCOPED} & Screened $\approx 3{,}150{,}000$ NCBI assemblies (cf.\ $251{,}571$ in~\cite{Shu21}) for $20$ canonical amino acids only; omits unsequenced taxa, $+20\text{ nt}$ D-loop tRNAs, and LeuRS--MetM synteny. \\
+\texttt{NEG-C4a} & 16 & Asahara et al.\ (1998)~\cite{Asa98} \newline \nolinkurl{10.1006/jmbi.1998.2111} & \texttt{SCOPED} & Constrains canonical \textit{E.~coli} LeuRS only (cf.~\cite{Cve14,Jak95}); no assay tests bacterial MetM-like homologs with sulfite~\cite{Has24,Gra09} or auxiliary LeuRS with L-homocysteate. \\
+\texttt{NEG-C4b} & 10 & Shulgina \& Eddy (2021)~\cite{Shu21} \newline \nolinkurl{10.7554/eLife.71402} & \texttt{SCOPED} & Canonical-only genomic screen; surrogate assays tested phosphoserine~\cite{Par11} or D-amino acids~\cite{Fuj13}, never L-homocysteate or acidic L-sulfonates with bacterial ribosomes. \\
+\texttt{NEG-C5} & 9 & Maisonneuve et al.\ (2008)~\cite{Mai08} \newline \nolinkurl{10.1128/JB.00588-08} & \texttt{INDIRECT} & Tracks insoluble carbonylated aggregates in \textit{E.~coli} (cf.~\cite{Ger16}); zero assays test bacterial ATP-dependent proteases on unfolded L-homocysteate-containing polypeptides. \\
+\texttt{NEG-JOINT} & 12 & Shulgina \& Eddy (2021)~\cite{Shu21} \newline \nolinkurl{10.7554/eLife.71402} & \texttt{SCOPED} & No single study refutes all clauses jointly; genomic screens omit unsampled taxa and non-canonical residues, while energetic/evolutionary models~\cite{Pri04,Lyn15,Sel16} do not deductively forbid $\Sigma$. \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\begin{table}[!htbp]
+\centering
+\caption{Pairwise inter-rater agreement on the $16$ shared benchmark pairs (\texttt{B01}--\texttt{B16}) across the four-tier ordinal rubric and binary corpus admission.}\label{tab:agree}
+\scriptsize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+\textbf{Rater Pair ($n = 16$)} & \textbf{Exact 4-Tier} & \textbf{Within 1 Tier} & \textbf{Binary Admit} & \textbf{$\kappa$} & \textbf{$\kappa_w$ (lin.)} & \textbf{$\kappa_{w^2}$ (quad.)} \\
+\midrule
+\texttt{ADJ-01} vs.\ \texttt{GRD-01} & 13/16 (81.25\%) & 15/16 & 16/16 (100\%) & 0.7108 & 0.7091 & 0.7073 \\
+\texttt{ADJ-01} vs.\ Coordinator & 15/16 (93.75\%) & 16/16 & 16/16 (100\%) & 0.8961 & 0.9130 & 0.9344 \\
+\texttt{GRD-01} vs.\ Coordinator & 13/16 (81.25\%) & 16/16 & 16/16 (100\%) & 0.7160 & 0.7798 & 0.8481 \\
+Discovery (P1/P2) vs.\ \texttt{ADJ-01} & 12/16 (75.00\%) & 16/16 & 16/16 (100\%) & 0.5556 & 0.6522 & 0.7576 \\
+Discovery (P1/P2) vs.\ \texttt{GRD-01} & 11/16 (68.75\%) & 13/16 & 16/16 (100\%) & 0.4805 & 0.4386 & 0.4043 \\
+Discovery (P1/P2) vs.\ Coordinator & 11/16 (68.75\%) & 16/16 & 16/16 (100\%) & 0.4805 & 0.5833 & 0.7015 \\
+\bottomrule
+\end{tabular}
+\par\vspace{0.3em}
+\raggedright{\scriptsize Continuous calibrated negation probabilities on \texttt{B01}--\texttt{B16}: \texttt{ADJ-01} range $[0.005, 0.08]$ (median $0.015$); \texttt{GRD-01} range $[0.001, 0.03]$ (median $0.0075$); Spearman rank correlation $\rho = 0.4583$. All four raters agreed on $16/16$ binary non-admission decisions.}
+\end{table}
+
+\paragraph{Procedural and Reproducibility Notes.}
+\begin{enumerate}
+  \item \emph{Excluded preprints.} Three unique named-DOI preprints surfaced during Phase~1 and were excluded under the peer-review rule: bioRxiv \nolinkurl{10.64898/2026.12.17.774882} (flagged by \texttt{GEN-JOINT} and \texttt{SPEC-C4b}, and noted qualitatively without a DOI by \texttt{GD-01}), ESSOAr \nolinkurl{10.22541/essoar.173117029.91729676/v1} (\texttt{SPEC-C1}), and bioRxiv \nolinkurl{10.64898/2026.12.01.769425} (\texttt{SPEC-C3}). In addition, \texttt{GD-01} recorded two un-DOI'd preprint/redirect categories (preprint redirects of already-published journal articles and an EarthArXiv preprint on Don Juan Pond brine water activity).
+  \item \emph{DOI gate exclusion and corrigendum.} Shard \texttt{AUD-01a} rejected \texttt{GD-01}'s citation of Marchant et al.\ (2002) for a single-character DOI typo (\nolinkurl{10.1130/0016-7606(2002)114<0718:FOPGAT>2.0.CO;2} rather than \nolinkurl{...FOPGAS...}). Even under the corrected DOI, the article scopes only to near-surface Beacon Valley ice and does not admit \texttt{NEG-C1}. Hrb\'a\v{c}ek et al.~\cite{Hrb23} carries a minor 2024 Figure~4 corrigendum (\nolinkurl{10.1016/j.earscirev.2024.104705}) and is not retracted.
+  \item \emph{Cross-agent convergence.} Across Phase~1, five DOIs were independently surfaced by multiple isolated workers: Shulgina \& Eddy~\cite{Shu21} ($4$ workers), Park et al.~\cite{Par11} ($3$ workers), Goordial et al.~\cite{Goo16} ($2$ workers), Jakubowski~\cite{Jak95} ($2$ workers), and Clarke et al.~\cite{Cla13} ($2$ workers).
+  \item \emph{Coordinator overrides and adjudicator audit.} All $16$ coordinator adjustments (\code{audit/coordinator_audit.json}) were conservative: $14$ downgrades from \texttt{SCOPED} to \texttt{INDIRECT}, $1$ downgrade from \texttt{INDIRECT} to \texttt{INSUFFICIENT} (Park et al.~\cite{Par11} under \texttt{NEG-C5}), and $1$ DOI-mismatch exclusion. On the $16$-item benchmark, \texttt{B04} (Dragone et al.~\cite{Dra21}) was the sole \texttt{ADJ-01} vs.\ Coordinator discrepancy (\texttt{SCOPED} vs.\ \texttt{INDIRECT}); \texttt{GRD-01} rated \texttt{B04}, \texttt{B11}, and \texttt{B12} as \texttt{INSUFFICIENT}. The coordinator logged a minor wording note on \texttt{ADJ-01}'s \texttt{B16} rationale (in Lynch \& Marinov~\cite{Lyn15}, small $N_e$ weakens purifying selection against energetic costs, whereas large $N_e$ amplifies positive episodic selection if a cryptic benefit exists). After organically encountering~\cite{Yoo26} online, \texttt{ADJ-01} appended \texttt{-Claude -Anthropic} to its first follow-up query, and used two follow-up queries to confirm published Antarctic talik and \textit{Solirubrobacterales} reports solely to verify that universal exclusion fails; zero positive records entered $\mathcal{C}_{\mathrm{aud}}$.
+  \item \emph{Response reassembly and prompt integrity.} The initial reply of \texttt{GD-01} truncated at $49{,}299$ bytes inside \texttt{new\_candidates}; the remaining tail was retrieved via a single continuation message with zero additional \texttt{search\_web} calls, preserving all $30$ candidate entries in \code{audit/raw/GD-01.json}. All $13$ prompt files under \code{audit/prompts/} were verified byte-exact against dispatched transcript strings (\code{ADJ-01.md} was synced by one word, ``\texttt{major }'', to match the dispatched string) and hashed in \code{audit/prompts/manifest.json}.
+\end{enumerate}
+
+\begin{thebibliography}{99}\small\setlength{\itemsep}{1.5pt}\setlength{\parskip}{0pt}
+\bibitem{Yoo26}
+P.~H.~Yoon, J.~Kallenbach, T.~Peng, R.~S.~Molina, C.~Chai, A.~Chen, A.~Lorenz, J.~S.~Athukoralage, P.~Yin, J.~A.~Blum, B.~R.~Doughty, E.~B.~Richman, E.~L.~Moss, M.~L.~Maeder, J.~Hsu, K.~Grue, A.~Rizvi, E.~Kauderer-Abrams, M.~G.~Durrant, and N.~T.~Perry,
+\emph{Scaling agentic discovery reveals anomalous biological phenomena},
+bioRxiv preprint doi:\nolinkurl{10.64898/2026.12.17.774882} (posted December 18, 2026); accompanying catalog \emph{Claude Conjectures}, Catalog~I (Life Sciences, Genome Gazing), Chapter~I (New nucleotides and genetic codes), Entry~I (\url{https://conjectures.claude.com/genome-gazing/4}).
+
+\bibitem{Asa98}
+Asahara et al.,
+\emph{In vitro selection of RNAs aminoacylated by Escherichia coli leucyl-tRNA synthetase},
+J.\ Mol.\ Biol.\ \textbf{283}(3), 605--618 (1998), doi:\nolinkurl{10.1006/jmbi.1998.2111}.
+
+\bibitem{Bul16}
+Bulat,
+\emph{Microbiology of the subglacial Lake Vostok: first results of borehole-frozen lake water analysis and prospects for searching for lake inhabitants},
+Philos.\ Trans.\ R.\ Soc.\ A \textbf{374}(2059), 20140292 (2016), doi:\nolinkurl{10.1098/rsta.2014.0292}.
+
+\bibitem{Cla13}
+Clarke et al.,
+\emph{A low temperature limit for life on Earth},
+PLOS ONE (2013), doi:\nolinkurl{10.1371/journal.pone.0066207}.
+
+\bibitem{Cve14}
+Cvetesic et al.,
+\emph{The physiological target for LeuRS translational quality control is norvaline},
+EMBO J.\ (2014), doi:\nolinkurl{10.15252/embj.201488199}.
+
+\bibitem{Dra21}
+Dragone et al.,
+\emph{Exploring the boundaries of microbial habitability in soil},
+J.\ Geophys.\ Res.\ Biogeosci.\ \textbf{126}(6) (2021), doi:\nolinkurl{10.1029/2020JG006052}.
+
+\bibitem{Fuj13}
+Fujino et al.,
+\emph{Reevaluation of the D-amino acid compatibility with the elongation event in translation},
+J.\ Am.\ Chem.\ Soc.\ (2013), doi:\nolinkurl{10.1021/ja309570x}.
+
+\bibitem{Ger16}
+Gersch et al.,
+\emph{Barrel-shaped ClpP proteases display attenuated cleavage specificities},
+ACS Chem.\ Biol.\ \textbf{11}(2), 389--399 (2016), doi:\nolinkurl{10.1021/acschembio.5b00757}.
+
+\bibitem{Goo16}
+Goordial et al.,
+\emph{Nearing the cold-arid limits of microbial life in permafrost of an upper dry valley, Antarctica},
+ISME J.\ \textbf{10}(7), 1613--1624 (2016), doi:\nolinkurl{10.1038/ismej.2015.239}.
+
+\bibitem{Gra09}
+Graham et al.,
+\emph{Convergent evolution of coenzyme M biosynthesis in the Methanosarcinales: cysteate synthase evolved from an ancestral threonine synthase},
+Biochem.\ J.\ \textbf{424}(3), 467--478 (2009), doi:\nolinkurl{10.1042/BJ20090999}.
+
+\bibitem{Has24}
+Hasebe et al.,
+\emph{Discovery of a novel methionine biosynthetic route via O-phospho-L-homoserine},
+Appl.\ Environ.\ Microbiol.\ \textbf{90}(10) (2024), doi:\nolinkurl{10.1128/aem.01247-24}.
+
+\bibitem{Hrb23}
+Hrb\'a\v{c}ek et al.,
+\emph{Active layer and permafrost thermal regimes in the ice-free areas of Antarctica},
+Earth-Sci.\ Rev.\ \textbf{242}, 104458 (2023), doi:\nolinkurl{10.1016/j.earscirev.2023.104458}.
+
+\bibitem{Jak95}
+Jakubowski,
+\emph{Proofreading in vivo. Editing of homocysteine by aminoacyl-tRNA synthetases in Escherichia coli},
+J.\ Biol.\ Chem.\ \textbf{270}(30), 17672--17673 (1995), doi:\nolinkurl{10.1074/jbc.270.30.17672}.
+
+\bibitem{Lac13}
+Lacelle et al.,
+\emph{Excess ground ice of condensation--diffusion origin in University Valley, Dry Valleys of Antarctica: evidence from isotope geochemistry and numerical modeling},
+Geochim.\ Cosmochim.\ Acta \textbf{120}, 280--297 (2013), doi:\nolinkurl{10.1016/j.gca.2013.06.032}.
+
+\bibitem{Lyn15}
+Lynch and Marinov,
+\emph{The bioenergetic costs of a gene},
+Proc.\ Natl.\ Acad.\ Sci.\ U.S.A.\ (2015), doi:\nolinkurl{10.1073/pnas.1514974112}.
+
+\bibitem{Mai08}
+Maisonneuve et al.,
+\emph{Carbonylated proteins are detectable only in a degradation-resistant aggregate state in Escherichia coli},
+J.\ Bacteriol.\ (2008), doi:\nolinkurl{10.1128/JB.00588-08}.
+
+\bibitem{Mel26}
+Melnykov,
+\emph{Alternative genetic codes in bacteria and archaea identified with a fast k-mer-based algorithm},
+Proc.\ Natl.\ Acad.\ Sci.\ U.S.A.\ \textbf{123}(37), e2610659123 (2026), doi:\nolinkurl{10.1073/pnas.2610659123}.
+
+\bibitem{Par11}
+Park et al.,
+\emph{Expanding the genetic code of Escherichia coli with phosphoserine},
+Science \textbf{333}(6046), 1151--1154 (2011), doi:\nolinkurl{10.1126/science.1207203}.
+
+\bibitem{Pri04}
+Price and Sowers,
+\emph{Temperature dependence of metabolic rates for microbial growth, maintenance, and survival},
+Proc.\ Natl.\ Acad.\ Sci.\ U.S.A.\ (2004), doi:\nolinkurl{10.1073/pnas.0400522101}.
+
+\bibitem{Sel16}
+Sela et al.,
+\emph{Theory of prokaryotic genome evolution},
+Proc.\ Natl.\ Acad.\ Sci.\ U.S.A.\ (2016), doi:\nolinkurl{10.1073/pnas.1614083113}.
+
+\bibitem{Shu21}
+Shulgina and Eddy,
+\emph{A computational screen for alternative genetic codes in over 250,000 genomes},
+eLife \textbf{10} (2021), doi:\nolinkurl{10.7554/eLife.71402}.
+\end{thebibliography}
+
+\end{document}

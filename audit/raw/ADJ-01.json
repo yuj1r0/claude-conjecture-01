@@ -1,0 +1,256 @@
+{
+  "agent_id": "ADJ-01",
+  "followup_queries": [
+    {
+      "query": "\"homocysteic acid\" OR \"homocysteate\" \"tRNA\" OR \"EF-Tu\" OR \"ribosom\" OR \"flexizyme\" -Claude -Anthropic",
+      "target_id": "NEG-C4b",
+      "finding": "Returned only the December 2026 un-peer-reviewed bioRxiv conjecture proposing homocysteate (165.01 Da) at GAA in Solirubrobacterales plus general homocysteine-proofreading and flexizyme background; no peer-reviewed paper tests or rules out L-homocysteate charging, EF-Tu delivery, or ribosomal incorporation."
+    },
+    {
+      "query": "\"L-homocysteic acid\" OR \"L-homocysteate\" \"165.01\" OR \"homocysteate\" \"refutation\" OR \"retracted\" OR \"disproved\" OR \"artifact\"",
+      "target_id": "NEG-JOINT",
+      "finding": "Only informal commentary notes that unblinded soil metaproteomic MS matches in the December 2026 preprint require wet-lab validation against potential isobaric or spectral artifacts; zero peer-reviewed journal refutations or experimental disproofs exist."
+    },
+    {
+      "query": "\"MA3297\" \"Graham\" \"phosphohomoserine\" \"no activity\" OR \"not a substrate\" OR \"inactive\"",
+      "target_id": "NEG-C4a",
+      "finding": "Confirmed archaeal Methanosarcina acetivorans MA3297 (cysteate synthase, evolved from threonine synthase) fails to complement E. coli thrC and lacks threonine-synthase activity on L-phosphohomoserine, instead preferring L-phosphoserine plus sulfite to make L-cysteate; does not test bacterial MetM-like enzymes."
+    },
+    {
+      "query": "\"tRNA\" enlarged \"D-loop\" insertion 20 nt \"RNase P\" OR \"EF-Tu\" OR \"LeuRS\" OR \"allo-tRNA\" bacterial translation",
+      "target_id": "NEG-JOINT",
+      "finding": "Large insertions can impair canonical elbow recognition by RNase P or aaRS, yet natural bacterial allo-tRNAs with altered 12-bp acceptor branches and distinct D-stem-loops bypass SelB and function with EF-Tu; no universal impossibility proof excludes ~+20 nt D-loop tRNAs."
+    },
+    {
+      "query": "\"Melnykov\" \"2026\" \"KACI\" \"3,150,000\" OR \"GAA\" OR \"Solirubrobacterales\"",
+      "target_id": "NEG-C3",
+      "finding": "Verified Melnykov (2026, PNAS, 10.1073/pnas.2610659123) screened ~3,150,000 NCBI bacterial and archaeal assemblies (May 2026) using KACI; evaluates only canonical amino acid assignments and excludes unsequenced genomes."
+    },
+    {
+      "query": "\"Mikucki\" 2015 \"Taylor Valley\" OR \"Blood Falls\" sub-permafrost brine OR \"Deception Island\" permafrost talik Antarctica",
+      "target_id": "NEG-C1",
+      "finding": "Confirmed peer-reviewed documentation of extensive sub-permafrost liquid brines beneath Taylor Valley and active volcanic permafrost with geothermal features and taliks on Deception Island, reinforcing that universal exclusion of unfrozen Antarctic sub-permafrost pockets is unestablished."
+    },
+    {
+      "query": "\"Solirubrobacterales\" Antarctic permafrost OR subglacial soil OR sediment",
+      "target_id": "NEG-C2",
+      "finding": "Confirmed Solirubrobacterales sequences and cold-adapted lineages are reported from Antarctic permafrost, deep oligotrophic soils, and subglacial deposits, reinforcing that scoped negative sites do not prove universal absence of unsampled sub-permafrost or subglacial lineages."
+    },
+    {
+      "query": "\"Gersch\" \"ClpP\" \"acschembio\" 2016",
+      "target_id": "NEG-C5",
+      "finding": "Verified DOI 10.1021/acschembio.5b00757 is Gersch et al. (2016, ACS Chem. Biol. 11:389-399), showing barrel-shaped ClpP proteases display broad, attenuated cleavage specificities rather than blocking degradation of sulfonate-containing polypeptides."
+    }
+  ],
+  "adjudication_of_targets": [
+    {
+      "target_id": "NEG-C1",
+      "admit_refutation": false,
+      "strongest_doi": "10.1016/j.earscirev.2023.104458",
+      "strongest_label": "SCOPED_NEGATIVE_EVIDENCE",
+      "rationale": "No verified paper universally excludes Antarctic sub-permafrost geothermal pockets. Hrbáček et al. (2023) synthesizes monitored boreholes and near-surface regimes; coarse GHF models miss localized anomalies, and Deception Island harbors volcanic taliks.",
+      "remaining_logical_gap": "Monitored sites, shallow cores, and coarse continental GHF models do not exhaustively probe deep unmonitored sub-permafrost sediments or exclude localized volcanic, geothermal, or discontinuous-permafrost taliks across ice-free Antarctica."
+    },
+    {
+      "target_id": "NEG-C2",
+      "admit_refutation": false,
+      "strongest_doi": "10.1098/rsta.2014.0292",
+      "strongest_label": "SCOPED_NEGATIVE_EVIDENCE",
+      "rationale": "No study excludes unsampled Solirubrobacterales beneath all Antarctic permafrost or ice. Bulat (2016) sampled only upper Lake Vostok water; Goordial (2016) and Dragone (2021) sampled shallow/surface sites; cultured relatives grow down to 4–5 °C.",
+      "remaining_logical_gap": "Sparse point sampling of surface soils, shallow permafrost, and one lake's upper water cannot exclude uncultured, low-abundance, or unsampled Solirubrobacterales in deep sub-permafrost or benthic subglacial sediments."
+    },
+    {
+      "target_id": "NEG-C3",
+      "admit_refutation": false,
+      "strongest_doi": "10.1073/pnas.2610659123",
+      "strongest_label": "SCOPED_NEGATIVE_EVIDENCE",
+      "rationale": "Melnykov (2026) screened ~3,150,000 NCBI assemblies with KACI (and Shulgina & Eddy 2021 screened 251,571), but neither detects non-canonical amino acid decoding or verifies elongated D-loop tRNA(UUC) and auxiliary LeuRS–MetM synteny across all Solirubrobacterales.",
+      "remaining_logical_gap": "KACI and Codetta evaluate only the 20 standard amino acids, miss unsequenced Solirubrobacterales genomes, and do not exhaustively screen for +20 nt D-loop tRNA(UUC) or adjacent LeuRS–MetM-like loci."
+    },
+    {
+      "target_id": "NEG-C4a",
+      "admit_refutation": false,
+      "strongest_doi": "10.1006/jmbi.1998.2111",
+      "strongest_label": "SCOPED_NEGATIVE_EVIDENCE",
+      "rationale": "No paper tests bacterial MetM-like enzymes with sulfite or LeuRS homologs with L-homocysteate. Asahara et al. (1998) constrains D-loop diversity only for canonical E. coli LeuRS; Graham (2009) shows an archaeal paralog performs sulfite addition.",
+      "remaining_logical_gap": "Assays tested canonical housekeeping LeuRS (not divergent auxiliary homologs), never assayed L-homocysteate or +20 nt D-loop tRNA(UUC), and left bacterial MetM-like homolog reactivity with sulfite untested (Hasebe 2024)."
+    },
+    {
+      "target_id": "NEG-C4b",
+      "admit_refutation": false,
+      "strongest_doi": "10.7554/eLife.71402",
+      "strongest_label": "SCOPED_NEGATIVE_EVIDENCE",
+      "rationale": "Shulgina & Eddy (2021) found zero canonical GAA/GAG reassignments across >250,000 genomes, missing non-canonical amino acids. Park et al. (2011) showed WT EF-Tu rejects phosphoserine, yet variant EF-Sep rescued delivery; none tested L-homocysteate.",
+      "remaining_logical_gap": "No study tested L-homocysteate or acidic L-sulfonates with bacterial ribosomes or variant elongation factors, nor proved GAA/GAG codon splitting (e.g., via tRNA-Glu(CUC) plus specialized tRNA(UUC)) universally impossible."
+    },
+    {
+      "target_id": "NEG-C5",
+      "admit_refutation": false,
+      "strongest_doi": "10.1128/JB.00588-08",
+      "strongest_label": "INDIRECT_OR_CONSTRAINT_EVIDENCE",
+      "rationale": "No paper proves misfolded sulfonate-containing bacterial polypeptides cannot be rapidly cleared. Maisonneuve et al. (2008) studied insoluble carbonylated aggregates in E. coli, whereas Bell et al. (2019) showed ClpXP robustly degrades acidic GEGDx3 (0.96).",
+      "remaining_logical_gap": "Zero dossier assays test bacterial ATP-dependent proteases (ClpXP, ClpAP, Lon, HslUV, FtsH) on unfolded polypeptides carrying transiently incorporated L-homocysteate or other sulfonate amino acid residues."
+    },
+    {
+      "target_id": "NEG-JOINT",
+      "admit_refutation": false,
+      "strongest_doi": "10.7554/eLife.71402",
+      "strongest_label": "SCOPED_NEGATIVE_EVIDENCE",
+      "rationale": "No single record refutes all nine clauses jointly. Shulgina & Eddy (2021) excludes canonical GAA/GAG reassignments in >250,000 sequenced genomes; remaining studies establish energetic, structural, and evolutionary barriers rather than deductive proof of universal non-existence.",
+      "remaining_logical_gap": "Genomic screens exclude unsampled lineages (clause 8) and non-canonical amino acids; biochemical and bioenergetic studies rely on canonical enzymes, surrogate substrates, and unquantified marine or statistical parameters."
+    }
+  ],
+  "joint_deductive_check": {
+    "entails_neg_joint_jointly": false,
+    "rationale": "Combining all 71 verified DOIs gives strong constraints, not deductive entailment. Clause 8's unsampled, geothermally warmed pocket evades sequence databases, marine subseafloor power models, and dormant-DNA decay bounds. Surrogate assays (Sep, D-amino acids, norvaline) never test L-homocysteate or divergent enzymes; deletion-bias models allow episodic selection; clause 9 avoids proteome-wide ambiguity."
+  },
+  "benchmark_ratings": [
+    {
+      "bench_id": "B01",
+      "target_id": "NEG-C1",
+      "doi": "10.1016/j.earscirev.2023.104458",
+      "rubric_label": "SCOPED_NEGATIVE_EVIDENCE",
+      "admit_binary": false,
+      "p_establishes_negation": 0.05,
+      "rationale": "Continent-wide synthesis confirms continuous permafrost at monitored sites, but omits unmonitored deep sub-permafrost zones and localized geothermal or volcanic taliks."
+    },
+    {
+      "bench_id": "B02",
+      "target_id": "NEG-C1",
+      "doi": "10.1016/j.gca.2013.06.032",
+      "rubric_label": "SCOPED_NEGATIVE_EVIDENCE",
+      "admit_binary": false,
+      "p_establishes_negation": 0.02,
+      "rationale": "Shows vapor-deposited ice without liquid meltwater only in shallow (~50–55 cm) University Valley cores, not deep sub-permafrost or geothermal Antarctic sites."
+    },
+    {
+      "bench_id": "B03",
+      "target_id": "NEG-C2",
+      "doi": "10.1098/rsta.2014.0292",
+      "rubric_label": "SCOPED_NEGATIVE_EVIDENCE",
+      "admit_binary": false,
+      "p_establishes_negation": 0.02,
+      "rationale": "Finds no Solirubrobacterales in borehole-frozen upper Lake Vostok water, leaving benthic sediments, other subglacial/sub-permafrost sites, and low-abundance lineages untested."
+    },
+    {
+      "bench_id": "B04",
+      "target_id": "NEG-C2",
+      "doi": "10.1029/2020JG006052",
+      "rubric_label": "SCOPED_NEGATIVE_EVIDENCE",
+      "admit_binary": false,
+      "p_establishes_negation": 0.015,
+      "rationale": "Reports undetectable microbes in ~20% of 204 Shackleton Glacier surface soils, not deep sub-permafrost or subglacial sediments across Antarctica."
+    },
+    {
+      "bench_id": "B05",
+      "target_id": "NEG-C3",
+      "doi": "10.1073/pnas.2610659123",
+      "rubric_label": "SCOPED_NEGATIVE_EVIDENCE",
+      "admit_binary": false,
+      "p_establishes_negation": 0.08,
+      "rationale": "Screens ~3.15M NCBI assemblies with KACI, but checks only 20 canonical amino acids, omits tRNA/synteny queries, and excludes unsequenced genomes."
+    },
+    {
+      "bench_id": "B06",
+      "target_id": "NEG-C3",
+      "doi": "10.7554/eLife.71402",
+      "rubric_label": "SCOPED_NEGATIVE_EVIDENCE",
+      "admit_binary": false,
+      "p_establishes_negation": 0.05,
+      "rationale": "Screens 251,571 GenBank assemblies with Codetta, modeling only 20 canonical amino acids, excluding unsequenced genomes, and omitting tRNA/synteny checks."
+    },
+    {
+      "bench_id": "B07",
+      "target_id": "NEG-C4a",
+      "doi": "10.1042/BJ20090999",
+      "rubric_label": "SCOPED_NEGATIVE_EVIDENCE",
+      "admit_binary": false,
+      "p_establishes_negation": 0.02,
+      "rationale": "Shows archaeal threonine-synthase paralog MA3297 uses O-phosphoserine plus sulfite (no OPHS threonine-synthase activity); not bacterial MetM, and shows fold enables sulfite addition."
+    },
+    {
+      "bench_id": "B08",
+      "target_id": "NEG-C4a",
+      "doi": "10.15252/embj.201488199",
+      "rubric_label": "INDIRECT_OR_CONSTRAINT_EVIDENCE",
+      "admit_binary": false,
+      "p_establishes_negation": 0.012,
+      "rationale": "Establishes kinetic/editing barrier of WT E. coli LeuRS against isoleucine and norvaline; never assays L-homocysteate, sulfonates, or auxiliary LeuRS homologs."
+    },
+    {
+      "bench_id": "B09",
+      "target_id": "NEG-C4a",
+      "doi": "10.1128/aem.01247-24",
+      "rubric_label": "INSUFFICIENT",
+      "admit_binary": false,
+      "p_establishes_negation": 0.005,
+      "rationale": "Shows S. albulus MetM converts OPHS and MetO-thiocarboxylate to homocysteine; never tests sulfite, L-homocysteate, or divergent MetM-like homologs."
+    },
+    {
+      "bench_id": "B10",
+      "target_id": "NEG-C4b",
+      "doi": "10.1126/science.1207203",
+      "rubric_label": "INDIRECT_OR_CONSTRAINT_EVIDENCE",
+      "admit_binary": false,
+      "p_establishes_negation": 0.015,
+      "rationale": "Shows WT E. coli EF-Tu rejects dianionic phosphoserine, not L-homocysteate/sulfonates; engineered EF-Sep rescues delivery, establishing only a WT electrostatic barrier."
+    },
+    {
+      "bench_id": "B11",
+      "target_id": "NEG-C4b",
+      "doi": "10.1021/ja309570x",
+      "rubric_label": "INDIRECT_OR_CONSTRAINT_EVIDENCE",
+      "admit_binary": false,
+      "p_establishes_negation": 0.01,
+      "rationale": "Shows poor FIT incorporation of D-Asp and D-Glu; tests D-enantiomer carboxylates, not L-homocysteate or L-sulfonates, yielding a confounded elongation constraint."
+    },
+    {
+      "bench_id": "B12",
+      "target_id": "NEG-C5",
+      "doi": "10.1128/JB.00588-08",
+      "rubric_label": "INDIRECT_OR_CONSTRAINT_EVIDENCE",
+      "admit_binary": false,
+      "p_establishes_negation": 0.01,
+      "rationale": "Shows >95% of irreversibly carbonylated proteins resist degradation in E. coli aggregates; never tests misfolded sulfonate-containing polypeptides or all proteases."
+    },
+    {
+      "bench_id": "B13",
+      "target_id": "NEG-C5",
+      "doi": "10.1021/acschembio.5b00757",
+      "rubric_label": "INSUFFICIENT",
+      "admit_binary": false,
+      "p_establishes_negation": 0.005,
+      "rationale": "Fluorogenic ClpP profiling disfavors P1 Glu/Asp, but does not test sulfonate residues, full polypeptides, or adjacent-site clearance; overall specificity is broad."
+    },
+    {
+      "bench_id": "B14",
+      "target_id": "NEG-JOINT",
+      "doi": "10.7554/eLife.71402",
+      "rubric_label": "SCOPED_NEGATIVE_EVIDENCE",
+      "admit_binary": false,
+      "p_establishes_negation": 0.02,
+      "rationale": "Finds zero canonical GAA/GAG reassignments across >250,000 GenBank genomes, but misses non-canonical amino acid decoding and unsampled micro-lineages (clause 8)."
+    },
+    {
+      "bench_id": "B15",
+      "target_id": "NEG-JOINT",
+      "doi": "10.1073/pnas.1514974112",
+      "rubric_label": "INDIRECT_OR_CONSTRAINT_EVIDENCE",
+      "admit_binary": false,
+      "p_establishes_negation": 0.01,
+      "rationale": "Quantifies ~50 ~P/nt gene maintenance/expression costs; establishes an energetic barrier without measuring Solirubrobacterales budgets or geothermal pocket power fluxes."
+    },
+    {
+      "bench_id": "B16",
+      "target_id": "NEG-JOINT",
+      "doi": "10.1073/pnas.1614083113",
+      "rubric_label": "INDIRECT_OR_CONSTRAINT_EVIDENCE",
+      "admit_binary": false,
+      "p_establishes_negation": 0.01,
+      "rationale": "Models intrinsic prokaryotic deletion bias at statistical equilibrium; cannot deductively exclude episodic selection, large Ne, or recent module acquisition."
+    }
+  ],
+  "admitted_refutations": [],
+  "refutations_admitted_count": 0,
+  "overall_summary": "Zero refutations are admitted (0/7 targets). None of the 80 verified (target, DOI) pairs across 71 DOIs—nor their joint combination—deductively proves any negation universally without unbridged scope gaps. Four initial SCOPED_NEGATIVE_EVIDENCE benchmarks (B08, B10, B11, B12) were downgraded to INDIRECT_OR_CONSTRAINT_EVIDENCE because they assayed non-target surrogate substrates or modifications. Un-peer-reviewed December 2026 preprints were excluded."
+}
