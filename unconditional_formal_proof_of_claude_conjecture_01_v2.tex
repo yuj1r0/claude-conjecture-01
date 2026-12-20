@@ -12,6 +12,7 @@
   \babelfont{rm}{Noto Serif}
 \fi
 \usepackage{amsmath, amssymb, amsthm}
+\usepackage{graphicx}
 \usepackage{booktabs}
 \usepackage{array}
 \usepackage{tabularx}
@@ -333,6 +334,14 @@ Building the package via \texttt{lake build} on Lean~4.16.0 (\texttt{arm64-apple
 'ClaudeConjecture01.veto\_if\_C1\_refuted' does not depend on any axioms\\
 'ClaudeConjecture01.veto\_if\_C4b\_refuted' does not depend on any axioms
 \end{quote}
+
+Figure~\ref{fig:arch} summarizes the general two-tower architecture instantiated by this formalization, linking formal clause reduction and the strictly negative multi-agent audit directly to the Lean~4 kernel.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=0.78\textwidth]{assets/proof_architecture.pdf}
+\caption{General witness-reduction and refutation-audit architecture (instantiated here for Claude Conjecture~01 with $k = 6$ clause conditions plus joint witness $\Psi$, $N = 13$ isolated workers, and $\mathcal{C} = \mathcal{C}_{\mathrm{aud}}$). \emph{Left:} formal reduction of $\operatorname{May}_{\mathcal{C}}(\mathcal{E})$ ($\mathcal{E} :\equiv \exists x \in \Omega,\, \Phi(x)$) via positive conditional mass, boundary localization $\Psi := \Phi \wedge \Sigma$, witness sufficiency, and the refutation dual, where $\mathcal{C} \models \varphi$ denotes $\forall w \in \mathcal{W}_{\mathcal{C}},\, \varphi(w)$ and veto coupling emits the negated targets $\neg A_i : b_i = \mathsf{false}$ ($i \in \mathcal{I} \cup \{\Psi\}$). \emph{Right:} blinded multi-agent retrieval filtered by the four-tier admissibility rubric $\mathcal{R}$, sharded DOI verification, cross-adjudication, blinded grading, strict admission ($\mathrm{gap} = \mathrm{NONE} \Rightarrow \mathrm{admit}$), deterministic serialization of $\mathcal{C}$, corpus compilation, and zero-axiom Lean~4 verification. The kernel certifies $\operatorname{May}_{\mathcal{C}}(\mathcal{E})$ when $\mathcal{C} = []$ and $\neg \operatorname{May}_{\mathcal{C}}(\Psi)$ via single-entry veto whenever $\mathcal{C} \neq []$.}\label{fig:arch}
+\end{figure}
 
 \clearpage
 \section{Provenance Audit Tables and Procedural Notes}\label{app:tables}

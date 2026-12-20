@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 830" width="680" height="830">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="7.8" refY="5" markerWidth="6.2" markerHeight="6.2" orient="auto-start-reverse">
+      <path d="M 1,1.6 L 8.8,5 L 1,8.4 L 2.8,5 Z" fill="#000000" />
+    </marker>
+    <style>
+      .lbl { font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 13.5px; font-weight: 400; fill: #000000; text-anchor: middle; }
+      .lbl-sm { font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 12.2px; font-weight: 400; fill: #000000; text-anchor: middle; }
+      .lbl-sub { font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11.4px; font-weight: 400; fill: #111111; text-anchor: middle; }
+      .lbl-io { font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 14.5px; font-weight: 400; fill: #000000; text-anchor: middle; }
+      .lbl-side { font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 14px; font-weight: 400; fill: #000000; }
+      .lbl-nx { font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 15.5px; font-weight: 400; fill: #000000; }
+      .lbl-tiny { font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11.4px; font-weight: 400; fill: #222222; }
+      .wire { fill: none; stroke: #000000; stroke-width: 1.55; stroke-linecap: round; stroke-linejoin: round; }
+      .wire-a { fill: none; stroke: #000000; stroke-width: 1.55; stroke-linecap: round; stroke-linejoin: round; marker-end: url(#arr); }
+      .box { stroke: #000000; stroke-width: 1.25; }
+      .frame { fill: #F3F3F3; stroke: #000000; stroke-width: 1.45; }
+    </style>
+  </defs>
+
+  <!-- Solid white background -->
+  <rect x="0" y="0" width="680" height="830" fill="#FFFFFF" />
+
+  <!-- Outer gray frames -->
+  <rect class="frame" x="84" y="308" width="230" height="292" rx="14" ry="14" />
+  <rect class="frame" x="366" y="174" width="230" height="426" rx="14" ry="14" />
+  <text class="lbl-nx" x="72" y="459" text-anchor="end"><tspan font-family="'STIX Two Text', 'STIXGeneral', 'Times New Roman', serif" font-style="italic">k</tspan>&#x00D7;</text>
+  <text class="lbl-nx" x="608" y="392" text-anchor="start"><tspan font-family="'STIX Two Text', 'STIXGeneral', 'Times New Roman', serif" font-style="italic">N</tspan>&#x00D7;</text>
+  <!-- Left tower wires -->
+  <path class="wire-a" d="M 205,756 L 205,726" />
+  <path class="wire" d="M 205,678 L 205,653" />
+  <path class="wire" d="M 176,644 L 196,644" />
+  <path class="wire" d="M 205,635 L 205,558" />
+  <path class="wire-a" d="M 205,558 L 205,542" />
+  <path class="wire-a" d="M 205.0,558.0 L 160.0,558.0 Q 153.0,558.0 153.0,551.0 L 153.0,542.0" />
+  <path class="wire-a" d="M 205.0,558.0 L 250.0,558.0 Q 257.0,558.0 257.0,551.0 L 257.0,542.0" />
+  <path class="wire-a" d="M 205.0,576.0 L 108.0,576.0 Q 99.0,576.0 99.0,567.0 L 99.0,466.5 Q 99.0,459.0 106.5,459.0 L 114.0,459.0" />
+  <path class="wire-a" d="M 205,490 L 205,474" />
+  <path class="wire-a" d="M 205,446 L 205,420" />
+  <path class="wire-a" d="M 205.0,432.0 L 108.0,432.0 Q 99.0,432.0 99.0,423.0 L 99.0,344.5 Q 99.0,337.0 106.5,337.0 L 114.0,337.0" />
+  <path class="wire-a" d="M 205,368 L 205,352" />
+  <!-- Cross-tower bridge (negated targets) -->
+  <path class="wire-a" d="M 205.0,324.0 L 205.0,298.0 Q 205.0,288.0 215.0,288.0 L 330.0,288.0 Q 340.0,288.0 340.0,298.0 L 340.0,406.0 Q 340.0,416.0 350.0,416.0 L 468.0,416.0 Q 475.0,416.0 475.0,409.0 L 475.0,402.0" />
+  <path class="wire-a" d="M 340.0,416.0 L 416.0,416.0 Q 423.0,416.0 423.0,409.0 L 423.0,402.0" />
+  <text class="lbl-tiny" x="272" y="279" text-anchor="middle"><tspan font-family="'STIX Two Math', 'STIXGeneral', 'Times New Roman', serif">&#x00AC;</tspan><tspan font-family="'STIX Two Text', 'STIXGeneral', 'Times New Roman', serif" font-style="italic">A</tspan><tspan font-family="'STIX Two Text', 'STIXGeneral', 'Times New Roman', serif" font-style="italic" font-size="72%" dy="2.2">i</tspan><tspan dy="-2.2">&#8203;</tspan>&#160;:&#160;<tspan font-family="'STIX Two Text', 'STIXGeneral', 'Times New Roman', serif" font-style="italic">b</tspan><tspan font-family="'STIX Two Text', 'STIXGeneral', 'Times New Roman', serif" font-style="italic" font-size="72%" dy="2.2">i</tspan><tspan dy="-2.2">&#8203;</tspan>&#160;<tspan font-family="'STIX Two Math', 'STIXGeneral', 'Times New Roman', serif">=</tspan>&#160;<tspan font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="92%">false</tspan></text>
+  <!-- Right tower wires -->
+  <path class="wire-a" d="M 475,756 L 475,726" />
+  <path class="wire" d="M 475,678 L 475,653" />
+  <path class="wire" d="M 484,644 L 504,644" />
+  <path class="wire" d="M 475,635 L 475,558" />
+  <path class="wire-a" d="M 475,558 L 475,542" />
+  <path class="wire-a" d="M 475.0,558.0 L 430.0,558.0 Q 423.0,558.0 423.0,551.0 L 423.0,542.0" />
+  <path class="wire-a" d="M 475.0,558.0 L 520.0,558.0 Q 527.0,558.0 527.0,551.0 L 527.0,542.0" />
+  <path class="wire-a" d="M 475.0,576.0 L 572.0,576.0 Q 581.0,576.0 581.0,567.0 L 581.0,466.5 Q 581.0,459.0 573.5,459.0 L 566.0,459.0" />
+  <path class="wire-a" d="M 475,490 L 475,474" />
+  <path class="wire-a" d="M 475.0,446.0 L 475.0,438.5 Q 475.0,431.0 482.5,431.0 L 519.0,431.0 Q 527.0,431.0 527.0,423.0 L 527.0,402.0" />
+  <path class="wire-a" d="M 475.0,431.0 L 572.0,431.0 Q 581.0,431.0 581.0,422.0 L 581.0,326.5 Q 581.0,319.0 573.5,319.0 L 566.0,319.0" />
+  <path class="wire-a" d="M 475,350 L 475,334" />
+  <path class="wire-a" d="M 475,306 L 475,280" />
+  <path class="wire-a" d="M 475.0,292.0 L 572.0,292.0 Q 581.0,292.0 581.0,283.0 L 581.0,210.5 Q 581.0,203.0 573.5,203.0 L 566.0,203.0" />
+  <path class="wire-a" d="M 475,234 L 475,218" />
+  <path class="wire-a" d="M 475,190 L 475,160" />
+  <path class="wire-a" d="M 475,132 L 475,118" />
+  <path class="wire-a" d="M 475,90 L 475,70" />
+  <!-- Junction & side circles -->
+  <circle class="box" cx="205" cy="644" r="9" fill="#FFFFFF" />
+  <text font-family="'STIX Two Math', 'STIXGeneral', 'Times New Roman', serif" font-size="13.5px" x="205" y="648.5" text-anchor="middle">&#x2227;</text>
+  <circle class="box" cx="160" cy="644" r="16" fill="#FFFFFF" />
+  <text font-family="'STIX Two Math', 'STIXGeneral', 'Times New Roman', serif" font-size="17px" x="160" y="650" text-anchor="middle">&#x03A3;</text>
+  <text class="lbl-side" x="103" y="640" text-anchor="middle">Boundary</text>
+  <text class="lbl-side" x="103" y="657" text-anchor="middle">Regime</text>
+  <text class="lbl-tiny" x="214" y="621" text-anchor="start"><tspan font-family="'STIX Two Math', 'STIXGeneral', 'Times New Roman', serif">&#x03A8;&#160;:=&#160;&#x03A6;&#160;&#x2227;&#160;&#x03A3;</tspan></text>
+  <circle class="box" cx="475" cy="644" r="9" fill="#FFFFFF" />
+  <text font-family="'STIX Two Math', 'STIXGeneral', 'Times New Roman', serif" font-size="13.5px" x="475" y="648.5" text-anchor="middle">&#x2229;</text>
+  <circle class="box" cx="520" cy="644" r="16" fill="#FFFFFF" />
+  <text font-family="'STIX Two Math', 'STIXGeneral', 'Times New Roman', serif" font-size="16px" x="520" y="649.5" text-anchor="middle">&#x211B;</text>
+  <text class="lbl-side" x="588" y="640" text-anchor="middle">Admissibility</text>
+  <text class="lbl-side" x="588" y="657" text-anchor="middle">Rubric</text>
+  <!-- Left tower boxes -->
+  <rect class="box" x="116.0" y="678" width="178" height="46" rx="5" ry="5" fill="#FCE0DE" />
+  <text class="lbl" x="205" y="697">Measure Reduction</text>
+  <text class="lbl-sub" x="205" y="714"><tspan font-family="'STIX Two Text', 'STIXGeneral', 'Times New Roman', serif" font-style="italic">p</tspan><tspan font-family="'STIX Two Math', 'STIXGeneral', 'Times New Roman', serif" font-size="70%" dy="2.8">&#x03BC;</tspan><tspan dy="-2.8">&#8203;</tspan><tspan font-family="'STIX Two Math', 'STIXGeneral', 'Times New Roman', serif">(&#x2203;</tspan><tspan font-family="'STIX Two Text', 'STIXGeneral', 'Times New Roman', serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math', 'STIXGeneral', 'Times New Roman', serif">,&#160;&#x03A6;(</tspan><tspan font-family="'STIX Two Text', 'STIXGeneral', 'Times New Roman', serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math', 'STIXGeneral', 'Times New Roman', serif">)&#160;&#x2223;</tspan><tspan font-family="'STIX Two Math', 'STIXGeneral', 'Times New Roman', serif" dx="3">&#x1D49E;</tspan><tspan font-family="'STIX Two Math', 'STIXGeneral', 'Times New Roman', serif">)&#160;&gt;&#160;0</tspan></text>
+  <rect class="box" x="116.0" y="490" width="178" height="50" rx="5" ry="5" fill="#FCE2BF" />
+  <text class="lbl" x="205" y="511">Witness Reduction</text>
+  <text class="lbl-sub" x="205" y="529"><tspan font-family="'STIX Two Math', 'STIXGeneral', 'Times New Roman', serif">&#x2203;</tspan><tspan font-family="'STIX Two Text', 'STIXGeneral', 'Times New Roman', serif" font-style="italic">w</tspan><tspan font-family="'STIX Two Math', 'STIXGeneral', 'Times New Roman', serif" font-size="72%" dy="-3.4">&#x22C6;</tspan><tspan dy="3.4">&#8203;</tspan>&#160;<tspan font-family="'STIX Two Math', 'STIXGeneral', 'Times New Roman', serif">&#x2208;</tspan>&#160;<tspan font-family="'STIX Two Math', 'STIXGeneral', 'Times New Roman', serif">&#x1D4B2;</tspan><tspan font-family="'STIX Two Math', 'STIXGeneral', 'Times New Roman', serif" font-size="68%" dy="2.8">&#x1D49E;</tspan><tspan dy="-2.8">&#8203;</tspan><tspan font-family="'STIX Two Math', 'STIXGeneral', 'Times New Roman', serif">,</tspan><tspan font-family="'STIX Two Text', 'STIXGeneral', 'Times New Roman', serif" font-style="italic" dx="3">b</tspan><tspan font-family="'STIX Two Math', 'STIXGeneral', 'Times New Roman', serif" font-size="68%" dy="2.8">&#x03A8;</tspan><tspan dy="-2.8">&#8203;</tspan><tspan font-family="'STIX Two Math', 'STIXGeneral', 'Times New Roman', serif">(</tspan><tspan font-family="'STIX Two Text', 'STIXGeneral', 'Times New Roman', serif" font-style="italic">w</tspan><tspan font-family="'STIX Two Math', 'STIXGeneral', 'Times New Roman', serif" font-size="72%" dy="-3.4">&#x22C6;</tspan><tspan dy="3.4">&#8203;</tspan><tspan font-family="'STIX Two Math', 'STIXGeneral', 'Times New Roman', serif">)&#160;&#x2260;</tspan><tspan font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="92%" dx="3">false</tspan></text>
+  <rect class="box" x="116.0" y="446" width="178" height="26" rx="4" ry="4" fill="#FAF8CC" />
+  <text class="lbl-sm" x="205" y="463">Upward Closure (<tspan font-family="'STIX Two Math', 'STIXGeneral', 'Times New Roman', serif">&#x03A8;&#160;&#x2192;&#160;</tspan><tspan font-family="'STIX Two Math', 'STIXGeneral', 'Times New Roman', serif">&#x2130;</tspan>)</text>
+  <rect class="box" x="116.0" y="368" width="178" height="50" rx="5" ry="5" fill="#D5ECF7" />
+  <text class="lbl" x="205" y="389">Refutation Dual</text>
+  <text class="lbl-sub" x="205" y="407"><tspan font-family="'STIX Two Math', 'STIXGeneral', 'Times New Roman', serif">&#x00AC;(</tspan><tspan font-family="'STIX Two Math', 'STIXGeneral', 'Times New Roman', serif">&#x1D49E;</tspan>&#160;<tspan font-family="'STIX Two Math', 'STIXGeneral', 'Times New Roman', serif">&#x22A8;</tspan>&#160;<tspan font-family="'STIX Two Math', 'STIXGeneral', 'Times New Roman', serif">(</tspan><tspan font-family="'STIX Two Text', 'STIXGeneral', 'Times New Roman', serif" font-style="italic">b</tspan><tspan font-family="'STIX Two Text', 'STIXGeneral', 'Times New Roman', serif" font-style="italic" font-size="70%" dy="2.8">i</tspan><tspan dy="-2.8">&#8203;</tspan>&#160;<tspan font-family="'STIX Two Math', 'STIXGeneral', 'Times New Roman', serif">=</tspan>&#160;<tspan font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="92%">false</tspan><tspan font-family="'STIX Two Math', 'STIXGeneral', 'Times New Roman', serif">))</tspan></text>
+  <rect class="box" x="116.0" y="324" width="178" height="26" rx="4" ry="4" fill="#FAF8CC" />
+  <text class="lbl-sm" x="205" y="341">Veto Coupling &amp; Emit</text>
+  <!-- Right tower boxes -->
+  <rect class="box" x="386.0" y="678" width="178" height="46" rx="5" ry="5" fill="#FCE0DE" />
+  <text class="lbl" x="475" y="697">Negative-Only</text>
+  <text class="lbl" x="475" y="714">Retrieval</text>
+  <rect class="box" x="386.0" y="490" width="178" height="50" rx="5" ry="5" fill="#FCE2BF" />
+  <text class="lbl" x="475" y="511">Blinded Multi-Agent</text>
+  <text class="lbl" x="475" y="528">Refutation Search</text>
+  <rect class="box" x="386.0" y="446" width="178" height="26" rx="4" ry="4" fill="#FAF8CC" />
+  <text class="lbl-sm" x="475" y="463">Recover &amp; Deduplicate</text>
+  <rect class="box" x="386.0" y="350" width="178" height="50" rx="5" ry="5" fill="#FCE2BF" />
+  <text class="lbl" x="475" y="371">DOI Verification &amp;</text>
+  <text class="lbl" x="475" y="388">Cross-Adjudication</text>
+  <rect class="box" x="386.0" y="306" width="178" height="26" rx="4" ry="4" fill="#FAF8CC" />
+  <text class="lbl-sm" x="475" y="323">Blind Grade &amp; Audit</text>
+  <rect class="box" x="386.0" y="234" width="178" height="44" rx="5" ry="5" fill="#D5ECF7" />
+  <text class="lbl" x="475" y="252">Strict Admission Gate</text>
+  <text class="lbl-sub" x="475" y="269"><tspan font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="92%">gap</tspan>&#160;<tspan font-family="'STIX Two Math', 'STIXGeneral', 'Times New Roman', serif">=</tspan>&#160;<tspan font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="92%">NONE</tspan>&#160;<tspan font-family="'STIX Two Math', 'STIXGeneral', 'Times New Roman', serif">&#x21D2;</tspan>&#160;admit</text>
+  <rect class="box" x="386.0" y="190" width="178" height="26" rx="4" ry="4" fill="#FAF8CC" />
+  <text class="lbl-sm" x="475" y="207">Serialize &amp; Hash (<tspan font-family="'STIX Two Math', 'STIXGeneral', 'Times New Roman', serif">&#x1D49E;</tspan>)</text>
+  <!-- Output head -->
+  <rect class="box" x="386.0" y="132" width="178" height="26" rx="4" ry="4" fill="#DCDCEC" />
+  <text class="lbl" x="475" y="150">Corpus Compiler</text>
+  <rect class="box" x="386.0" y="90" width="178" height="26" rx="4" ry="4" fill="#CEE4C6" />
+  <text class="lbl" x="475" y="108">Lean 4 Kernel</text>
+  <!-- Top and bottom I/O labels -->
+  <text class="lbl-io" x="205" y="778">Target Proposition</text>
+  <text class="lbl-io" x="205" y="798"><tspan font-family="'STIX Two Text', 'STIXGeneral', 'Times New Roman', serif">May</tspan><tspan font-family="'STIX Two Math', 'STIXGeneral', 'Times New Roman', serif" font-size="70%" dy="3.2">&#x1D49E;</tspan><tspan dy="-3.2">&#8203;</tspan><tspan font-family="'STIX Two Math', 'STIXGeneral', 'Times New Roman', serif">(&#x2203;</tspan><tspan font-family="'STIX Two Text', 'STIXGeneral', 'Times New Roman', serif" font-style="italic">x</tspan>&#160;<tspan font-family="'STIX Two Math', 'STIXGeneral', 'Times New Roman', serif">&#x2208;</tspan>&#160;<tspan font-family="'STIX Two Math', 'STIXGeneral', 'Times New Roman', serif">&#x03A9;,&#160;&#x03A6;(</tspan><tspan font-family="'STIX Two Text', 'STIXGeneral', 'Times New Roman', serif" font-style="italic">x</tspan><tspan font-family="'STIX Two Math', 'STIXGeneral', 'Times New Roman', serif">))</tspan></text>
+  <text class="lbl-io" x="475" y="778">Indexed Literature</text>
+  <text class="lbl-io" x="475" y="798">(refutation-only)</text>
+  <text class="lbl-io" x="475" y="42">Certified Theorem</text>
+  <text class="lbl-io" x="475" y="62"><tspan font-family="'STIX Two Text', 'STIXGeneral', 'Times New Roman', serif">May</tspan><tspan font-family="'STIX Two Math', 'STIXGeneral', 'Times New Roman', serif" font-size="68%" dy="3.0">&#x1D49E;</tspan><tspan dy="-3.0">&#8203;</tspan><tspan font-family="'STIX Two Math', 'STIXGeneral', 'Times New Roman', serif">(</tspan><tspan font-family="'STIX Two Math', 'STIXGeneral', 'Times New Roman', serif">&#x2130;</tspan><tspan font-family="'STIX Two Math', 'STIXGeneral', 'Times New Roman', serif">)&#160;&#160;&#x2228;&#160;&#160;&#x00AC;</tspan><tspan font-family="'STIX Two Text', 'STIXGeneral', 'Times New Roman', serif">May</tspan><tspan font-family="'STIX Two Math', 'STIXGeneral', 'Times New Roman', serif" font-size="68%" dy="3.0">&#x1D49E;</tspan><tspan dy="-3.0">&#8203;</tspan><tspan font-family="'STIX Two Math', 'STIXGeneral', 'Times New Roman', serif">(&#x03A8;)</tspan></text>
+</svg>

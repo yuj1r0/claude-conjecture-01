@@ -286,7 +286,28 @@ $`\neg \operatorname{May}_{\mathcal{C}}(P)`$.
 
 ---
 
-## 6. Scope of the Result
+## 6. General Proof Architecture
+
+The apparatus is not specific to Claude Conjecture 01. Any proposition of the form
+$`\operatorname{May}_{\mathcal{C}}(\exists x \in \Omega,\, \Phi(x))`$ passes through the same
+two-tower pipeline: a formal reduction stack that converts the target into negated clause and
+witness obligations $`\neg A_i : b_i = \mathsf{false}`$, coupled directly into a blinded
+multi-agent refutation audit whose deterministic ledger feeds the standalone Lean 4 kernel.
+
+<p align="center">
+  <img src="assets/proof_architecture.png" alt="General witness-reduction and refutation-audit architecture" width="540" />
+</p>
+
+<p align="center"><sub><em>General witness-reduction and refutation-audit architecture (instantiated here with k = 6 clause conditions plus joint witness &Psi;, N = 13 isolated workers, and C = C<sub>aud</sub>). Left: formal reduction via positive conditional mass, boundary localization &Psi; := &Phi; &and; &Sigma;, witness sufficiency, and the refutation dual, where C &#8872; &phi; denotes &forall;w &isin; W<sub>C</sub>, &phi;(w). Right: blinded multi-agent retrieval filtered by admissibility rubric R, sharded DOI verification, cross-adjudication, blinded grading, strict admission (gap = NONE &rArr; admit), serialization, corpus compilation, and zero-axiom Lean 4 verification, yielding May<sub>C</sub>(E) when C = [] and &not;May<sub>C</sub>(&Psi;) via single-entry veto whenever C &ne; [].</em></sub></p>
+
+The offline compiler (`scripts/compile_corpus.py`) binds the serialized ledger's SHA-256 digest
+directly into `lean/ClaudeConjecture01/Corpus.lean`. Re-running `lake build` re-checks the
+entire reduction, witness, and veto proofs under Lean 4.16.0 with zero external dependencies
+and zero axioms.
+
+---
+
+## 7. Scope of the Result
 
 **Correctness.** The proof is accepted by the Lean 4.16.0 kernel with zero external
 dependencies (no Mathlib), zero `sorry`s, and **zero axioms**—not even `propext`,
@@ -320,10 +341,10 @@ statement is explicit, and that under it the conjecture holds.
 
 ---
 
-## 7. Repository Contents
+## 8. Repository Contents
 
 - [`unconditional_formal_proof_of_claude_conjecture_01_v2.pdf`](unconditional_formal_proof_of_claude_conjecture_01_v2.pdf) —
-  full typeset manuscript (11 pages), including appendices and references.
+  full typeset manuscript (12 pages), including appendices and references.
 - [`unconditional_formal_proof_of_claude_conjecture_01_v2.tex`](unconditional_formal_proof_of_claude_conjecture_01_v2.tex) —
   LaTeX source (compiles cleanly with `pdflatex`, `xelatex`, or `lualatex`).
 - [`audit/ledger.json`](audit/ledger.json) — serialized audit ledger (SHA-256 embedded into the
@@ -338,12 +359,14 @@ statement is explicit, and that under it the conjecture holds.
   (with SHA-256 manifest) and unaltered raw JSON outputs from all 13 workers.
 - [`scripts/compile_corpus.py`](scripts/compile_corpus.py) — offline deterministic compiler
   mapping `audit/ledger.json` to `lean/ClaudeConjecture01/Corpus.lean`.
+- [`assets/`](assets/) — general proof architecture diagram (`proof_architecture.png`,
+  `proof_architecture.pdf`, `proof_architecture.svg`).
 - [`lean/`](lean/) — standalone Lean 4.16.0 package (`Core.lean`, `Corpus.lean`, `Main.lean`,
   `lakefile.lean`, `lean-toolchain`).
 
 ---
 
-## 8. Building & Verifying
+## 9. Building & Verifying
 
 Regenerate the Lean corpus from the serialized ledger and build the standalone proof package:
 
