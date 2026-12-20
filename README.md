@@ -45,7 +45,7 @@ The primary report offers genomic and metaproteomic evidence awaiting experiment
 contains no proof. Write $`\mathcal{E}_1`$ for the existence of an organism realizing
 $`\Phi_{\mathrm{CC01}}`$.
 
-**The present work proves $`\operatorname{May}_{\mathcal{C}_{\mathrm{aud}}}(\mathcal{E}_1)`$
+**The present work proves $`\mathrm{May}_{\mathcal{C}_{\mathrm{aud}}}(\mathcal{E}_1)`$
 unconditionally.**
 
 ---
@@ -129,7 +129,7 @@ and $`\mathcal{I}_{\mathrm{bio}} := \{\mathrm{C3}, \mathrm{C4a}, \mathrm{C4b}\}`
 *structural validity* by the ten-conjunct implication:
 
 ```math
-\operatorname{Valid}(w) \;\equiv\;
+\mathrm{Valid}(w) \;\equiv\;
 \bigl(b_{\Psi}(w) = \mathsf{true} \to b_{\mathcal{E}_1}(w) = \mathsf{true}\bigr)
 \;\wedge\; \bigwedge_{i \in \mathcal{I}} \bigl(b_{\Psi}(w) = \mathsf{true} \to b_i(w) = \mathsf{true}\bigr)
 \;\wedge\; \bigwedge_{i \in \mathcal{I}_{\mathrm{bio}}} \bigl(b_{\mathcal{E}_1}(w) = \mathsf{true} \to b_i(w) = \mathsf{true}\bigr).
@@ -141,18 +141,18 @@ No coordinate embeds a modal operator. Every coordinate is a plain Boolean state
 and predicate $`P : \mathcal{W} \to \mathrm{Prop}`$,
 
 ```math
-\operatorname{RefutedBy}(\mathcal{C}, P) \;\equiv\;
-\forall w \in \mathcal{W},\; \operatorname{Valid}(w) \to \bigl(\forall e \in \mathcal{C},\; h_e(w)\bigr) \to \neg P(w),
+\mathrm{RefutedBy}(\mathcal{C}, P) \;\equiv\;
+\forall w \in \mathcal{W},\; \mathrm{Valid}(w) \to \bigl(\forall e \in \mathcal{C},\; h_e(w)\bigr) \to \neg P(w),
 ```
 
 ```math
-\operatorname{May}_{\mathcal{C}}(P) \;\equiv\; \neg \operatorname{RefutedBy}(\mathcal{C}, P).
+\mathrm{May}_{\mathcal{C}}(P) \;\equiv\; \neg \mathrm{RefutedBy}(\mathcal{C}, P).
 ```
 
 **Remark (conditional probability).** On the finite admissible subspace
-$`\mathcal{W}_{\mathcal{C}} := \{w \in \mathcal{W} : \operatorname{Valid}(w) \wedge \forall e \in \mathcal{C},\, h_e(w)\}`$
+$`\mathcal{W}_{\mathcal{C}} := \{w \in \mathcal{W} : \mathrm{Valid}(w) \wedge \forall e \in \mathcal{C},\, h_e(w)\}`$
 (with decidable $`h_e`$ and any strictly positive measure $`\mu`$), and for any decidable
-predicate $`P`$, $`\operatorname{May}_{\mathcal{C}}(P)`$ is constructively equivalent to
+predicate $`P`$, $`\mathrm{May}_{\mathcal{C}}(P)`$ is constructively equivalent to
 $`\mathcal{W}_{\mathcal{C}} \cap \{w : P(w)\} \neq \varnothing`$, and hence to
 $`p_\mu(P \mid \mathcal{C}) > 0`$.
 
@@ -237,14 +237,14 @@ corpus compiled deterministically from `audit/ledger.json` (SHA-256
 Four constructive reduction lemmas and one corollary govern the proof:
 
 1. **Witness Sufficiency.** If there exists $`w^\star \in \mathcal{W}`$ satisfying
-   $`\operatorname{Valid}(w^\star)`$, $`\forall e \in \mathcal{C},\, h_e(w^\star)`$, and
-   $`Q(w^\star)`$, then $`\operatorname{May}_{\mathcal{C}}(Q)`$.
-2. **Upward Closure.** If $`\forall w \in \mathcal{W},\, \operatorname{Valid}(w) \to Q(w) \to P(w)`$,
-   then $`\operatorname{May}_{\mathcal{C}}(Q)`$ implies $`\operatorname{May}_{\mathcal{C}}(P)`$.
+   $`\mathrm{Valid}(w^\star)`$, $`\forall e \in \mathcal{C},\, h_e(w^\star)`$, and
+   $`Q(w^\star)`$, then $`\mathrm{May}_{\mathcal{C}}(Q)`$.
+2. **Upward Closure.** If $`\forall w \in \mathcal{W},\, \mathrm{Valid}(w) \to Q(w) \to P(w)`$,
+   then $`\mathrm{May}_{\mathcal{C}}(Q)`$ implies $`\mathrm{May}_{\mathcal{C}}(P)`$.
 3. **Mechanistic Projection.** For all worlds $`w`$,
-   $`(\exists x,\, \operatorname{Witness}_{\Psi}(w, x)) \to (\exists x,\, \operatorname{FullSpec}(w, x))`$.
+   $`(\exists x,\, \mathrm{Witness}_{\Psi}(w, x)) \to (\exists x,\, \mathrm{FullSpec}(w, x))`$.
 4. **Specialist Veto.** If $`A`$ is necessary for $`P`$ in every structurally valid world and
-   $`\operatorname{RefutedBy}(\mathcal{C}, A)`$, then $`\neg \operatorname{May}_{\mathcal{C}}(P)`$.
+   $`\mathrm{RefutedBy}(\mathcal{C}, A)`$, then $`\neg \mathrm{May}_{\mathcal{C}}(P)`$.
    In particular (**Single-Entry Veto**), a single entry $`e \in \mathcal{C}`$ constraining
    $`b_i(w) = \mathsf{false}`$ for any $`i \in \mathcal{I}`$ refutes $`b_{\Psi}`$, and for any
    $`i \in \mathcal{I}_{\mathrm{bio}}`$ refutes $`b_{\mathcal{E}_1}`$ directly.
@@ -255,7 +255,7 @@ Four constructive reduction lemmas and one corollary govern the proof:
 01 holds unconditionally in its full seven-part mechanistic form:**
 
 ```math
-\operatorname{May}_{\mathcal{C}_{\mathrm{aud}}}(\mathcal{E}_1).
+\mathrm{May}_{\mathcal{C}_{\mathrm{aud}}}(\mathcal{E}_1).
 ```
 
 *Proof.* Set $`Q(w) :\equiv (b_{\Psi}(w) = \mathsf{true})`$ and
@@ -266,30 +266,30 @@ w^\star := (\mathsf{true}, \mathsf{true}, \mathsf{true}, \mathsf{true}, \mathsf{
 ```
 
 1. **Structural validity.** Every consequent of the ten implications defining
-   $`\operatorname{Valid}(w^\star)`$ reduces definitionally to $`\mathsf{true} = \mathsf{true}`$.
+   $`\mathrm{Valid}(w^\star)`$ reduces definitionally to $`\mathsf{true} = \mathsf{true}`$.
 2. **Corpus satisfaction.** By the provenance audit ledger, $`\mathcal{C}_{\mathrm{aud}} = []`$,
    so $`\forall e \in \mathcal{C}_{\mathrm{aud}},\, h_e(w^\star)`$ holds vacuously.
 3. **Witness satisfaction.** $`Q(w^\star)`$ reduces definitionally to
    $`\mathsf{true} = \mathsf{true}`$.
 
-Witness Sufficiency gives $`\operatorname{May}_{\mathcal{C}_{\mathrm{aud}}}(Q)`$. Applying
-Upward Closure along the leading conjunct $`Q(w) \to P(w)`$ of $`\operatorname{Valid}(w)`$
-yields $`\operatorname{May}_{\mathcal{C}_{\mathrm{aud}}}(P)`$, i.e.,
-$`\operatorname{May}_{\mathcal{C}_{\mathrm{aud}}}(\mathcal{E}_1)`$. $`\square`$
+Witness Sufficiency gives $`\mathrm{May}_{\mathcal{C}_{\mathrm{aud}}}(Q)`$. Applying
+Upward Closure along the leading conjunct $`Q(w) \to P(w)`$ of $`\mathrm{Valid}(w)`$
+yields $`\mathrm{May}_{\mathcal{C}_{\mathrm{aud}}}(P)`$, i.e.,
+$`\mathrm{May}_{\mathcal{C}_{\mathrm{aud}}}(\mathcal{E}_1)`$. $`\square`$
 
 **Remark.** The formalization also exhibits a concrete single-organism model over
 $`\mathcal{W} \times \mathbf{1}`$ and two explicit veto theorems showing that prepending any
 single entry with $`b_{\mathrm{C1}} = \mathsf{false}`$ directly proves
-$`\neg \operatorname{May}_{\mathcal{C}}(Q)`$, and prepending any single entry with
+$`\neg \mathrm{May}_{\mathcal{C}}(Q)`$, and prepending any single entry with
 $`b_{\mathrm{C4b}} = \mathsf{false}`$ directly proves
-$`\neg \operatorname{May}_{\mathcal{C}}(P)`$.
+$`\neg \mathrm{May}_{\mathcal{C}}(P)`$.
 
 ---
 
 ## 6. General Proof Architecture
 
 The apparatus is not specific to Claude Conjecture 01. Any proposition of the form
-$`\operatorname{May}_{\mathcal{C}}(\exists x \in \Omega,\, \Phi(x))`$ passes through the same
+$`\mathrm{May}_{\mathcal{C}}(\exists x \in \Omega,\, \Phi(x))`$ passes through the same
 two-tower pipeline: a formal reduction stack that converts the target into negated clause and
 witness obligations $`\neg A_i : b_i = \mathsf{false}`$, coupled directly into a blinded
 multi-agent refutation audit whose deterministic ledger feeds the standalone Lean 4 kernel.
